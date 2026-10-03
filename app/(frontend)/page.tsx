@@ -1,6 +1,15 @@
 
 import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
+import HeroCard from "@/components/marketing/HeroCard";
+import TrustStrip from "@/components/marketing/TrustStrip";
+import SectionHeading from "@/components/marketing/SectionHeading";
+import ServiceCard from "@/components/marketing/ServiceCard";
+import Stepper from "@/components/marketing/Stepper";
+import CheckGrid from "@/components/marketing/CheckGrid";
+import TestimonialWall from "@/components/marketing/TestimonialWall";
+import FaqAccordion from "@/components/marketing/FaqAccordion";
+import CtaBanner from "@/components/marketing/CtaBanner";
 import { connection } from "next/server";
 import type { Homepage } from "@/payload-types";
 
@@ -75,6 +84,49 @@ const serviceCardStyles = [
   "bg-[#f5f1ff]",
   "bg-[#eef9f3]",
   "bg-[#fff4e8]",
+];
+
+const trustItems = [
+  { quote: "Most convenient and affordable business solution", source: "Customer review" },
+  { quote: "Neo-style reliability, backed by a real team", source: "Customer review" },
+  { quote: "Professional email and Microsoft 365, handled for us", source: "Customer review" },
+];
+
+const testimonialQuotes = [
+  {
+    quote: "LoxaMail took our migration off the table — everything just worked.",
+    name: "Placeholder Name",
+    role: "Operations, SMB",
+  },
+  {
+    quote: "Finally, email that looks like our brand and doesn't break.",
+    name: "Placeholder Name",
+    role: "Founder",
+  },
+  {
+    quote: "Security defaults we didn't know we were missing.",
+    name: "Placeholder Name",
+    role: "IT Lead",
+  },
+];
+
+const faqItems = [
+  {
+    q: "What does LoxaMail manage for us?",
+    a: "Deployment, migration, security configuration and ongoing support for Microsoft 365 — so your team doesn't have to.",
+  },
+  {
+    q: "Can you migrate us from our current email host?",
+    a: "Yes. We follow a structured four-step migration path: assess, move, configure, go live.",
+  },
+  {
+    q: "Is security configured by default?",
+    a: "Yes. MFA, SPF, DKIM, DMARC and DNS hardening are part of every setup.",
+  },
+  {
+    q: "Do you offer ongoing support?",
+    a: "Yes — one team to call for the people and configuration behind your Microsoft 365 environment.",
+  },
 ];
 
 
@@ -244,82 +296,31 @@ export default async function HomePage() {
                 </div>
               </div>
 
-              <div className="relative mx-auto w-full max-w-xl lg:ml-auto">
-                <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-blue-200/60 blur-3xl" />
-                <div className="absolute -bottom-8 -left-8 h-40 w-40 rounded-full bg-violet-200/50 blur-3xl" />
-
-                <div className="relative rounded-[2rem] border border-slate-200 bg-white p-3 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
-                  <div className="rounded-[1.5rem] bg-slate-950 p-6 sm:p-8">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <p className="text-sm font-semibold text-white">
-                          {hero.panelTitle ?? "LoxaMail"}
-                        </p>
-                        <p className="mt-1 text-xs text-slate-400">
-                          {hero.panelSubtitle ?? "Microsoft 365 management"}
-                        </p>
-                      </div>
-                      <span className="rounded-full bg-emerald-400/10 px-3 py-1.5 text-xs font-semibold text-emerald-300">
-                        {hero.status ?? "Protected"}
-                      </span>
-                    </div>
-
-                    <div className="mt-10 rounded-2xl border border-white/10 bg-white/[.06] p-5">
-                      <p className="text-xs font-medium uppercase tracking-[.14em] text-slate-500">
-                        {hero.emailHeading ?? "Business email"}
-                      </p>
-                      <p className="mt-3 text-xl font-medium text-white">
-                        {hero.emailAddress ?? "hello@yourcompany.com"}
-                      </p>
-                      <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/10">
-                        <div className="h-full w-[82%] rounded-full bg-blue-500" />
-                      </div>
-                      <div className="mt-3 flex justify-between text-xs text-slate-500">
-                        <span>{hero.platform ?? "Microsoft 365"}</span>
-                        <span>{hero.completion ?? "Configured"}</span>
-                      </div>
-                    </div>
-
-                    <div className="mt-4 grid grid-cols-2 gap-3">
-                      {checklist.map((label) => (
-                        <div
-                          key={label}
-                          className="rounded-xl bg-white/[.06] p-4"
-                        >
-                          <span className="text-sm text-blue-300">✓</span>
-                          <p className="mt-2 text-sm font-medium text-slate-200">
-                            {label}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="absolute -bottom-6 -left-5 hidden rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-xl sm:block">
-                  <p className="text-xs font-medium text-slate-400">
-                    {hero.floatingLabel ?? "Migration"}
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-slate-900">
-                    {hero.floatingText ?? "Ready to move"}
-                  </p>
-                </div>
-              </div>
+              <HeroCard
+                panelTitle={hero.panelTitle ?? "LoxaMail"}
+                panelSubtitle={hero.panelSubtitle ?? "Microsoft 365 management"}
+                status={hero.status ?? "Protected"}
+                emailHeading={hero.emailHeading ?? "Business email"}
+                emailAddress={hero.emailAddress ?? "hello@yourcompany.com"}
+                platform={hero.platform ?? "Microsoft 365"}
+                completion={hero.completion ?? "Configured"}
+                checklist={checklist}
+                floatingLabel={hero.floatingLabel ?? "Migration"}
+                floatingText={hero.floatingText ?? "Ready to move"}
+              />
             </div>
           </div>
         </section>
 
+        <TrustStrip items={trustItems} />
+
         <section className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-16 sm:px-8 lg:px-10 lg:py-24">
             <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-[.16em] text-blue-600">
-                  {serviceSection.eyebrow ?? "Built around your business"}
-                </p>
-                <h2 className="mt-4 max-w-xl text-4xl font-semibold tracking-[-.04em] text-slate-950 sm:text-5xl">
-                  {serviceSection.title ?? "More than a mailbox."}
-                </h2>
-              </div>
+              <SectionHeading
+                eyebrow={serviceSection.eyebrow ?? "Built around your business"}
+                title={serviceSection.title ?? "More than a mailbox."}
+              />
               <p className="max-w-2xl text-lg leading-8 text-slate-600">
                 {serviceSection.body ??
                   "Microsoft provides the platform. LoxaMail handles the practical work around it — from your domain and migration to security, users and ongoing support."}
@@ -331,27 +332,13 @@ export default async function HomePage() {
               id="services"
             >
               {services.map((service) => (
-                <article
+                <ServiceCard
                   key={service.title}
-                  className={`group min-h-[300px] rounded-[1.75rem] p-7 transition duration-300 hover:-translate-y-1 ${service.className}`}
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold text-slate-500">
-                      {service.icon}
-                    </span>
-                    <span className="text-xl text-slate-400 transition group-hover:translate-x-1">
-                      ↗
-                    </span>
-                  </div>
-                  <div className="mt-28">
-                    <h3 className="text-2xl font-semibold tracking-tight text-slate-950">
-                      {service.title}
-                    </h3>
-                    <p className="mt-3 text-sm leading-6 text-slate-600">
-                      {service.text}
-                    </p>
-                  </div>
-                </article>
+                  index={service.icon}
+                  title={service.title}
+                  text={service.text}
+                  className={service.className}
+                />
               ))}
             </div>
           </div>
@@ -398,16 +385,14 @@ export default async function HomePage() {
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
             <div className="grid gap-14 lg:grid-cols-2 lg:items-center">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-[.16em] text-blue-600">
-                  {migration.eyebrow ?? "Move without the mess"}
-                </p>
-                <h2 className="mt-4 max-w-xl text-4xl font-semibold tracking-[-.045em] text-slate-950 sm:text-5xl">
-                  {migration.title ?? "From old email to Microsoft 365."}
-                </h2>
-                <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
-                  {migration.body ??
-                    "We turn migration into a clear sequence instead of a risky weekend of changing DNS records and hoping everything works."}
-                </p>
+                <SectionHeading
+                  eyebrow={migration.eyebrow ?? "Move without the mess"}
+                  title={migration.title ?? "From old email to Microsoft 365."}
+                  lead={
+                    migration.body ??
+                    "We turn migration into a clear sequence instead of a risky weekend of changing DNS records and hoping everything works."
+                  }
+                />
                 <a
                   href={migration.buttonURL ?? "/migration"}
                   className="mt-8 inline-flex rounded-full bg-slate-950 px-6 py-3.5 text-sm font-semibold text-white hover:bg-blue-600"
@@ -416,24 +401,7 @@ export default async function HomePage() {
                 </a>
               </div>
 
-              <div className="rounded-[2rem] border border-blue-100 bg-white p-5 shadow-xl shadow-blue-900/5 sm:p-7">
-                {migrationSteps.map(({ number, title, description }, index) => (
-                  <div
-                    key={number}
-                    className={`flex gap-5 p-5 ${index !== 0 ? "border-t border-slate-100" : ""}`}
-                  >
-                    <span className="pt-1 text-xs font-bold text-blue-600">
-                      {number}
-                    </span>
-                    <div>
-                      <h3 className="font-semibold text-slate-950">{title}</h3>
-                      <p className="mt-1 text-sm text-slate-500">
-                        {description}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+              <Stepper steps={migrationSteps} />
             </div>
           </div>
         </section>
@@ -441,27 +409,31 @@ export default async function HomePage() {
         <section className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
             <div className="grid gap-12 lg:grid-cols-2">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-[.16em] text-blue-600">
-                  {security.eyebrow ?? "Security by default"}
-                </p>
-                <h2 className="mt-4 max-w-xl text-4xl font-semibold tracking-[-.045em] text-slate-950 sm:text-5xl">
-                  {security.title ??
-                    "Small configuration details make a big difference."}
-                </h2>
-              </div>
+              <SectionHeading
+                eyebrow={security.eyebrow ?? "Security by default"}
+                title={
+                  security.title ??
+                  "Small configuration details make a big difference."
+                }
+              />
 
-              <div className="grid gap-3 sm:grid-cols-2">
-                {securityItems.map((item) => (
-                  <div
-                    key={item}
-                    className="rounded-2xl border border-slate-200 p-5"
-                  >
-                    <span className="text-blue-600">✓</span>
-                    <p className="mt-4 font-medium text-slate-900">{item}</p>
-                  </div>
-                ))}
-              </div>
+              <CheckGrid items={securityItems} />
+            </div>
+          </div>
+        </section>
+
+        <TestimonialWall quotes={testimonialQuotes} />
+
+        <section className="bg-white">
+          <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
+            <div className="grid gap-12 lg:grid-cols-2">
+              <SectionHeading
+                eyebrow="FAQ"
+                title="Frequently asked questions"
+                lead="The practical details teams ask about before switching to LoxaMail."
+              />
+
+              <FaqAccordion items={faqItems} />
             </div>
           </div>
         </section>
@@ -492,26 +464,16 @@ export default async function HomePage() {
           </div>
         </section>
 
-        <section className="bg-blue-600">
-          <div className="mx-auto max-w-5xl px-6 py-20 text-center sm:px-8 lg:py-28">
-            <p className="text-sm font-semibold uppercase tracking-[.16em] text-blue-100">
-              {finalCta.eyebrow ?? "Get started with LoxaMail"}
-            </p>
-            <h2 className="mt-5 text-4xl font-semibold tracking-[-.045em] text-white sm:text-6xl">
-              {finalCta.title ?? "Ready to make business email simpler?"}
-            </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-blue-50">
-              {finalCta.body ??
-                "Tell us what you use today and where you want to go. We’ll help you plan the next step."}
-            </p>
-            <a
-              href={finalCta.buttonURL ?? "/contact"}
-              className="mt-9 inline-flex rounded-full bg-white px-7 py-4 text-sm font-semibold text-slate-950 hover:bg-slate-100"
-            >
-              {finalCta.buttonLabel ?? "Get Started"} →
-            </a>
-          </div>
-        </section>
+        <CtaBanner
+          eyebrow={finalCta.eyebrow ?? "Get started with LoxaMail"}
+          title={finalCta.title ?? "Ready to make business email simpler?"}
+          body={
+            finalCta.body ??
+            "Tell us what you use today and where you want to go. We’ll help you plan the next step."
+          }
+          ctaLabel={finalCta.buttonLabel ?? "Get Started"}
+          ctaHref={finalCta.buttonURL ?? "/contact"}
+        />
       </main>
 
       <Footer />
