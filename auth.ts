@@ -26,6 +26,10 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       },
 
       async authorize(credentials) {
+        if (!process.env.DATABASE_URL) {
+          return null;
+        }
+
         const parsed = credentialsSchema.safeParse(credentials);
 
         if (!parsed.success) {
@@ -76,6 +80,10 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     },
 
     async session({ session, token }) {
+      if (!process.env.DATABASE_URL) {
+        return session;
+      }
+
       const userId =
         typeof token.userId === "string"
           ? token.userId

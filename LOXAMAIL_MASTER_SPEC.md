@@ -59,6 +59,8 @@ Purpose: offer domain registration, transfer, and renewal services.
 
 Potential initial TLDs mentioned in the current direction are `.com`, `.net`, `.org`, `.pk`, and `.com.pk`; neither the supplier/registrar nor final TLD list is approved.
 
+**Approved decision — Domain Registration V1 registrar (2026-10-07):** The registrar supplier for Domain Registration V1 is **ResellerClub**, integrated through its legacy HTTP API. `RESELLERCLUB_ENV` selects the environment: `test` (default, `test.httpapi.com` sandbox) or `live` (opt-in, real registrations). The registration flow on `/domains` requires a logged-in LoxaMail account; the ResellerClub customer account is created or reused per account email, and registration is submitted immediately at checkout — payment collection stays manual (bank transfer / cash) and no payment gateway is integrated. Prices shown to customers remain the static published page prices; ResellerClub price APIs are not used. `.pk` / `.com.pk` are not offered through this supplier yet, so the final TLD list remains open. WHOIS privacy add-ons, auto-renew, and local Order/Invoice/Service records for domain purchases are not implemented and remain pending the decisions in §10.
+
 ### Business Email
 
 Purpose: offer LoxaMail-branded business email packages.

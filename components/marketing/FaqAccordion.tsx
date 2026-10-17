@@ -1,5 +1,6 @@
 "use client";
 
+import { ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 export default function FaqAccordion({
@@ -22,9 +23,9 @@ export default function FaqAccordion({
             <span className="text-base font-semibold text-slate-950">
               {item.q}
             </span>
-            <span className="text-xl text-slate-400">
-              {open === index ? "−" : "+"}
-            </span>
+            <ChevronDown
+              className={`h-5 w-5 text-slate-400 transition-transform ${open === index ? "rotate-180" : ""}`}
+            />
           </button>
 
           {open === index ? (

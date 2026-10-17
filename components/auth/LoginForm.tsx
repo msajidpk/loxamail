@@ -14,10 +14,19 @@ export default function LoginForm() {
 
     const formData = new FormData(event.currentTarget);
 
+    // Where to land after signing in (e.g. /login?callbackUrl=/domains/register).
+    // Only same-site paths are honoured so a crafted link cannot redirect out.
+    const rawCallback = new URLSearchParams(window.location.search).get("callbackUrl");
+    const callbackUrl =
+      rawCallback && rawCallback.startsWith("/") && !rawCallback.startsWith("//")
+        ? rawCallback
+        : null;
+
     const result = await signIn("credentials", {
       email: formData.get("email"),
       password: formData.get("password"),
       redirect: false,
+      ...(callbackUrl ? { callbackUrl } : {}),
     });
 
     if (result?.error) {
@@ -26,7 +35,7 @@ export default function LoginForm() {
       return;
     }
 
-    window.location.href = result?.url ?? "/";
+    window.location.href = result?.url ?? callbackUrl ?? "/";
   }
 
   return (

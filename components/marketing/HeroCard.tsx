@@ -1,3 +1,5 @@
+import { ShieldCheck } from "lucide-react";
+
 export default function HeroCard({
   panelTitle,
   panelSubtitle,
@@ -22,9 +24,9 @@ export default function HeroCard({
   floatingText: string;
 }) {
   return (
-    <div className="relative mx-auto w-full max-w-xl lg:ml-auto">
-      <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-blue-200/60 blur-3xl" />
-      <div className="absolute -bottom-8 -left-8 h-40 w-40 rounded-full bg-violet-200/50 blur-3xl" />
+    <div className="relative mx-auto w-full max-w-xl animate-float-slow lg:ml-auto">
+      <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-blue-200/60 blur-3xl animate-glow-pulse" />
+      <div className="absolute -bottom-8 -left-8 h-40 w-40 rounded-full bg-violet-200/50 blur-3xl animate-glow-pulse" />
 
       <div className="relative rounded-[2rem] border border-slate-200 bg-white p-3 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
         <div className="rounded-[1.5rem] bg-slate-950 p-6 sm:p-8">
@@ -33,7 +35,8 @@ export default function HeroCard({
               <p className="text-sm font-semibold text-white">{panelTitle}</p>
               <p className="mt-1 text-xs text-slate-400">{panelSubtitle}</p>
             </div>
-            <span className="rounded-full bg-emerald-400/10 px-3 py-1.5 text-xs font-semibold text-emerald-300">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 px-3 py-1.5 text-xs font-semibold text-emerald-300">
+              <ShieldCheck className="h-3.5 w-3.5" />
               {status}
             </span>
           </div>
@@ -44,7 +47,7 @@ export default function HeroCard({
             </p>
             <p className="mt-3 text-xl font-medium text-white">{emailAddress}</p>
             <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/10">
-              <div className="h-full w-[82%] rounded-full bg-blue-500" />
+              <div className="h-full w-[82%] rounded-full bg-gradient-to-r from-blue-500 to-violet-500" />
             </div>
             <div className="mt-3 flex justify-between text-xs text-slate-500">
               <span>{platform}</span>
@@ -54,8 +57,11 @@ export default function HeroCard({
 
           <div className="mt-4 grid grid-cols-2 gap-3">
             {checklist.map((label) => (
-              <div key={label} className="rounded-xl bg-white/[.06] p-4">
-                <span className="text-sm text-blue-300">✓</span>
+              <div
+                key={label}
+                className="rounded-xl bg-white/[.06] p-4 transition hover:bg-white/[.12]"
+              >
+                <span className="text-sm text-emerald-400">✓</span>
                 <p className="mt-2 text-sm font-medium text-slate-200">{label}</p>
               </div>
             ))}
