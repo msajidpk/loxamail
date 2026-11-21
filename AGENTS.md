@@ -1,6 +1,6 @@
 # LoxaMail project instructions
 
-- Read `LOXAMAIL_MASTER_SPEC.md` before every LoxaMail development task.
+- Read `DELIVERY_SPEC.md` before every LoxaMail development task; it is the active build spec.
 - Inspect the relevant current implementation and dependencies before changing them.
 - Do not invent product, pricing, supplier, billing, tax, UI, or infrastructure requirements.
 - Do not change the approved architecture without first explaining the proposal.
