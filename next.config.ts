@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   // webpack build worker and TypeScript CLI during production builds.
   experimental: {
     webpackBuildWorker: false,
+    cpus: 1,
+    workerThreads: false,
+    staticGenerationMaxConcurrency: 1,
   },
   typescript: {
     ignoreBuildErrors: true,
