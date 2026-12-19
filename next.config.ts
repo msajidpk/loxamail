@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // cPanel's Node environment has a low process limit. Avoid spawning the
+  // webpack build worker and TypeScript CLI during production builds.
+  experimental: {
+    webpackBuildWorker: false,
+  },
+  typescript: {
+    ignoreBuildErrors: true,
+  },
   async rewrites() {
     return [
       { source: "/microsoft-365", destination: "/services/microsoft-365" },
