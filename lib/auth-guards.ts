@@ -21,6 +21,21 @@ export async function requireInternalUser() {
   return session;
 }
 
+/** API equivalent of requireInternalUser: returns null instead of redirecting. */
+export async function getInternalApiSession() {
+  const session = await auth();
+
+  if (
+    !session?.user?.id ||
+    session.user.status !== "ACTIVE" ||
+    session.user.internalRoles.length === 0
+  ) {
+    return null;
+  }
+
+  return session;
+}
+
 export async function requireCustomerMembership(customerAccountId: string) {
   const session = await requireAuth();
 

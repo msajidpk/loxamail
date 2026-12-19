@@ -24,7 +24,13 @@ import {
   Mail,
 } from "lucide-react";
 
-export const metadata = { title: "AI & App Services — LoxaMail" };
+import Image from "next/image";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/ai-apps-services");
+}
 
 const tones: Record<string, string> = {
   blue: "from-blue-500 to-indigo-600",
@@ -165,6 +171,7 @@ export default function AiAppsPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/ai-apps-services" />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">
@@ -210,11 +217,13 @@ export default function AiAppsPage() {
                 </div>
               </div>
 
-              <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
-                <img
+              <div className="relative h-[clamp(240px,26vw,360px)] overflow-hidden rounded-[2rem] border border-slate-200 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
+                <Image
                   src="/home-desk.jpg"
                   alt="A bright desk with a laptop and a potted plant beside it"
-                  className="h-[clamp(240px,26vw,360px)] w-full object-cover"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover"
                 />
                 <dl className="grid grid-cols-3 divide-x divide-slate-100 border-t border-slate-100 bg-white">
                   {heroStats.map((stat) => (

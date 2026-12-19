@@ -38,7 +38,14 @@ import {
 import PlansSection from "@/components/marketing/PlansSection";
 import Link from "next/link";
 
-export const metadata = { title: "Business Email — LoxaMail" };
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/business-email");
+}
 
 const tones: Record<string, string> = {
   blue: "from-blue-500 to-indigo-600",
@@ -236,7 +243,7 @@ const planGuide = [
   { title: "Teams needing Google or Microsoft apps", icon: Layers, tone: "amber", text: "Give the few who need Docs, Meet, Teams or desktop Office a licence, and everyone else a mailbox from us on the same domain.", pick: "Mix with Google Workspace or Microsoft 365" },
 ];
 
-const faqItems = [
+export const faqItems = [
   { q: "Can I use my own domain name?", a: "Yes. Every mailbox uses your domain, such as name@yourcompany.pk. If you do not have a domain yet, you can register one with us first." },
   { q: "Can different people be on different plans?", a: "Yes. Basic and Enhanced mailboxes can live on the same domain, and storage is pooled across them. You pay for each mailbox's plan, not the most expensive one." },
   { q: "Will I lose email when I move to you?", a: "We copy every folder from your old provider before the domain is switched over, then run a second pass afterwards to pick up anything that arrived in between. Migration is free on every plan." },
@@ -252,6 +259,8 @@ export default function BusinessEmailPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/business-email" />
+      <JsonLd data={faqJsonLd(faqItems)} />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">

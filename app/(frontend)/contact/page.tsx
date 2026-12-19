@@ -6,7 +6,14 @@ import FaqAccordion from "@/components/marketing/FaqAccordion";
 import CtaBanner from "@/components/marketing/CtaBanner";
 import { Mail, MapPin, Phone, Headphones, AlertTriangle, LifeBuoy, Sparkles, Receipt, KeyRound, Building2, MessageCircle, Clock, ArrowUpRight } from "lucide-react";
 
-export const metadata = { title: "Contact — LoxaMail" };
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/contact");
+}
 
 const tones: Record<string, string> = {
   blue: "from-blue-500 to-indigo-600",
@@ -126,7 +133,7 @@ const contactTerms: { icon: typeof Mail; tone: string; term: string; value: stri
   { icon: Mail, tone: "violet", term: "Email", value: "hello@loxamail.com", href: "mailto:hello@loxamail.com" },
 ];
 
-const faqItems = [
+export const faqItems = [
   {
     q: "What is the quickest way to report a service that is down?",
     a: "Call the 24/7 helpline on 03024599997 and give the domain name. It is answered at any hour, including public holidays, and a call is quicker to act on than an email or a ticket.",
@@ -153,6 +160,8 @@ export default function ContactPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/contact" />
+      <JsonLd data={faqJsonLd(faqItems)} />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">

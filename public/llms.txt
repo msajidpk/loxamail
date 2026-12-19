@@ -1,0 +1,53 @@
+# LoxaMail
+
+> LoxaMail is a Lahore-based business technology services provider and a brand of ONLYZER. It sells domain registration and transfer, web and shared hosting, business email on your own domain, Microsoft 365 setup, migration, security and support, managed cloud on LoxaMail Cloud, AWS and Google Cloud, WHOIS lookup, and AI/app services. Founded in 2007, it bills in rupees or dollars and provides 24/7 support.
+
+Base URL: https://loxamail.com/
+
+LoxaMail operates from 122L Johar Town, Lahore, Punjab, Pakistan. Phone: +92 302 4599997. Email: hello@loxamail.com. Client area: https://billing.loxamail.com/login.
+
+Important notes:
+
+- LoxaMail is the trading brand; ONLYZER is the parent company.
+- Prices are shown in rupees by default and can also be viewed in dollars.
+- A domain is a separate product and is not automatically included with a hosting plan.
+- Support is answered 24/7 by phone and ticket; email replies are within one working day.
+- Each public page below has a Markdown version at the same path with `/index.md` appended.
+
+## Company
+
+- [Overview](index.md): Who LoxaMail is, what it sells and where it is based.
+- [About LoxaMail](about/index.md): History since 2007, values, office and contact details.
+- [Contact LoxaMail](contact/index.md): Phone, email, office address and the right route for each enquiry.
+- [Privacy policy](privacy/index.md): How account, billing and support information is handled.
+- [Terms of service](terms/index.md): Terms governing use of LoxaMail services.
+
+## Domains
+
+- [Domain registration](domains/index.md): Search and register names across 343 extensions with DNS management and renewal reminders.
+- [Domain transfer](domain-transfer/index.md): Move a domain to LoxaMail without taking the live site offline.
+- [Domain pricing](domain-pricing/index.md): Registration, renewal and transfer prices side by side in rupees or dollars.
+- [WHOIS lookup](whois/index.md): Read the public registry record for any domain.
+
+## Hosting and cloud
+
+- [Web hosting](web-hosting/index.md): Shared, business and cloud hosting on NVMe storage with free SSL and free migration.
+- [Shared hosting](shared-hosting/index.md): Entry-level NVMe hosting for first sites, portfolios and small blogs.
+- [Managed cloud](managed-cloud/index.md): Managed servers on LoxaMail Cloud, AWS and Google Cloud.
+
+## Email and Microsoft 365
+
+- [Business email](business-email/index.md): Mailboxes on your own domain with authentication and ongoing administration.
+- [Microsoft 365 services](microsoft-365/index.md): Microsoft 365 deployment and configuration.
+- [Email migration](migration/index.md): Planned moves from hosting email or legacy systems to Microsoft 365.
+- [Email security](security/index.md): MFA, SPF, DKIM and DMARC configuration.
+- [Managed support](support/index.md): Ongoing administration for users, mailboxes, domains and email configuration.
+- [Business email service detail](services/business-email/index.md): Managed Microsoft 365 business email service.
+
+## AI and app services
+
+- [AI and app services](ai-apps-services/index.md): Free, open software installed and maintained on your own server.
+
+## Full reference
+
+- [llms-full.txt](llms-full.txt): All verified LoxaMail facts in one concise file.

@@ -9,10 +9,14 @@ import RevealSection from "@/components/marketing/RevealSection";
 import FaqPanel from "@/components/marketing/FaqPanel";
 import CtaBanner from "@/components/marketing/CtaBanner";
 import WhoisRecordGraphic from "@/components/marketing/WhoisRecordGraphic";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
 
 const execAsync = promisify(exec);
 
-export const metadata = { title: "WHOIS Lookup — LoxaMail" };
+export async function generateMetadata() {
+  return managedPathMetadata("/whois");
+}
 
 const explanations = [
   { title: "Registrar", text: "The company the domain is registered through. It is who the owner pays and who can move or release the name — not necessarily who runs the website." },
@@ -118,6 +122,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
   return (
     <>
       <Header />
+      <SeoPageExtras path="/whois" />
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">
           <div className="absolute inset-0 bg-grid" />

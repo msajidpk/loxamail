@@ -9,7 +9,14 @@ import ManagedCloudUseCases from "@/components/marketing/ManagedCloudUseCases";
 import ManagedCloudDataCentres from "@/components/marketing/ManagedCloudDataCentres";
 import { Check, Server, Headphones, Code2, ShieldCheck, Cpu, LayoutGrid, LifeBuoy, Zap, Wallet, Sparkles, Gauge, Mail, Globe, BarChart3, Leaf, Wind, HardHat, BatteryCharging, Headset, MessageCircleQuestion, Phone, ArrowRight } from "lucide-react";
 
-export const metadata = { title: "Managed Cloud — LoxaMail" };
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/managed-cloud");
+}
 
 const heroChips = [
   "Unlimited websites on every server",
@@ -266,12 +273,12 @@ const greenHosting = [
 ];
 
 const keepExploring = [
-  { title: "Managed support", tone: "emerald", icon: LifeBuoy, text: "Ongoing administration, security and email configuration, handled for you.", href: "/services/support" },
+  { title: "Managed support", tone: "emerald", icon: LifeBuoy, text: "Ongoing administration, security and email configuration, handled for you.", href: "/support" },
   { title: "Business email", tone: "violet", icon: Mail, text: "Mailboxes on your own domain, plus Google Workspace and Microsoft 365.", href: "/business-email" },
   { title: "Web hosting", tone: "blue", icon: Server, text: "Autoscaling hosting for one or a few sites, when you do not need a whole server.", href: "/web-hosting" },
 ];
 
-const faqItems = [
+export const faqItems = [
   { q: "What are managed cloud servers?", a: "Managed cloud servers give you the power of cloud hosting without the extra work. You do not manage the server, install software or keep it updated; we do that, and support helps whenever you need it. You control all your sites through our control panel, with a free CDN, bulk website management and automatic migrations." },
   { q: "Which cloud should I choose?", a: "LoxaMail Cloud gives you the most storage and bandwidth for the price, at the same price in all eight locations. Choose AWS or Google Cloud when you want their infrastructure or need a region they offer, such as Mumbai, Bahrain or the UAE. Management, the control panel and support are the same on all three." },
   { q: "What level of support is included?", a: "Full access to our technical support team, 24/7, by live chat and tickets, plus documentation, video guides and an AI assistant in the control panel that can debug code and report usage statistics." },
@@ -288,6 +295,8 @@ export default function ManagedCloudPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/managed-cloud" />
+      <JsonLd data={faqJsonLd(faqItems)} />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">

@@ -19,7 +19,12 @@ import CtaBanner from "@/components/marketing/CtaBanner";
 import TransferCostCard from "@/components/marketing/TransferCostCard";
 import TransferPrices from "@/components/marketing/TransferPrices";
 
-export const metadata = { title: "Domain Transfer — LoxaMail" };
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/domain-transfer");
+}
 
 const perks = [
   { icon: Clock, text: "Adds a year to your term" },
@@ -212,6 +217,7 @@ export default function DomainTransferPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/domain-transfer" />
       <main className="overflow-hidden">
         <RevealSection id="top" className="relative bg-[#f7f9fc]">
           <div className="absolute inset-0 bg-grid" />

@@ -3,7 +3,12 @@ import Footer from "@/components/marketing/Footer";
 import SectionHeading from "@/components/marketing/SectionHeading";
 import CtaBanner from "@/components/marketing/CtaBanner";
 
-export const metadata = { title: "Domain Pricing — LoxaMail" };
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/domain-pricing");
+}
 
 const rows = [
   { ext: ".ai", tag: "Popular", register: "PKR 36,470", renew: "PKR 36,470", transfer: "PKR 36,470" },
@@ -19,6 +24,7 @@ export default function DomainPricingPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/domain-pricing" />
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">
           <div className="absolute inset-0 bg-grid" />

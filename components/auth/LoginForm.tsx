@@ -1,7 +1,13 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { signIn } from "next-auth/react";
+import { getSession, signIn } from "next-auth/react";
+import { ArrowRight, Lock, Mail } from "lucide-react";
+
+function safeCallback() {
+  const raw = new URLSearchParams(window.location.search).get("callbackUrl");
+  return raw && raw.startsWith("/") && !raw.startsWith("//") ? raw : null;
+}
 
 export default function LoginForm() {
   const [error, setError] = useState("");
@@ -14,47 +20,53 @@ export default function LoginForm() {
 
     const formData = new FormData(event.currentTarget);
 
-    // Where to land after signing in (e.g. /login?callbackUrl=/domains/register).
-    // Only same-site paths are honoured so a crafted link cannot redirect out.
-    const rawCallback = new URLSearchParams(window.location.search).get("callbackUrl");
-    const callbackUrl =
-      rawCallback && rawCallback.startsWith("/") && !rawCallback.startsWith("//")
-        ? rawCallback
-        : null;
-
     const result = await signIn("credentials", {
       email: formData.get("email"),
       password: formData.get("password"),
       redirect: false,
-      ...(callbackUrl ? { callbackUrl } : {}),
     });
 
-    if (result?.error) {
+    if (!result?.ok) {
       setError("Invalid email or password.");
       setLoading(false);
       return;
     }
 
-    window.location.href = result?.url ?? callbackUrl ?? "/";
+    const session = await getSession();
+    const callbackUrl = safeCallback();
+
+    const destination =
+      callbackUrl ??
+      (session?.user?.internalRoles.length
+        ? "/admin"
+        : session?.user?.memberships.length
+          ? "/portal"
+          : "/no-access");
+
+    window.location.assign(destination);
   }
 
   return (
-    <form onSubmit={handleSubmit} className="w-full max-w-sm space-y-5">
+    <form onSubmit={handleSubmit} className="space-y-5">
       <div>
         <label
           htmlFor="email"
           className="mb-2 block text-sm font-medium text-slate-700"
         >
-          Email
+          Email address
         </label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          autoComplete="email"
-          required
-          className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-slate-600"
-        />
+        <div className="relative">
+          <Mail className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autoComplete="email"
+            placeholder="you@company.com"
+            required
+            className="w-full rounded-xl border border-slate-200 bg-white py-3 pr-4 pl-11 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-3 focus:ring-blue-500/10"
+          />
+        </div>
       </div>
 
       <div>
@@ -64,24 +76,36 @@ export default function LoginForm() {
         >
           Password
         </label>
-        <input
-          id="password"
-          name="password"
-          type="password"
-          autoComplete="current-password"
-          required
-          className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-slate-600"
-        />
+        <div className="relative">
+          <Lock className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autoComplete="current-password"
+            placeholder="Enter your password"
+            required
+            className="w-full rounded-xl border border-slate-200 bg-white py-3 pr-4 pl-11 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-3 focus:ring-blue-500/10"
+          />
+        </div>
       </div>
 
-      {error ? <p className="text-sm text-red-600">{error}</p> : null}
+      {error ? (
+        <p
+          role="alert"
+          className="rounded-lg border border-red-200 bg-red-50 px-3 py-2.5 text-sm text-red-700"
+        >
+          {error}
+        </p>
+      ) : null}
 
       <button
         type="submit"
         disabled={loading}
-        className="w-full rounded-lg bg-slate-950 px-4 py-3 font-medium text-white disabled:opacity-60"
+        className="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-sm shadow-blue-600/20 transition hover:bg-blue-700 disabled:opacity-60"
       >
         {loading ? "Signing in..." : "Sign in"}
+        {!loading ? <ArrowRight className="h-4 w-4" /> : null}
       </button>
     </form>
   );

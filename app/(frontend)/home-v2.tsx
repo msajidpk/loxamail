@@ -1,4 +1,6 @@
 import SectionHeading from "@/components/marketing/SectionHeading";
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
 import FaqAccordion from "@/components/marketing/FaqAccordion";
 import {
   Globe, Server, Mail, Cloud, ShieldCheck, Star, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
@@ -88,7 +90,7 @@ const testimonials = [
   { initials: "AI", name: "Ali Imran", site: "ghanigroup.com.pk", quote: "We moved a decade of infrastructure across in a single night with zero downtime. I was completely impressed with their professionalism and customer service." },
 ];
 
-const faqItems = [
+export const faqItems = [
   { q: "Which hosting plan should I choose?", a: "Personal Hosting suits a first website or a small project. Business Hosting adds room and cPanel; Windows Hosting is the one to pick if you run ASP.NET or MS SQL Server. Growing companies usually land on Cloud Hosting, where nothing is capped on CPU, RAM or processes. High-traffic stores and applications belong on a VPS, a cloud server or dedicated hardware — and you can move up at any time." },
   { q: "Can I transfer my existing domain to LoxaMail?", a: "Yes. We handle the transfer end to end and the new term is added to your current registration at no extra cost." },
   { q: "Will you migrate my site from my current host?", a: "Yes — for free. We move files, databases and mail, and switch DNS only after you have confirmed the copy works." },
@@ -102,6 +104,7 @@ const faqItems = [
 export default function HomeV2() {
   return (
     <main className="overflow-hidden">
+      <JsonLd data={faqJsonLd(faqItems)} />
       {/* Hero */}
       <section className="relative bg-[#f7f9fc]">
         <div className="absolute inset-0 bg-grid" />

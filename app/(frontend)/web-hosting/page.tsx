@@ -26,7 +26,15 @@ import {
   Phone,
 } from "lucide-react";
 
-export const metadata = { title: "Web Hosting — LoxaMail" };
+import Image from "next/image";
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/web-hosting");
+}
 
 const tones: Record<string, string> = {
   blue: "from-blue-500 to-indigo-600",
@@ -285,7 +293,7 @@ const relatedHosting = [
   },
 ];
 
-const faqItems = [
+export const faqItems = [
   {
     q: "Is a domain included?",
     a: "No. A domain is a separate thing you own, and we would rather sell it to you honestly than give it away and recover the cost at renewal. Buy one with a plan and the first year is half price; it renews at our normal published rate.",
@@ -320,6 +328,8 @@ export default function WebHostingPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/web-hosting" />
+      <JsonLd data={faqJsonLd(faqItems)} />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">
@@ -404,11 +414,13 @@ export default function WebHostingPage() {
                     ))}
                   </div>
 
-                  <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
-                    <img
+                  <div className="relative h-[clamp(240px,26vw,360px)] overflow-hidden rounded-[2rem] border border-slate-200 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
+                    <Image
                       src="/documents.jpg"
                       alt="A person working on a spreadsheet on a laptop at a shared table"
-                      className="h-full w-full object-cover"
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover"
                     />
                   </div>
                 </div>

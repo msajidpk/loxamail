@@ -2,12 +2,18 @@ import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
 import SectionHeading from "@/components/marketing/SectionHeading";
 
-export const metadata = { title: "Terms — LoxaMail" };
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/terms");
+}
 
 export default function TermsPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/terms" />
       <main>
         <section className="bg-white">
           <div className="mx-auto max-w-3xl px-6 py-20 sm:px-8 lg:py-28">

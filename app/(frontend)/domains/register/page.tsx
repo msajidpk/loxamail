@@ -4,7 +4,12 @@ import Footer from "@/components/marketing/Footer";
 import Header from "@/components/marketing/Header";
 import RegistrantCheckout from "@/components/domains/RegistrantCheckout";
 
-export const metadata = { title: "Complete registration — LoxaMail" };
+import { privateMetadata } from "@/lib/seo";
+
+export const metadata = privateMetadata(
+  "Complete Domain Registration",
+  "/domains/register",
+);
 
 export default async function DomainRegisterPage() {
   const session = await auth();

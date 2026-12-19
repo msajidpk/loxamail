@@ -7,7 +7,15 @@ import CtaBanner from "@/components/marketing/CtaBanner";
 import { Check, Globe, ShieldCheck, MousePointerClick, Mail, Database, Server, ArrowRightLeft, Headset } from "lucide-react";
 import PlansSection from "@/components/marketing/PlansSection";
 
-export const metadata = { title: "Shared Hosting — LoxaMail" };
+import Image from "next/image";
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/shared-hosting");
+}
 
 
 const sharedPlans = [
@@ -145,7 +153,7 @@ const notForYou = [
   { title: "Not for something that cannot go down", text: "We commit to 99.9% and we mean it, but anything where an hour of downtime costs real money belongs on a platform that autoscales." },
 ];
 
-const faqItems = [
+export const faqItems = [
   { q: "Is a domain included?", a: "No. A domain is a separate thing you own, and we would rather sell it to you honestly than give it away and recover the cost at renewal. Buy one with a plan and the first year is half price; it renews at our normal published rate." },
   { q: "Can I pay monthly?", a: "These plans are billed once a year. If you would rather pay monthly, cloud hosting is billed that way and can be cancelled at the end of any month." },
   { q: "Which plan should I start on?", a: "LXP1, unless you already know you need more than three mailboxes. One GB of space is more than most first sites use, and moving up later takes minutes and costs only the difference." },
@@ -159,6 +167,8 @@ export default function SharedHostingPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/shared-hosting" />
+      <JsonLd data={faqJsonLd(faqItems)} />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">
@@ -235,11 +245,13 @@ export default function SharedHostingPage() {
                   ))}
                 </div>
 
-                <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
-                  <img
+                <div className="relative h-[clamp(240px,26vw,360px)] overflow-hidden rounded-[2rem] border border-slate-200 shadow-[0_30px_80px_-30px_rgba(15,23,42,.25)]">
+                  <Image
                     src="/documents.jpg"
                     alt="A person working on a spreadsheet on a laptop at a shared table"
-                    className="h-full w-full object-cover"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover"
                   />
                 </div>
               </div>

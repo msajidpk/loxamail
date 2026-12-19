@@ -8,7 +8,12 @@ import CtaBanner from "@/components/marketing/CtaBanner";
 import DomainSearchForm from "@/components/marketing/DomainSearchForm";
 import PopularExtensions from "@/components/marketing/PopularExtensions";
 
-export const metadata = { title: "Domain Registration — LoxaMail" };
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/domains");
+}
 
 const heroTlds = [
   { t: ".com", p: "PKR 4,500" },
@@ -88,6 +93,7 @@ export default function DomainsPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/domains" />
       <main className="overflow-hidden">
         <RevealSection className="relative bg-[#f7f9fc]">
           <div className="absolute inset-0 bg-grid" />

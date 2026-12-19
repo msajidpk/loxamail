@@ -2,12 +2,18 @@ import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
 import SectionHeading from "@/components/marketing/SectionHeading";
 
-export const metadata = { title: "Privacy — LoxaMail" };
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/privacy");
+}
 
 export default function PrivacyPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/privacy" />
       <main>
         <section className="bg-white">
           <div className="mx-auto max-w-3xl px-6 py-20 sm:px-8 lg:py-28">

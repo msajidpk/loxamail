@@ -1,176 +1,111 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { prisma } from "@/lib/db";
+import PageHeader from "@/components/ui/PageHeader";
+import StatusBadge from "@/components/ui/StatusBadge";
 
 export default async function AdminDashboardPage() {
-  const [
-    customers,
-    products,
-    orders,
-    services,
-    subscriptions,
-    invoices,
-    payments,
-    tickets,
-  ] = await Promise.all([
-    prisma.customerAccount.count(),
-    prisma.product.count(),
-    prisma.order.count(),
-    prisma.service.count(),
-    prisma.subscription.count(),
-    prisma.invoice.count(),
-    prisma.payment.count(),
-    prisma.ticket.count(),
-  ]);
+  const [accounts, users, memberships, contacts, recentAccounts] =
+    await Promise.all([
+      prisma.customerAccount.count(),
+      prisma.user.count(),
+      prisma.customerMembership.count(),
+      prisma.contact.count(),
+      prisma.customerAccount.findMany({
+        orderBy: { createdAt: "desc" },
+        take: 5,
+        select: {
+          id: true,
+          displayName: true,
+          type: true,
+          status: true,
+          _count: { select: { memberships: true } },
+        },
+      }),
+    ]);
 
   const stats = [
-    {
-      label: "Customers",
-      value: customers,
-      href: "/admin/customers",
-    },
-    {
-      label: "Products",
-      value: products,
-      href: "/admin/products",
-    },
-    {
-      label: "Orders",
-      value: orders,
-      href: "/admin/orders",
-    },
-    {
-      label: "Services",
-      value: services,
-      href: "/admin/services",
-    },
-    {
-      label: "Subscriptions",
-      value: subscriptions,
-      href: "/admin/subscriptions",
-    },
-    {
-      label: "Invoices",
-      value: invoices,
-      href: "/admin/invoices",
-    },
-    {
-      label: "Payments",
-      value: payments,
-      href: "/admin/payments",
-    },
-    {
-      label: "Tickets",
-      value: tickets,
-      href: "/admin/tickets",
-    },
+    { label: "Customer accounts", value: accounts },
+    { label: "Users", value: users },
+    { label: "Account memberships", value: memberships },
+    { label: "Contacts", value: contacts },
   ];
 
   return (
     <div className="mx-auto max-w-7xl">
-      <div className="mb-8">
-        <p className="text-sm font-medium text-slate-500">
-          Overview
-        </p>
-
-        <h1 className="mt-1 text-3xl font-semibold tracking-tight text-slate-950">
-          Dashboard
-        </h1>
-
-        <p className="mt-2 text-sm text-slate-500">
-          Manage customers, products, services, billing and operations from
-          one place.
-        </p>
-      </div>
+      <PageHeader
+        eyebrow="Overview"
+        title="Dashboard"
+        description="Manage customer accounts, client logins and portal access."
+      />
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {stats.map((stat) => (
-          <Link
+          <div
             key={stat.label}
-            href={stat.href}
-            className="rounded-xl border border-slate-200 bg-white p-5 transition hover:border-slate-300 hover:shadow-sm"
+            className="rounded-xl border border-slate-200 bg-white p-5"
           >
-            <p className="text-sm font-medium text-slate-500">
-              {stat.label}
-            </p>
-
-            <p className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">
+            <p className="text-sm font-medium text-slate-500">{stat.label}</p>
+            <p className="mt-3 font-display text-3xl font-semibold tracking-tight text-slate-950">
               {stat.value}
             </p>
-
-            <p className="mt-3 text-xs font-medium text-slate-400">
-              View {stat.label.toLowerCase()}
-            </p>
-          </Link>
+          </div>
         ))}
       </div>
 
-      <div className="mt-8 grid gap-6 lg:grid-cols-2">
-        <section className="rounded-xl border border-slate-200 bg-white p-6">
-          <h2 className="text-lg font-semibold text-slate-950">
-            Business workflow
-          </h2>
+      <section className="mt-8 rounded-xl border border-slate-200 bg-white">
+        <div className="flex items-center justify-between border-b border-slate-200 px-6 py-5">
+          <div>
+            <h2 className="font-display text-lg font-semibold text-slate-950">
+              Recent accounts
+            </h2>
+            <p className="mt-1 text-sm text-slate-500">
+              Newest customer accounts in this workspace.
+            </p>
+          </div>
+          <Link
+            href="/admin/clients"
+            className="flex items-center gap-1.5 text-sm font-medium text-blue-600 hover:text-blue-700"
+          >
+            Manage clients
+            <ArrowUpRight className="h-4 w-4" />
+          </Link>
+        </div>
 
-          <p className="mt-2 text-sm leading-6 text-slate-500">
-            LoxaMail follows the core lifecycle from customer acquisition
-            through ordering, service delivery and billing.
-          </p>
-
-          <div className="mt-6 flex flex-wrap gap-2">
-            {[
-              "Customer",
-              "Product",
-              "Order",
-              "Service",
-              "Subscription",
-              "Invoice",
-              "Payment",
-            ].map((item) => (
-              <span
-                key={item}
-                className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600"
+        {recentAccounts.length === 0 ? (
+          <div className="px-6 py-12 text-center">
+            <p className="text-sm font-medium text-slate-900">
+              No customer accounts yet
+            </p>
+            <p className="mt-1 text-sm text-slate-500">
+              Create one from the Clients page to get started.
+            </p>
+          </div>
+        ) : (
+          <div className="divide-y divide-slate-100">
+            {recentAccounts.map((account) => (
+              <div
+                key={account.id}
+                className="flex flex-wrap items-center justify-between gap-3 px-6 py-4"
               >
-                {item}
-              </span>
+                <div>
+                  <p className="text-sm font-medium text-slate-900">
+                    {account.displayName}
+                  </p>
+                  <p className="mt-1 text-xs text-slate-500">
+                    {account._count.memberships} linked user
+                    {account._count.memberships === 1 ? "" : "s"}
+                  </p>
+                </div>
+                <div className="flex items-center gap-3">
+                  <StatusBadge value={account.type} />
+                  <StatusBadge value={account.status} />
+                </div>
+              </div>
             ))}
           </div>
-        </section>
-
-        <section className="rounded-xl border border-slate-200 bg-white p-6">
-          <h2 className="text-lg font-semibold text-slate-950">
-            Quick actions
-          </h2>
-
-          <div className="mt-5 grid gap-3 sm:grid-cols-2">
-            <Link
-              href="/admin/customers"
-              className="rounded-lg border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-slate-50"
-            >
-              Manage customers
-            </Link>
-
-            <Link
-              href="/admin/products"
-              className="rounded-lg border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-slate-50"
-            >
-              Manage products
-            </Link>
-
-            <Link
-              href="/admin/orders"
-              className="rounded-lg border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-slate-50"
-            >
-              View orders
-            </Link>
-
-            <Link
-              href="/admin/invoices"
-              className="rounded-lg border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-slate-50"
-            >
-              View invoices
-            </Link>
-          </div>
-        </section>
-      </div>
+        )}
+      </section>
     </div>
   );
 }

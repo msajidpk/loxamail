@@ -48,7 +48,7 @@ INCLUDE=(
   public
   README.md
   AGENTS.md
-  LOXAMAIL_MASTER_SPEC.md
+  DELIVERY_SPEC.md
 )
 
 EXISTING=()

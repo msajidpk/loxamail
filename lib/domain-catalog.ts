@@ -3,8 +3,8 @@
  *
  * Every price below mirrors a value already published on the marketing pages
  * (`/domains`, `/domain-pricing` and `PopularExtensions`). Do not add prices
- * that are not written there — pricing is a business decision recorded in
- * LOXAMAIL_MASTER_SPEC.md and must not be invented in code.
+ * that are not written there — pricing is a business decision supplied by the
+ * owner and must not be invented in code.
  */
 
 export type DomainTld = {

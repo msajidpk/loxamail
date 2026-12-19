@@ -6,7 +6,14 @@ import FaqAccordion from "@/components/marketing/FaqAccordion";
 import CtaBanner from "@/components/marketing/CtaBanner";
 import { Check, MapPin, Phone, Mail } from "lucide-react";
 
-export const metadata = { title: "About — LoxaMail" };
+import JsonLd from "@/components/seo/JsonLd";
+import { faqJsonLd } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
+
+export async function generateMetadata() {
+  return managedPathMetadata("/about");
+}
 
 const quickFacts = ["Lahore, Pakistan", "Invoices in rupees", "24/7 support"];
 
@@ -78,7 +85,7 @@ const whatWeDo = [
   {
     title: "Looking after it",
     text: "Backups, malware scanning, SSL and updates, handled for you rather than left on your list.",
-    href: "/services/support",
+    href: "/support",
   },
 ];
 
@@ -93,7 +100,7 @@ const contactDetails = [
   { icon: Mail, label: "Email", value: "hello@loxamail.com", href: "mailto:hello@loxamail.com" },
 ];
 
-const faqItems = [
+export const faqItems = [
   {
     q: "How long have you been running?",
     a: "Since 2007. The business has not changed hands and has not been merged into anybody else in that time.",
@@ -120,6 +127,8 @@ export default function AboutPage() {
   return (
     <>
       <Header />
+      <SeoPageExtras path="/about" />
+      <JsonLd data={faqJsonLd(faqItems)} />
 
       <main className="overflow-hidden">
         <section className="relative bg-[#f7f9fc]">

@@ -1,7 +1,12 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
+import JsonLd from "@/components/seo/JsonLd";
+import SeoPageExtras from "@/components/seo/SeoPageExtras";
 import { getService, services } from "@/content/services";
+import { serviceJsonLd, servicePath } from "@/lib/seo";
+import { managedPathMetadata } from "@/lib/seo-store";
 
 type ServicePageProps = {
   params: Promise<{ slug: string }>;
@@ -9,6 +14,19 @@ type ServicePageProps = {
 
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: ServicePageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const service = getService(slug);
+
+  if (!service) {
+    return {};
+  }
+
+  return managedPathMetadata(servicePath(service));
 }
 
 export default async function ServicePage({ params }: ServicePageProps) {
@@ -22,6 +40,8 @@ export default async function ServicePage({ params }: ServicePageProps) {
   return (
     <>
       <Header />
+      <SeoPageExtras path={servicePath(service)} />
+      <JsonLd data={serviceJsonLd(service)} />
 
       <main className="overflow-hidden">
         <section className="bg-[#f7f9fc]">

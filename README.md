@@ -4,7 +4,7 @@ LoxaMail is a business technology services platform and brand of ONLYZER. The pr
 
 ## Source of truth
 
-Read [LOXAMAIL_MASTER_SPEC.md](LOXAMAIL_MASTER_SPEC.md) before making project changes. It records the approved architecture and decisions, along with open items marked TBD.
+Read [DELIVERY_SPEC.md](DELIVERY_SPEC.md) before making project changes. It records the feature currently being built and its done criteria.
 
 ## Development
 

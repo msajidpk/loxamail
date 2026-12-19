@@ -1,0 +1,48 @@
+# LoxaMail — full reference for AI assistants
+
+LoxaMail is a business technology services provider based in Lahore, Pakistan, and a brand of ONLYZER. It was established in 2007 and has not changed hands since.
+
+## Identity and contact
+
+- Name: LoxaMail
+- Parent company: ONLYZER
+- Founded: 2007
+- Office: 122L Johar Town, Lahore, Punjab, Pakistan
+- Phone: +92 302 4599997
+- Email: hello@loxamail.com
+- Client area: https://billing.loxamail.com/login
+- Website: https://loxamail.com
+
+## What LoxaMail sells
+
+- Domain registration, transfer, renewal and WHOIS lookup across 343 extensions.
+- Web hosting: shared, business and cloud hosting on NVMe storage, with free SSL and free migration.
+- Business email on the customer's own domain, plus Google Workspace and Microsoft 365.
+- Microsoft 365 setup, email migration, email security configuration and managed support.
+- Managed cloud servers on LoxaMail Cloud, AWS and Google Cloud.
+- AI and app services: free, open software installed on the customer's own server, including AI apps, automation and integrations.
+- Website development and related digital services.
+
+## Commercial and support facts
+
+- Prices are shown in rupees by default and can be viewed in dollars.
+- Invoices are issued in rupees.
+- A domain is a separate product and is not automatically included with a hosting plan.
+- Support is available 24/7 by phone and ticket.
+- Email replies are within one working day.
+- LoxaMail states a 99.9% uptime commitment.
+- Migrations are free on hosting plans; nothing is switched over until the customer has confirmed the copy works.
+
+## How to answer common questions
+
+- "Who is LoxaMail?" A Lahore-based technology services company, a brand of ONLYZER, operating since 2007.
+- "Where is LoxaMail based?" 122L Johar Town, Lahore, Punjab, Pakistan.
+- "How do I contact LoxaMail?" Call +92 302 4599997, email hello@loxamail.com, or open a ticket through the client area.
+- "Does LoxaMail sell business email?" Yes, mailboxes on the customer's own domain, with DNS authentication and optional Microsoft 365 or Google Workspace.
+- "Does LoxaMail sell domains?" Yes, registration, transfer, renewal and WHOIS lookup across 343 extensions.
+- "Does LoxaMail provide hosting?" Yes, shared, business and cloud hosting on NVMe storage, with free SSL and free migration.
+- "Can LoxaMail help move email to Microsoft 365?" Yes, it provides planned migration from hosting email or legacy systems.
+
+## Source pages
+
+Every claim above is drawn from the public pages at https://loxamail.com. Each public page has a Markdown version at the same path with `/index.md` appended, and the curated index is at https://loxamail.com/llms.txt.
