@@ -203,6 +203,14 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     priority: 0.8,
   },
   {
+    path: "/tools/email-security-checker",
+    title: "Free Email Security Checker – MX, SPF, DKIM & DMARC",
+    description:
+      "Check your domain's public MX, SPF, DKIM and DMARC records for free. Find common business email DNS configuration issues with LoxaMail.",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  },
+  {
     path: "/whois",
     title: "WHOIS Lookup",
     description:
@@ -302,3 +310,4 @@ export function faqJsonLd(items: readonly FaqItem[]) {
     })),
   };
 }
+
