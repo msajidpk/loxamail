@@ -99,6 +99,10 @@ export default function Footer() {
             </h2>
 
             <div className="mt-4 space-y-3 text-sm text-slate-500">
+              <Link className="block hover:text-slate-950" href="/tools/email-security-checker">
+                Free Email Security Checker
+              </Link>
+
               <Link className="block hover:text-slate-950" href="/login">
                 Client Login
               </Link>
