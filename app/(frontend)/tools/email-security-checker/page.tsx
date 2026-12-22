@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
+import { EmailResourceLinks } from "@/components/marketing/EmailResourcePage";
 import EmailSecurityChecker from "@/components/marketing/EmailSecurityChecker";
 import SeoPageExtras from "@/components/seo/SeoPageExtras";
 import { managedPathMetadata } from "@/lib/seo-store";
@@ -118,7 +119,11 @@ export default function EmailSecurityPage() {
           </div>
         </section>
         <section className="mx-auto max-w-7xl px-6 py-14 sm:px-8 lg:px-10">
-          <div className="rounded-3xl bg-slate-950 p-8 text-white sm:p-10">
+          <h2 className="mb-6 text-2xl font-bold text-slate-950">
+            More free email resources
+          </h2>
+          <EmailResourceLinks current={path} />
+          <div className="mt-8 rounded-3xl bg-slate-950 p-8 text-white sm:p-10">
             <h2 className="text-2xl font-bold sm:text-3xl">
               Need help configuring your business email?
             </h2>
