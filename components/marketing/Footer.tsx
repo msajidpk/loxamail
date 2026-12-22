@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { emailResources } from "@/content/email-resources";
 
 export default function Footer() {
   return (
@@ -21,15 +22,11 @@ export default function Footer() {
               setup, migration, security and ongoing support.
             </p>
 
-            <p className="mt-5 text-xs text-slate-400">
-              A product of ONLYZER.
-            </p>
+            <p className="mt-5 text-xs text-slate-400">A product of ONLYZER.</p>
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold text-slate-950">
-              Services
-            </h2>
+            <h2 className="text-sm font-semibold text-slate-950">Services</h2>
 
             <div className="mt-4 space-y-3 text-sm text-slate-500">
               <Link
@@ -46,33 +43,22 @@ export default function Footer() {
                 Business Email
               </Link>
 
-              <Link
-                className="block hover:text-slate-950"
-                href="/migration"
-              >
+              <Link className="block hover:text-slate-950" href="/migration">
                 Migration
               </Link>
 
-              <Link
-                className="block hover:text-slate-950"
-                href="/security"
-              >
+              <Link className="block hover:text-slate-950" href="/security">
                 Security
               </Link>
 
-              <Link
-                className="block hover:text-slate-950"
-                href="/support"
-              >
+              <Link className="block hover:text-slate-950" href="/support">
                 Support
               </Link>
             </div>
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold text-slate-950">
-              Company
-            </h2>
+            <h2 className="text-sm font-semibold text-slate-950">Company</h2>
 
             <div className="mt-4 space-y-3 text-sm text-slate-500">
               <Link className="block hover:text-slate-950" href="/about">
@@ -94,14 +80,25 @@ export default function Footer() {
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold text-slate-950">
-              LoxaMail
-            </h2>
+            <h2 className="text-sm font-semibold text-slate-950">LoxaMail</h2>
 
             <div className="mt-4 space-y-3 text-sm text-slate-500">
-              <Link className="block hover:text-slate-950" href="/tools/email-security-checker">
+              <Link
+                className="block hover:text-slate-950"
+                href="/tools/email-security-checker"
+              >
                 Free Email Security Checker
               </Link>
+
+              {emailResources.map((resource) => (
+                <Link
+                  key={resource.path}
+                  href={resource.path}
+                  className="block hover:text-slate-950"
+                >
+                  {resource.heading}
+                </Link>
+              ))}
 
               <Link className="block hover:text-slate-950" href="/login">
                 Client Login
