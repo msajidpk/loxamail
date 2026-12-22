@@ -1,5 +1,6 @@
 import {
   checkEmailSecurity,
+  checkMx,
   normalizeDomain,
   normalizeSelector,
   publicDnsResolver,
@@ -45,7 +46,10 @@ export async function GET(request: Request) {
         { error: "Request cancelled." },
         { status: 408, headers },
       );
-    const results = await checkEmailSecurity(domain, selector, resolver);
+    const results =
+      params.get("type") === "mx"
+        ? [await checkMx(domain, resolver)]
+        : await checkEmailSecurity(domain, selector, resolver);
     return Response.json({ domain, results }, { headers });
   } catch {
     return Response.json(
