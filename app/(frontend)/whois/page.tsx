@@ -1,5 +1,3 @@
-import { exec } from "node:child_process";
-import { promisify } from "node:util";
 import Link from "next/link";
 import { Clock, Lock, Search, ShieldCheck, TriangleAlert, UserX } from "lucide-react";
 import Header from "@/components/marketing/Header";
@@ -11,8 +9,7 @@ import CtaBanner from "@/components/marketing/CtaBanner";
 import WhoisRecordGraphic from "@/components/marketing/WhoisRecordGraphic";
 import { managedPathMetadata } from "@/lib/seo-store";
 import SeoPageExtras from "@/components/seo/SeoPageExtras";
-
-const execAsync = promisify(exec);
+import { lookupWhois } from "@/lib/whois";
 
 export async function generateMetadata() {
   return managedPathMetadata("/whois");
@@ -69,46 +66,10 @@ function normalizeDomain(input: string | null): string | null {
   return trimmed;
 }
 
-async function lookupWhois(domain: string): Promise<string> {
-  try {
-    const { stdout, stderr } = await execAsync(`whois ${domain}`, { timeout: 10000 });
-    return (stdout || stderr || "").trim();
-  } catch (e) {
-    const err = e as { stdout?: string; stderr?: string; message?: string };
-    return (err?.stdout || err?.stderr || err?.message || "").trim() || "Lookup failed";
-  }
-}
-
-function extractWhoisField(text: string, patterns: RegExp[]): string | null {
-  for (const re of patterns) {
-    const m = text.match(re);
-    if (m && m[1]) return m[1].trim();
-  }
-  return null;
-}
-
-function parseWhois(text: string) {
-  const verisignSection = text.includes('# whois.verisign-grs.com') ? text.split('# whois.verisign-grs.com')[1] : text;
-  const ns = Array.from(verisignSection.matchAll(/^\s*Name Server:\s*([^\s#]+)/gmi))
-    .map((m) => m[1].trim())
-    .filter((v, i, a) => a.indexOf(v) === i)
-    .map((v) => v.toLowerCase())
-    .slice(0, 2);
-  return {
-    registrar: extractWhoisField(text, [/Registrar:\s*(.+)/i, /registrar:\s*(.+)/i, /Sponsoring Registrar:\s*(.+)/i]),
-    registered: extractWhoisField(text, [/Creation Date:\s*(.+)/i, /Created:\s*(.+)/i, /Registered on:\s*(.+)/i, /Domain Registration Date:\s*(.+)/i]),
-    updated: extractWhoisField(text, [/Updated Date:\s*(.+)/i, /Last Modified:\s*(.+)/i, /Last Updated:\s*(.+)/i, /modified:\s*(.+)/i]),
-    expires: extractWhoisField(text, [/Registry Expiry Date:\s*(.+)/i, /Expiration Date:\s*(.+)/i, /Expires:\s*(.+)/i, /Expiry Date:\s*(.+)/i]),
-    nameservers: ns.length ? ns.join(", ") : null,
-    status: extractWhoisField(text, [/Domain Status:\s*(.+)/i, /Status:\s*(.+)/i]),
-    raw: text,
-  };
-}
-
 export default async function WhoisPage({ searchParams }: { searchParams?: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const domain = normalizeDomain(typeof sp?.domain === "string" ? sp.domain : Array.isArray(sp?.domain) ? sp.domain[0] : null);
-  const result = domain ? parseWhois(await lookupWhois(domain)) : null;
+  const result = domain ? await lookupWhois(domain) : null;
 
   const rows = [
     { label: "Registrar", value: result?.registrar },
