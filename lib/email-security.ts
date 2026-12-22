@@ -91,18 +91,14 @@ async function lookup<T>(
   }
 }
 
-export async function checkEmailSecurity(
-  domain: string,
-  selector: string | null,
-  dns: Dns,
-): Promise<CheckResult[]> {
-  const mx = lookup(
+export function checkMx(domain: string, dns: Pick<Dns, "resolveMx">) {
+  return lookup(
     "MX",
     () => dns.resolveMx(domain),
     (items) => {
-      const records = items.map(
-        (row) => `${row.priority} ${row.exchange || "."}`,
-      );
+      const records = [...items]
+        .sort((a, b) => a.priority - b.priority)
+        .map((row) => `${row.priority} ${row.exchange || "."}`);
       if (!items.length)
         return result("MX", "missing", "No explicit MX record was found.");
       if (items.some((row) => !row.exchange || row.exchange === ".")) {
@@ -121,6 +117,14 @@ export async function checkEmailSecurity(
       );
     },
   );
+}
+
+export async function checkEmailSecurity(
+  domain: string,
+  selector: string | null,
+  dns: Dns,
+): Promise<CheckResult[]> {
+  const mx = checkMx(domain, dns);
   const spf = lookup(
     "SPF",
     () => dns.resolveTxt(domain),
