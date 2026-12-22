@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { emailResources } from "@/content/email-resources";
 import { site } from "@/content/site";
 import { services, type Service } from "@/content/services";
 
@@ -12,13 +13,7 @@ type PageSeo = {
 };
 
 export type SeoChangeFrequency =
-  | "always"
-  | "hourly"
-  | "daily"
-  | "weekly"
-  | "monthly"
-  | "yearly"
-  | "never";
+  "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
 
 export type SeoPageDefault = {
   path: string;
@@ -154,6 +149,13 @@ export function servicePath(service: Service) {
 }
 
 export const publicSeoDefaults: SeoPageDefault[] = [
+  ...emailResources.map(({ path, title, description }): SeoPageDefault => ({
+    path,
+    title,
+    description,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  })),
   {
     path: "/",
     title: "Domains, Hosting & Business Email in Lahore",
@@ -310,4 +312,3 @@ export function faqJsonLd(items: readonly FaqItem[]) {
     })),
   };
 }
-
