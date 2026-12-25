@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { site } from "@/content/site";
 import {
   homeTitle,
+  brandIcons,
   homeDescription,
   organizationJsonLd,
   pageMetadata,
@@ -26,6 +27,26 @@ describe("LoxaMail brand SEO", () => {
     expect(organizationJsonLd.sameAs).toContain(site.facebookUrl);
     expect(organizationJsonLd).not.toHaveProperty("aggregateRating");
     expect(existsSync("public/brand/loxamail-logo.webp")).toBe(true);
+  });
+
+  it("ships the declared browser and Apple icons at the expected dimensions", () => {
+    expect(brandIcons).toEqual({
+      icon: [
+        { url: "/favicon.ico", type: "image/x-icon" },
+        { url: "/favicon-96.png", sizes: "96x96", type: "image/png" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    });
+    for (const [file, expected] of [["favicon-96.png", 96], ["apple-touch-icon.png", 180]] as const) {
+      const png = readFileSync(`public/${file}`);
+      expect(png.subarray(1, 4).toString()).toBe("PNG");
+      expect(png.readUInt32BE(16)).toBe(expected);
+      expect(png.readUInt32BE(20)).toBe(expected);
+    }
+    const ico = readFileSync("public/favicon.ico");
+    expect(ico.readUInt16LE(2)).toBe(1);
+    expect(ico.readUInt16LE(4)).toBe(3);
+    expect(existsSync("public/brand/loxamail-monogram.webp")).toBe(true);
   });
 
   it("puts the brand first on the homepage and preserves service title format", () => {

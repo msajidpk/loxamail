@@ -4,6 +4,7 @@ import { Inter, Space_Grotesk } from "next/font/google";
 import JsonLd from "@/components/seo/JsonLd";
 import {
   organizationJsonLd,
+  brandIcons,
   homeTitle,
   pageMetadata,
 } from "@/lib/seo";
@@ -25,6 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
     }),
     metadataBase: new URL(settings.canonicalUrl),
     applicationName: settings.siteName,
+    icons: brandIcons,
   };
 }
 

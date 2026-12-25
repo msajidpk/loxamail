@@ -2,6 +2,7 @@
 
 import { Search, RefreshCcw, FileText, Globe } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 const domainsMenu = [
@@ -25,18 +26,20 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl">
-      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-6 sm:px-8 lg:px-10">
-        <Link href="/" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-[11px] bg-blue-600 text-sm font-bold text-white">
-            L
-          </span>
-
-          <span className="font-display text-xl font-semibold tracking-[-.04em] text-slate-950">
-            LoxaMail
-          </span>
+      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-2 px-4 sm:px-8 lg:px-6 xl:px-10">
+        <Link href="/" className="flex shrink-0 items-center">
+          <Image
+            src="/brand/loxamail-logo.webp"
+            alt="LoxaMail"
+            width={2048}
+            height={682}
+            className="h-auto w-[124px] sm:w-[156px] xl:w-[180px]"
+            unoptimized
+            loading="eager"
+          />
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-7">
           <div className="group relative">
             <button className="flex items-center gap-1.5 text-[13px] font-medium text-slate-600 transition hover:text-blue-600">
               Domains
@@ -75,7 +78,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-3">
           <Link
             href="/login"
             className="hidden rounded-full bg-blue-600 px-5 py-2.5 text-[13px] font-semibold text-white transition hover:bg-blue-700 sm:block"
@@ -85,7 +88,7 @@ export default function Header() {
 
           <Link
             href="/contact"
-            className="rounded-full bg-slate-950 px-5 py-2.5 text-[13px] font-semibold text-white transition hover:bg-blue-600"
+            className="rounded-full bg-slate-950 px-3 py-2.5 sm:px-5 text-[13px] font-semibold text-white transition hover:bg-blue-600"
           >
             Get Started
           </Link>
@@ -129,3 +132,4 @@ export default function Header() {
     </header>
   );
 }
+

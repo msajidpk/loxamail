@@ -7,6 +7,14 @@ export const siteUrl = "https://loxamail.com";
 export const homeTitle = "Microsoft 365, Business Email & Web Hosting";
 export const homeDescription = "LoxaMail, a brand of ONLYZER in Lahore, provides Microsoft 365, professional business email, email migration, security, domain registration and web hosting.";
 
+export const brandIcons: NonNullable<Metadata["icons"]> = {
+  icon: [
+    { url: "/favicon.ico", type: "image/x-icon" },
+    { url: "/favicon-96.png", sizes: "96x96", type: "image/png" },
+  ],
+  apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+};
+
 export function formatSeoTitle(title: string, path: string, siteName = site.name) {
   return path === "/" ? `${siteName} | ${title}` : `${title} | ${siteName}`;
 }
