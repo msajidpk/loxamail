@@ -4,8 +4,9 @@ import { Inter, Space_Grotesk } from "next/font/google";
 import JsonLd from "@/components/seo/JsonLd";
 import {
   organizationJsonLd,
+  brandIcons,
+  homeTitle,
   pageMetadata,
-  websiteJsonLd,
 } from "@/lib/seo";
 import { getSeoSettings } from "@/lib/seo-store";
 import "../globals.css";
@@ -18,13 +19,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     ...pageMetadata({
-      title: "Domains, Hosting & Business Email in Lahore",
+      title: homeTitle,
       description: settings.defaultDescription,
       path: "/",
       siteName: settings.siteName,
     }),
     metadataBase: new URL(settings.canonicalUrl),
     applicationName: settings.siteName,
+    icons: brandIcons,
   };
 }
 
@@ -34,7 +36,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${sans.variable} ${display.variable}`}>
-        <JsonLd data={[organizationJsonLd, websiteJsonLd]} />
+        <JsonLd data={organizationJsonLd} />
         {children}
       </body>
     </html>

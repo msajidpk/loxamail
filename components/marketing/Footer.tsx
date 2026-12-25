@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { emailResources } from "@/content/email-resources";
 
 export default function Footer() {
@@ -7,14 +8,15 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 py-14 sm:px-8 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <Link href="/" className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-[11px] bg-blue-600 text-sm font-bold text-white">
-                L
-              </span>
-
-              <span className="text-xl font-semibold tracking-[-.04em] text-slate-950">
-                LoxaMail
-              </span>
+            <Link href="/" className="inline-flex items-center">
+              <Image
+                src="/brand/loxamail-logo.webp"
+                alt="LoxaMail"
+                width={2048}
+                height={682}
+                className="h-auto w-[180px]"
+                unoptimized
+              />
             </Link>
 
             <p className="mt-5 max-w-sm text-sm leading-6 text-slate-500">

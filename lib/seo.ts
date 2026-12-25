@@ -4,6 +4,20 @@ import { site } from "@/content/site";
 import { services, type Service } from "@/content/services";
 
 export const siteUrl = "https://loxamail.com";
+export const homeTitle = "Microsoft 365, Business Email & Web Hosting";
+export const homeDescription = "LoxaMail, a brand of ONLYZER in Lahore, provides Microsoft 365, professional business email, email migration, security, domain registration and web hosting.";
+
+export const brandIcons: NonNullable<Metadata["icons"]> = {
+  icon: [
+    { url: "/favicon.ico", type: "image/x-icon" },
+    { url: "/favicon-96.png", sizes: "96x96", type: "image/png" },
+  ],
+  apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+};
+
+export function formatSeoTitle(title: string, path: string, siteName = site.name) {
+  return path === "/" ? `${siteName} | ${title}` : `${title} | ${siteName}`;
+}
 
 type PageSeo = {
   title: string;
@@ -38,7 +52,7 @@ export function pageMetadata({
   path,
   siteName = site.name,
 }: PageSeo): Metadata {
-  const fullTitle = `${title} | ${siteName}`;
+  const fullTitle = formatSeoTitle(title, path, siteName);
 
   return {
     title: fullTitle,
@@ -84,23 +98,34 @@ export function privateMetadata(title: string, path: string): Metadata {
 
 export const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "LocalBusiness",
   "@id": `${siteUrl}/#organization`,
   name: site.name,
-  url: siteUrl,
+  alternateName: site.alternateName,
+  url: `${siteUrl}/`,
+  logo: `${siteUrl}/brand/loxamail-logo.webp`,
+  sameAs: [site.facebookUrl, site.mapsUrl],
+  hasMap: site.mapsUrl,
   description: site.description,
   parentOrganization: {
     "@type": "Organization",
     name: site.company,
   },
   email: site.contactEmail,
-  telephone: "+923024599997",
+  telephone: site.telephone,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "122L Johar Town",
+    streetAddress: site.officeAddress,
+    postalCode: site.postalCode,
     addressLocality: "Lahore",
     addressRegion: "Punjab",
     addressCountry: "PK",
+  },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "09:30",
+    closes: "18:00",
   },
   areaServed: {
     "@type": "Country",
@@ -110,7 +135,7 @@ export const organizationJsonLd = {
     {
       "@type": "ContactPoint",
       contactType: "customer support",
-      telephone: "+923024599997",
+      telephone: site.telephone,
       email: site.contactEmail,
       availableLanguage: "en",
     },
@@ -136,8 +161,9 @@ export const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${siteUrl}/#website`,
-  url: siteUrl,
+  url: `${siteUrl}/`,
   name: site.name,
+  alternateName: site.alternateName,
   inLanguage: "en",
   publisher: { "@id": `${siteUrl}/#organization` },
 };
@@ -158,9 +184,8 @@ export const publicSeoDefaults: SeoPageDefault[] = [
   })),
   {
     path: "/",
-    title: "Domains, Hosting & Business Email in Lahore",
-    description:
-      "Domains, NVMe hosting, managed cloud, dedicated servers, business email and digital services — one provider, one invoice, engineered and supported in Lahore.",
+    title: homeTitle,
+    description: homeDescription,
     changeFrequency: "weekly",
     priority: 1,
   },

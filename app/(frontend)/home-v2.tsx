@@ -1,24 +1,25 @@
+import Link from "next/link";
 import SectionHeading from "@/components/marketing/SectionHeading";
 import JsonLd from "@/components/seo/JsonLd";
 import { faqJsonLd } from "@/lib/seo";
 import FaqAccordion from "@/components/marketing/FaqAccordion";
 import {
-  Globe, Server, Mail, Cloud, ShieldCheck, Star, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
+  Globe, Server, Mail, Cloud, ShieldCheck, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
 } from "lucide-react";
 
 const products = [
-  { title: "Domains", text: "Register, transfer and manage .com, .net and 343 extensions, with live search and prices in rupees or dollars." },
-  { title: "Web Hosting", text: "Four ways to be hosted, on NVMe storage, with free SSL and free migration on every one." },
-  { title: "Business Email", text: "Enterprise mail on your own domain — centrally administered, with retention and audit controls.", popular: true },
-  { title: "VPS Hosting", text: "Full root access on SSD and NVMe virtual servers, ready in minutes." },
-  { title: "Cloud Servers", text: "Elastic cores, RAM and storage for applications whose traffic refuses to sit still." },
-  { title: "Dedicated Servers", text: "Single-tenant hardware with anti-DDoS for regulated and high-load workloads." },
-  { title: "Cloud Hosting", text: "Managed cloud hosting with no CPU, RAM or process caps." },
-  { title: "WordPress Hosting", text: "A stack tuned for WordPress: LiteSpeed cache, one-click installs, staging and automatic core updates." },
-  { title: "Managed Cloud Servers", text: "Your own cloud server, built, patched, backed up and monitored by our engineers." },
-  { title: "Managed AWS Servers", text: "EC2 compute in any AWS region with isolated VPC networking — fully managed." },
-  { title: "Managed GCP Servers", text: "Google Cloud compute on the premium tier network, in the region you choose." },
-  { title: "Managed Magento Hosting", text: "A stack tuned for Magento 2 — Redis, Elasticsearch and dedicated resources." },
+  { title: "Domains", href: "/domains", text: "Register, transfer and manage .com, .net and 343 extensions, with live search and prices in rupees or dollars." },
+  { title: "Web Hosting", href: "/web-hosting", text: "Four ways to be hosted, on NVMe storage, with free SSL and free migration on every one." },
+  { title: "Business Email", href: "/business-email", text: "Enterprise mail on your own domain — centrally administered, with retention and audit controls.", popular: true },
+  { title: "VPS Hosting", href: "/web-hosting", text: "Full root access on SSD and NVMe virtual servers, ready in minutes." },
+  { title: "Cloud Servers", href: "/managed-cloud", text: "Elastic cores, RAM and storage for applications whose traffic refuses to sit still." },
+  { title: "Dedicated Servers", href: "/web-hosting", text: "Single-tenant hardware with anti-DDoS for regulated and high-load workloads." },
+  { title: "Cloud Hosting", href: "/web-hosting", text: "Managed cloud hosting with no CPU, RAM or process caps." },
+  { title: "WordPress Hosting", href: "/web-hosting", text: "A stack tuned for WordPress: LiteSpeed cache, one-click installs, staging and automatic core updates." },
+  { title: "Managed Cloud Servers", href: "/managed-cloud", text: "Your own cloud server, built, patched, backed up and monitored by our engineers." },
+  { title: "Managed AWS Servers", href: "/managed-cloud", text: "EC2 compute in any AWS region with isolated VPC networking — fully managed." },
+  { title: "Managed GCP Servers", href: "/managed-cloud", text: "Google Cloud compute on the premium tier network, in the region you choose." },
+  { title: "Managed Magento Hosting", href: "/managed-cloud", text: "A stack tuned for Magento 2 — Redis, Elasticsearch and dedicated resources." },
 ];
 
 const featuredPlans = [
@@ -109,34 +110,24 @@ export default function HomeV2() {
       <section className="relative bg-[#f7f9fc]">
         <div className="absolute inset-0 bg-grid" />
         <div className="relative mx-auto max-w-7xl px-6 pb-20 pt-14 sm:px-8 sm:pt-20 lg:px-10 lg:pb-28 lg:pt-24">
-          <p className="animate-fade-up text-sm font-semibold uppercase tracking-[.2em] text-blue-600">Complete web solutions since 2007</p>
-          <h1 className="animate-fade-up-delay-1 font-display mt-4 max-w-3xl text-[clamp(3.4rem,7vw,6.8rem)] font-semibold leading-[.95] tracking-[-0.065em] text-slate-950">
-            Build. Host. <span className="gradient-text">Grow.</span>
+          <p className="animate-fade-up text-sm font-semibold uppercase tracking-[.2em] text-blue-600">LoxaMail · A brand of ONLYZER</p>
+          <h1 className="animate-fade-up-delay-1 font-display mt-4 max-w-3xl text-[clamp(2.7rem,5.5vw,5.4rem)] font-semibold leading-[.95] tracking-[-0.065em] text-slate-950">
+            Microsoft 365, business email &amp; <span className="gradient-text">web hosting.</span>
           </h1>
 
           <div className="mt-16 grid items-start gap-14 lg:grid-cols-[1fr_.9fr]">
             <div>
               <p className="max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                Domains, NVMe hosting, managed cloud, dedicated servers, business
-                email and digital services — one provider, one invoice, engineered
-                and supported in Lahore.
+                LoxaMail helps businesses set up Microsoft 365, professional email,
+                email migration and security, domains and web hosting.
+                Speak to our team in Johar Town, Lahore.
               </p>
 
-              <div className="mt-8 grid grid-cols-2 gap-x-10 gap-y-6 border-t border-slate-200 pt-8">
-                <div>
-                  <p className="font-display text-2xl font-semibold text-slate-950">4.1</p>
-                  <div className="mt-1 flex gap-0.5 text-amber-400">{Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-4 w-4 fill-current" />)}</div>
-                  <p className="mt-1 text-xs text-slate-500">42 Google reviews</p>
-                </div>
-                <div>
-                  <p className="font-display text-2xl font-semibold text-slate-950">4.5</p>
-                  <div className="mt-1 flex gap-0.5 text-amber-400">{Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-4 w-4 fill-current" />)}</div>
-                  <p className="mt-1 text-xs text-slate-500">Excellent · 8 reviews</p>
-                </div>
-                <div>
-                  <p className="font-display text-2xl font-semibold text-slate-950">PSEB registered</p>
-                  <p className="mt-1 text-xs text-slate-500">Govt. of Pakistan</p>
-                </div>
+              <div className="mt-8 flex flex-wrap gap-3 border-t border-slate-200 pt-8">
+                <Link href="/microsoft-365" className="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">Microsoft 365</Link>
+                <Link href="/business-email" className="rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-950 hover:border-blue-600">Business Email</Link>
+                <Link href="/tools/email-security-checker" className="rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-950 hover:border-blue-600">Free Email Security Checker</Link>
+                <Link href="/contact" className="rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-950 hover:border-blue-600">Contact LoxaMail</Link>
               </div>
             </div>
 
@@ -171,7 +162,7 @@ export default function HomeV2() {
                 {p.popular ? <span className="rounded-full bg-blue-600 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-white">Popular</span> : null}
                 <h3 className={`font-display mt-4 text-xl font-semibold ${p.popular ? "text-white" : "text-slate-950"}`}>{p.title}</h3>
                 <p className={`mt-2 text-sm leading-6 ${p.popular ? "text-slate-400" : "text-slate-600"}`}>{p.text}</p>
-                <p className="mt-6 text-sm font-semibold text-blue-600 transition group-hover:translate-x-1">Explore {p.title.toLowerCase()} →</p>
+                <Link href={p.href} className="mt-6 inline-block text-sm font-semibold text-blue-600 transition group-hover:translate-x-1">Explore {p.title.toLowerCase()} →</Link>
               </article>
             ))}
           </div>
