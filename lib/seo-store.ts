@@ -4,6 +4,7 @@ import { site } from "@/content/site";
 import { prisma } from "@/lib/db";
 import {
   pageMetadata,
+  formatSeoTitle,
   publicSeoDefaults,
   siteUrl,
   type SeoChangeFrequency,
@@ -258,13 +259,13 @@ export async function managedPageMetadata(
       ...base.openGraph,
       url: canonical,
       siteName,
-      title: `${ogTitle} | ${siteName}`,
+      title: formatSeoTitle(ogTitle, defaults.path, siteName),
       description: ogDescription,
       images: override?.ogImage ? [{ url: override.ogImage }] : undefined,
     },
     twitter: {
       ...base.twitter,
-      title: ogTitle,
+      title: formatSeoTitle(ogTitle, defaults.path, siteName),
       description: ogDescription,
     },
     robots: {

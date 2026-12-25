@@ -1,3 +1,4 @@
+import { site } from "@/content/site";
 import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
 import SectionHeading from "@/components/marketing/SectionHeading";
@@ -324,9 +325,9 @@ export default function ContactPage() {
                   LoxaMail
                 </span>
                 <span className="relative block">
-                  122L Johar Town
+                  {site.officeAddress}
                   <br />
-                  Lahore, Punjab
+                  Lahore, Punjab {site.postalCode}
                   <br />
                   Pakistan
                 </span>
