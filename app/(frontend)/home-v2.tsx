@@ -3,6 +3,7 @@ import SectionHeading from "@/components/marketing/SectionHeading";
 import JsonLd from "@/components/seo/JsonLd";
 import { faqJsonLd } from "@/lib/seo";
 import FaqAccordion from "@/components/marketing/FaqAccordion";
+import DomainSearchForm from "@/components/marketing/DomainSearchForm";
 import {
   Globe, Server, Mail, Cloud, ShieldCheck, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
 } from "lucide-react";
@@ -131,19 +132,16 @@ export default function HomeV2() {
               </div>
             </div>
 
-            <form className="rounded-[2rem] border border-slate-200 bg-slate-950 p-8 text-white shadow-[0_30px_80px_-30px_rgba(15,23,42,.4)]">
+            <div className="rounded-[2rem] border border-slate-200 bg-slate-950 p-8 text-white shadow-[0_30px_80px_-30px_rgba(15,23,42,.4)]">
               <h3 className="font-display text-xl font-semibold">Find your domain</h3>
               <p className="mt-2 text-sm text-slate-400">Check any name and we suggest the extensions worth holding beside it, with the real price of each.</p>
-              <div className="mt-6 flex gap-2.5 rounded-full border border-white/10 bg-white/10 p-2">
-                <input className="flex-1 bg-transparent px-4 py-3 text-sm outline-none placeholder:text-slate-500" placeholder="yourname.com" />
-                <button className="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold transition hover:bg-blue-500">Search</button>
-              </div>
+              <DomainSearchForm className="mt-6 max-w-xl text-slate-950" />
               <div className="mt-6 flex flex-wrap gap-2">
                 {[".com", ".net", ".org", ".co", ".io", ".shop"].map((tld) => (
                   <span key={tld} className="rounded-full border border-white/10 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:border-blue-400 hover:text-white">{tld}</span>
                 ))}
               </div>
-            </form>
+            </div>
           </div>
         </div>
       </section>
