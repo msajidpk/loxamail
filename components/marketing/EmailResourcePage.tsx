@@ -4,6 +4,7 @@ import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
 import SeoPageExtras from "@/components/seo/SeoPageExtras";
 import { emailResources } from "@/content/email-resources";
+import EmailResourceContactLink from "@/components/marketing/EmailResourceContactLink";
 
 export function EmailResourceLinks({ current }: { current?: string }) {
   return (
@@ -31,6 +32,26 @@ export function EmailResourceLinks({ current }: { current?: string }) {
           </Link>
         ))}
     </nav>
+  );
+}
+
+export function FreeEmailToolsSection() {
+  return (
+    <section className="border-y border-slate-200 bg-slate-50" aria-labelledby="free-email-tools">
+      <div className="mx-auto max-w-7xl px-6 py-14 sm:px-8 lg:px-10">
+        <h2 id="free-email-tools" className="text-3xl font-bold tracking-tight text-slate-950">
+          Free business email tools and migration guide
+        </h2>
+        <p className="mt-3 max-w-3xl leading-7 text-slate-600">
+          Check your email DNS, draft SPF and DMARC records, find your mail
+          servers, calculate email costs and plan a Microsoft 365 migration.
+          No account is required.
+        </p>
+        <div className="mt-6">
+          <EmailResourceLinks />
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -86,6 +107,14 @@ export default function EmailResourcePage({
                   .
                 </p>
               )}
+              {path === "/tools/dmarc-record-generator" && (
+                <p className="mt-6 text-sm leading-6 text-slate-600">
+                  Reference:{" "}
+                  <a className="font-semibold text-blue-700 underline" href="https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure">
+                    Microsoft Learn DMARC configuration
+                  </a>.
+                </p>
+              )}
               {path === "/tools/spf-record-generator" && (
                 <p className="mt-6 text-sm leading-6 text-slate-600">
                   Reference:{" "}
@@ -138,12 +167,7 @@ export default function EmailResourcePage({
               and support for your business.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact"
-                className="rounded-xl bg-blue-600 px-5 py-3 font-semibold hover:bg-blue-700"
-              >
-                Contact LoxaMail
-              </Link>
+              <EmailResourceContactLink source={path} />
               <Link
                 href="/business-email"
                 className="font-medium text-blue-200 underline underline-offset-4"

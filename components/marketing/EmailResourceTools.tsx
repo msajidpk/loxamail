@@ -9,6 +9,7 @@ import {
 } from "@/lib/email-tools";
 import type { CheckResult } from "@/lib/email-security";
 import { migrationTasks } from "@/content/email-resources";
+import { trackEmailToolCompleted } from "@/lib/email-tool-analytics";
 
 const field =
   "mt-2 w-full rounded-xl border border-slate-300 bg-white px-3 py-3 text-slate-950 focus-visible:outline-2 focus-visible:outline-blue-600";
@@ -101,6 +102,7 @@ export function MxLookup() {
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "Lookup failed");
       setResult(data);
+      trackEmailToolCompleted("mx-record-lookup");
     } catch (e) {
       setError(
         e instanceof Error && e.name !== "TimeoutError"
@@ -216,6 +218,7 @@ export function RecordGenerator({ kind }: { kind: "spf" | "dmarc" }) {
               alignment: get("alignment"),
             }),
       );
+      trackEmailToolCompleted(kind === "spf" ? "spf-record-generator" : "dmarc-record-generator");
     } catch (e) {
       setError(e instanceof Error ? e.message : "Invalid input.");
     }
@@ -343,6 +346,7 @@ export function EmailCostCalculator() {
         currency: get("currency"),
         compare: get("existing") !== "",
       });
+      trackEmailToolCompleted("business-email-cost-calculator");
     } catch (e) {
       setError(e instanceof Error ? e.message : "Invalid cost.");
     }

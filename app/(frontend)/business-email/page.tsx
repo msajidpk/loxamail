@@ -42,6 +42,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { faqJsonLd } from "@/lib/seo";
 import { managedPathMetadata } from "@/lib/seo-store";
 import SeoPageExtras from "@/components/seo/SeoPageExtras";
+import { FreeEmailToolsSection } from "@/components/marketing/EmailResourcePage";
 
 export async function generateMetadata() {
   return managedPathMetadata("/business-email");
@@ -802,6 +803,8 @@ export default function BusinessEmailPage() {
             <FaqAccordion items={faqItems} />
           </div>
         </section>
+
+        <FreeEmailToolsSection />
 
         <CtaBanner
           eyebrow="Get started"

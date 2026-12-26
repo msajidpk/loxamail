@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import type { CheckResult } from "@/lib/email-security";
+import { trackEmailToolCompleted } from "@/lib/email-tool-analytics";
 
 const statusLabels: Record<CheckResult["status"], string> = {
   found: "Published",
@@ -49,6 +50,7 @@ export default function EmailSecurityChecker() {
           typeof data.error === "string" ? data.error : "Lookup failed.",
         );
       setResult(data);
+      trackEmailToolCompleted("email-security-checker");
     } catch (err) {
       setError(
         err instanceof Error && err.name === "TimeoutError"

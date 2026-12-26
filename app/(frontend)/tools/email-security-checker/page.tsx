@@ -3,6 +3,7 @@ import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
 import { EmailResourceLinks } from "@/components/marketing/EmailResourcePage";
 import EmailSecurityChecker from "@/components/marketing/EmailSecurityChecker";
+import EmailResourceContactLink from "@/components/marketing/EmailResourceContactLink";
 import SeoPageExtras from "@/components/seo/SeoPageExtras";
 import { managedPathMetadata } from "@/lib/seo-store";
 
@@ -48,12 +49,12 @@ export default function EmailSecurityPage() {
           <div className="grid items-start gap-10 lg:grid-cols-[0.85fr_1.15fr]">
             <div>
               <h1 className="max-w-xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">
-                Free email security checker
+                Free email security checker: SPF, DKIM &amp; DMARC
               </h1>
               <p className="mt-5 max-w-lg text-lg leading-8 text-slate-600">
-                Check the public MX, SPF, DKIM and DMARC records for your
-                business domain. Find configuration issues before they become
-                email delivery problems.
+                Check public MX, SPF, DKIM and DMARC DNS records for your
+                business domain. Identify common email authentication and
+                mail-routing configuration issues before troubleshooting delivery.
               </p>
               <p className="mt-5 text-sm font-medium text-slate-700">
                 Free to use. No account required.
@@ -83,6 +84,31 @@ export default function EmailSecurityPage() {
                   </p>
                 </article>
               ))}
+            </div>
+            <div className="mt-10 max-w-3xl space-y-4">
+              <h2 className="text-2xl font-bold text-slate-950">
+                How to check your business email DNS
+              </h2>
+              <ol className="list-decimal space-y-3 pl-6 leading-7 text-slate-600">
+                <li>Enter your domain name, such as example.com, without an email address or web page path.</li>
+                <li>Add a DKIM selector if your email provider supplies one, then run the check.</li>
+                <li>Review each record separately. A missing record, a lookup error and an untested DKIM selector require different follow-up.</li>
+                <li>Compare the published values with the exact configuration in your provider&apos;s administration console before making changes.</li>
+              </ol>
+              <h3 className="font-semibold text-slate-950">Example: investigating email authentication</h3>
+              <p className="leading-7 text-slate-600">
+                If an MX record is present but SPF is missing, incoming mail may
+                still work while outbound sender authentication needs attention.
+                A published DKIM key is not evidence that every message is signed.
+                Check message headers and legitimate sending sources with your
+                administrator before tightening DMARC policy.
+              </p>
+              <p className="leading-7 text-slate-600">
+                Use the <Link href="/tools/spf-record-generator" className="font-semibold text-blue-700 underline">SPF record generator</Link> or{" "}
+                <Link href="/tools/dmarc-record-generator" className="font-semibold text-blue-700 underline">DMARC record generator</Link> to prepare a draft,
+                and the <Link href="/tools/mx-record-lookup" className="font-semibold text-blue-700 underline">MX record lookup</Link> to investigate incoming mail routing.
+                None of these tools changes your DNS.
+              </p>
             </div>
             <div className="mt-8 max-w-3xl space-y-5">
               <h2 className="text-2xl font-bold text-slate-950">
@@ -133,12 +159,7 @@ export default function EmailSecurityPage() {
               that could affect your business email.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact"
-                className="rounded-xl bg-blue-600 px-5 py-3 font-semibold hover:bg-blue-700"
-              >
-                Contact LoxaMail
-              </Link>
+              <EmailResourceContactLink source={path} />
               <Link
                 href="/business-email"
                 className="font-medium text-blue-200 underline underline-offset-4"

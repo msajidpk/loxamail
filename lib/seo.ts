@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 import { services, type Service } from "@/content/services";
 
 export const siteUrl = "https://loxamail.com";
-export const homeTitle = "Microsoft 365, Business Email & Web Hosting";
+export const homeTitle = "Web Hosting, Domains, Business Email & Microsoft 365";
 export const homeDescription = "LoxaMail, a brand of ONLYZER in Lahore, provides Microsoft 365, professional business email, email migration, security, domain registration and web hosting.";
 
 export const brandIcons: NonNullable<Metadata["icons"]> = {
@@ -140,6 +140,32 @@ export const organizationJsonLd = {
       availableLanguage: "en",
     },
   ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "LoxaMail services",
+    itemListElement: [
+      { name: "Domain registration", path: "/domains" },
+      { name: "Domain transfer", path: "/domain-transfer" },
+      { name: "Web hosting", path: "/web-hosting" },
+      { name: "Shared hosting", path: "/shared-hosting" },
+      { name: "Managed cloud servers", path: "/managed-cloud" },
+      { name: "Business email", path: "/business-email" },
+      { name: "Microsoft 365", path: "/microsoft-365" },
+      { name: "Email migration", path: "/migration" },
+      { name: "Email security", path: "/security" },
+      { name: "Managed support", path: "/support" },
+      { name: "AI and app services", path: "/ai-apps-services" },
+    ].map(({ name, path }) => ({
+      "@type": "Offer",
+      url: `${siteUrl}${path}`,
+      itemOffered: {
+        "@type": "Service",
+        name,
+        url: `${siteUrl}${path}`,
+        provider: { "@id": `${siteUrl}/#organization` },
+      },
+    })),
+  },
   knowsAbout: [
     "Domain registration",
     "Domain transfer",

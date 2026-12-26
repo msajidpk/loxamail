@@ -4,6 +4,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { faqJsonLd } from "@/lib/seo";
 import FaqAccordion from "@/components/marketing/FaqAccordion";
 import DomainSearchForm from "@/components/marketing/DomainSearchForm";
+import { FreeEmailToolsSection } from "@/components/marketing/EmailResourcePage";
 import {
   Globe, Server, Mail, Cloud, ShieldCheck, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
 } from "lucide-react";
@@ -101,6 +102,9 @@ export const faqItems = [
   { q: "How do I pay, and can I pay in rupees?", a: "In rupees by Visa, Mastercard, JazzCash or Easypaisa through the client area. Annual billing is standard; multi-year terms cost less." },
   { q: "Can I cancel, and do you refund?", a: "You can cancel before renewal. We do not offer a money-back guarantee, so ask us anything you are unsure about before you buy." },
   { q: "How do I reach support?", a: "Phone, chat or ticket, 24 hours a day, every day of the year — answered by the people who run the platform." },
+  { q: "Can I register a domain, host my website and set up business email with LoxaMail?", a: "Yes. LoxaMail offers domain registration and transfer, web hosting and business email on your own domain. Review the separate plans, registration and renewal prices, and the configuration you need before ordering." },
+  { q: "What should I compare when choosing a web hosting provider?", a: "Consider the website platform, expected traffic, disk and resource limits, backups, SSL, migration scope, support and renewal charges. Compare the current plan terms rather than just the introductory price." },
+  { q: "Can LoxaMail help a small business move to Microsoft 365?", a: "LoxaMail provides Microsoft 365 setup, email migration, domain and DNS configuration, email security and ongoing administration. Use the free migration guide to prepare your mailbox inventory and cutover checklist, and request a quote based on your team’s needs." },
 ];
 
 export default function HomeV2() {
@@ -145,6 +149,8 @@ export default function HomeV2() {
           </div>
         </div>
       </section>
+
+      <FreeEmailToolsSection />
 
       {/* Platform grid */}
       <section className="bg-white">

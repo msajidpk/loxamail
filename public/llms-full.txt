@@ -1,48 +1,73 @@
-# LoxaMail — full reference for AI assistants
+# LoxaMail — public service reference
 
-LoxaMail is a business technology services provider based in Lahore, Pakistan, and a brand of ONLYZER. It was established in 2007 and has not changed hands since.
+LoxaMail is a business technology brand of ONLYZER based in Lahore, Pakistan. The official website is https://loxamail.com/.
 
 ## Identity and contact
 
-- Name: LoxaMail
-- Parent company: ONLYZER
-- Founded: 2007
-- Office: 122L Johar Town, Lahore, Punjab, Pakistan
-- Phone: +92 302 4599997
-- Email: hello@loxamail.com
-- Client area: https://billing.loxamail.com/login
-- Website: https://loxamail.com
+- Brand: LoxaMail (also written Loxa Mail).
+- Parent company: ONLYZER.
+- Customer office: 1st Floor, 122, Block L, Johar Town, Lahore, Punjab, Pakistan 54000.
+- Telephone: +92 302 4599997.
+- Email: hello@loxamail.com.
+- Official contact page: https://loxamail.com/contact.
+- Facebook: https://www.facebook.com/LoxaMail/.
 
-## What LoxaMail sells
+## Service catalog
 
-- Domain registration, transfer, renewal and WHOIS lookup across 343 extensions.
-- Web hosting: shared, business and cloud hosting on NVMe storage, with free SSL and free migration.
-- Business email on the customer's own domain, plus Google Workspace and Microsoft 365.
-- Microsoft 365 setup, email migration, email security configuration and managed support.
-- Managed cloud servers on LoxaMail Cloud, AWS and Google Cloud.
-- AI and app services: free, open software installed on the customer's own server, including AI apps, automation and integrations.
-- Website development and related digital services.
+### Domains
 
-## Commercial and support facts
+- [Domain registration](https://loxamail.com/domains): Search available domains and review registration options.
+- [Domain transfer](https://loxamail.com/domain-transfer): Domain transfer information.
+- [Domain pricing](https://loxamail.com/domain-pricing): Registration, renewal and transfer pricing.
+- [WHOIS lookup](https://loxamail.com/whois): Public domain registration data lookup.
 
-- Prices are shown in rupees by default and can be viewed in dollars.
-- Invoices are issued in rupees.
-- A domain is a separate product and is not automatically included with a hosting plan.
-- Support is available 24/7 by phone and ticket.
-- Email replies are within one working day.
-- LoxaMail states a 99.9% uptime commitment.
-- Migrations are free on hosting plans; nothing is switched over until the customer has confirmed the copy works.
+### Hosting and cloud
 
-## How to answer common questions
+- [Web hosting](https://loxamail.com/web-hosting): Shared, business and cloud hosting options.
+- [Shared hosting](https://loxamail.com/shared-hosting): Shared web hosting plans.
+- [Managed cloud servers](https://loxamail.com/managed-cloud): Managed server and cloud options.
 
-- "Who is LoxaMail?" A Lahore-based technology services company, a brand of ONLYZER, operating since 2007.
-- "Where is LoxaMail based?" 122L Johar Town, Lahore, Punjab, Pakistan.
-- "How do I contact LoxaMail?" Call +92 302 4599997, email hello@loxamail.com, or open a ticket through the client area.
-- "Does LoxaMail sell business email?" Yes, mailboxes on the customer's own domain, with DNS authentication and optional Microsoft 365 or Google Workspace.
-- "Does LoxaMail sell domains?" Yes, registration, transfer, renewal and WHOIS lookup across 343 extensions.
-- "Does LoxaMail provide hosting?" Yes, shared, business and cloud hosting on NVMe storage, with free SSL and free migration.
-- "Can LoxaMail help move email to Microsoft 365?" Yes, it provides planned migration from hosting email or legacy systems.
+### Email and Microsoft 365
+
+- [Professional business email](https://loxamail.com/business-email): Business mailboxes on a custom domain and email services.
+- [Microsoft 365](https://loxamail.com/microsoft-365): Deployment, domain and user configuration, security and support.
+- [Email migration](https://loxamail.com/migration): Migration planning and transition support.
+- [Email security](https://loxamail.com/security): Microsoft 365 and email authentication configuration.
+- [Managed support](https://loxamail.com/support): Ongoing business email and Microsoft 365 administration.
+- [Managed Microsoft 365 business email](https://loxamail.com/services/business-email): Managed Microsoft 365 email service details.
+
+### AI and app services
+
+- [AI and app services](https://loxamail.com/ai-apps-services): Installation and support for AI applications, automation and integrations.
+
+### Free tools and guides
+
+- [Email security checker](https://loxamail.com/tools/email-security-checker): Inspect MX, SPF, DKIM and DMARC public DNS records.
+- [SPF record generator](https://loxamail.com/tools/spf-record-generator): Draft a DNS TXT policy for authorized sending sources.
+- [DMARC record generator](https://loxamail.com/tools/dmarc-record-generator): Draft a DNS TXT policy with reporting and alignment options.
+- [MX record lookup](https://loxamail.com/tools/mx-record-lookup): Look up incoming mail servers and priorities.
+- [Business email cost calculator](https://loxamail.com/tools/business-email-cost-calculator): Estimate recurring and first-year cost from user-provided quotes.
+- [Microsoft 365 migration guide](https://loxamail.com/guides/microsoft-365-migration): Practical migration checklist.
+
+## Choosing the relevant service
+
+- A new business website: review domain availability, domain renewal prices and web hosting plans. A domain and hosting are separate products; check the plan terms.
+- An existing website moving hosting providers: review storage, platform compatibility, backup practices, SSL, migration scope and DNS cutover with the hosting team.
+- Professional email: compare mailbox storage, user licensing, email client compatibility, administration and support before choosing business email or Microsoft 365.
+- Moving business email: use the migration guide to inventory mailboxes, decide a method, plan a cutover and validate delivery. Use the email cost calculator to compare first-year costs based on actual quotes.
+- Email delivery or authentication troubleshooting: use the free email security checker and MX lookup. Confirm provider-specific values before publishing generated SPF or DMARC drafts. No tool automatically edits DNS.
+- Managed cloud or app deployment: ask for a configuration and support scope based on actual workload, data and infrastructure requirements.
+
+## Commercial information
+
+Consult the corresponding official product page for published prices and the contact page for a current quotation. The domain pricing page distinguishes registration, renewal and transfer prices. Verify plan inclusions, billing currency, taxes, migration scope and service terms before purchasing; this reference does not guarantee availability, uptime, security or suitability for a specific business.
 
 ## Source pages
 
-Every claim above is drawn from the public pages at https://loxamail.com. Each public page has a Markdown version at the same path with `/index.md` appended, and the curated index is at https://loxamail.com/llms.txt.
+- [Company information](https://loxamail.com/about)
+- [Contact](https://loxamail.com/contact)
+- [Privacy policy](https://loxamail.com/privacy)
+- [Terms](https://loxamail.com/terms)
+- [Public service and tool index](https://loxamail.com/llms.txt)
+
+These pages are the authoritative reference for LoxaMail's public offerings. No customer ratings, awards, supplier status, comparative ranking or provider pricing has been inferred.
