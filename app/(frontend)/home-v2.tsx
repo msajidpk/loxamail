@@ -4,6 +4,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { faqJsonLd } from "@/lib/seo";
 import FaqAccordion from "@/components/marketing/FaqAccordion";
 import DomainSearchForm from "@/components/marketing/DomainSearchForm";
+import { FreeEmailToolsSection } from "@/components/marketing/EmailResourcePage";
 import {
   Globe, Server, Mail, Cloud, ShieldCheck, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
 } from "lucide-react";
@@ -145,6 +146,8 @@ export default function HomeV2() {
           </div>
         </div>
       </section>
+
+      <FreeEmailToolsSection />
 
       {/* Platform grid */}
       <section className="bg-white">
