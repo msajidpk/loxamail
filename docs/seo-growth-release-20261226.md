@@ -1,11 +1,8 @@
 # LoxaMail organic growth release — 26 December 2026
 
-## Verified baseline
+## Private performance reporting
 
-- Search Console, 26 Nov–23 Dec: 137 impressions, 1 click, 0.73% CTR, average position 20.34. All five tools indexed, sitemap last read 23 Dec without errors or warnings. No tool appeared in the Search Console page report.
-- GA4 property 570915694, 26 Nov–25 Dec: 16 sessions (8 organic social, 6 direct, 2 referral), no key events. GA4 reported one view of the business email cost calculator.
-- Current GA4 events include page_view, form_start and form_submit. A form submission is not proof a lead is delivered.
-- The existing contact action treats honeypot and missing-SMTP simulation as success. Verify production SMTP and manually reconcile actual inbound enquiries before reporting qualified leads. No backend or SMTP changes in this release.
+Keep Search Console and GA4 figures, account identifiers and conversion baselines in private owner reports, not in this public repository. Verify production SMTP and reconcile actual inbound enquiries before reporting qualified leads. A contact click or form submission is not proof of a delivered lead.
 
 ## On-page implementation
 - Add six visible internal links (five free tools and the migration guide) to homepage, business-email and service pages using the existing resource component. Preserve all current URLs and canonicals.
