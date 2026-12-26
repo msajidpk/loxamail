@@ -106,64 +106,64 @@ const benefits = [
     icon: Layers,
     tone: "blue",
     title: "We build the machine",
-    text: "You choose a size and a location; we build the server with the software already installed and send you the credentials.",
+    text: "Choose the deployment environment after reviewing software requirements, storage, location and access.",
   },
   {
     icon: Lock,
     tone: "violet",
     title: "Root access from day one",
-    text: "It is your server. SSH in, change what you like, install something else alongside it. We do not lock the box we sold you.",
+    text: "Review the administrative access available with your chosen server and plan changes carefully.",
   },
   {
     icon: RefreshCw,
     tone: "cyan",
     title: "We keep it running",
-    text: "Patching, restarts and the awkward upgrades. Tell us when you want a version bump and we do it rather than leaving you to it.",
+    text: "Agree the maintenance responsibilities, update procedure and version compatibility before launch.",
   },
   {
     icon: FileText,
     tone: "amber",
     title: "Your keys, your costs",
-    text: "Where a model provider is involved, the key is yours and you pay them directly. We never sit between you and the bill.",
+    text: "When an external model is used, review its separate charges and manage the API key securely.",
   },
   {
     icon: ShieldCheck,
     tone: "emerald",
     title: "Nothing shared, nothing read",
-    text: "Conversations, files and memory stay on your disk. We have no product that reads them and no reason to.",
+    text: "Identify where the application stores conversations and documents, and review any external integrations before connecting business data.",
   },
   {
     icon: Headset,
     tone: "rose",
     title: "Engineers, not scripts",
-    text: "Chat, phone and tickets 24/7, answered by people who have installed this software before.",
+    text: "Discuss supported applications, access and maintenance through our technical support channels.",
   },
 ];
 
 const faq = [
   {
     q: "Is the software itself free?",
-    a: "Yes. Every application on this page is free and open source. What you pay us for is the server, the install, and keeping it running — you could do all of it yourself, and some people do.",
+    a: "The service covers deployment and infrastructure rather than a per-seat software charge for the listed applications. Review each application's license and third-party usage terms.",
   },
   {
     q: "Who pays for the AI model?",
-    a: "You do, directly to whichever provider you choose. The key is yours and goes in your own configuration, so you set the spending limits and see the usage. We never see the key and we never mark up the model.",
+    a: "Model usage is billed separately by the selected provider under its terms. Keep the API key private and configure usage limits where available.",
   },
   {
     q: "Can I run more than one of these on a single server?",
-    a: "Usually yes, if the machine is big enough. Tell us what you want on it and we will size it — it is normally cheaper than running two.",
+    a: "Potentially. Compare the combined memory, storage and compute needs of the applications before selecting a server.",
   },
   {
     q: "Do you back these up?",
-    a: "Not by default. These are servers, and backups on a server are not included; where we help recover something it is a courtesy, not an obligation. Add Storage Hosting or Cloud Share as a backup target if the data matters.",
+    a: "Backups are not included by default on these servers. Plan a separate backup destination and restoration procedure for important information.",
   },
   {
     q: "What happens if I want to leave?",
-    a: "It is your server and your data. Take a copy off it whenever you like, and we will help you move it. There is no contract and nothing is locked to us.",
+    a: "Prepare an export and backup of your data before relocating an application or ending a server subscription.",
   },
   {
     q: "Can you install something not on this list?",
-    a: "Often, yes. If it is open software that runs on Linux, ask — we will tell you honestly whether we can support it properly or whether you would be better running it yourself.",
+    a: "Contact us with the application's requirements and license so we can assess compatibility and support scope.",
   },
 ];
 
@@ -191,10 +191,7 @@ export default function AiAppsPage() {
                 </h1>
 
                 <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                  Each of these is free, open software. What we sell is the
-                  machine it runs on, the install, and keeping it running — so
-                  your data stays on a disk you pay for, and nobody meters you
-                  per seat.
+                  Deploy selected AI and self-hosted applications with help setting up the infrastructure. Evaluate data storage, third-party model usage and ongoing maintenance before connecting business workflows.
                 </p>
 
                 <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-slate-700">
@@ -252,8 +249,7 @@ export default function AiAppsPage() {
                 title="Rule most of it out in ten seconds"
               />
               <p className="max-w-md text-base leading-7 text-slate-600 lg:justify-self-end">
-                If none of these is you, tell us the job and we will say which of
-                them does it — including when the answer is none of them.
+                Describe the workflow you want to improve, the tools it must integrate with and the information it will handle.
               </p>
             </div>
 
@@ -297,8 +293,7 @@ export default function AiAppsPage() {
                 title="What you get whichever you pick"
               />
               <p className="max-w-md text-base leading-7 text-slate-600 lg:justify-self-end">
-                The software is free and open. What you are paying for is
-                everything around it.
+                Compare the infrastructure, deployment tasks and maintenance arrangements separately from the software license.
               </p>
             </div>
 
@@ -334,7 +329,7 @@ export default function AiAppsPage() {
               <SectionHeading
                 eyebrow="FAQ"
                 title="Questions before you pick"
-                lead="The things people ask about self-hosting these. If yours is not here, ask an engineer."
+                lead="Prepare for hosting AI applications by reviewing access, updates, backup and provider charges."
               />
 
               <div className="relative mt-10 overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-sm">
@@ -348,7 +343,7 @@ export default function AiAppsPage() {
                   Still have questions?
                 </h3>
                 <p className="relative mt-2 text-sm leading-6 text-slate-600">
-                  Our engineers answer around the clock, before and after you order.
+                  Ask our team about the application&apos;s requirements and the proposed server configuration.
                 </p>
 
                 <ul className="relative mt-6 space-y-3 border-t border-slate-100 pt-6">
@@ -405,7 +400,7 @@ export default function AiAppsPage() {
 
         <CtaBanner
           title="Tell us what you want it to do."
-          body="Describe the job and we will name the software, the size of machine it needs and the price — including when the honest answer is that you do not need a server at all."
+          body="Describe the business workflow and expected usage so we can discuss suitable software, hosting resources and a quotation."
           ctaLabel="Talk to an engineer"
           ctaHref="/contact"
           secondaryLabel="See what we host"

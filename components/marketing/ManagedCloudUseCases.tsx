@@ -8,7 +8,7 @@ const useCases = [
     tab: "Magento stores",
     eyebrow: "Magento hosting",
     title: "Magento hosting with the stack pre-installed",
-    text: "Redis, Elasticsearch, PHP-FPM and OPcache come pre-installed and tuned for Magento, so a store is quick from its first page view, with business-class email included.",
+    text: "For Magento, evaluate catalogue size, concurrent checkouts, search indexing and database capacity. Review the available Redis, Elasticsearch and PHP configuration with our team.",
     points: [
       "Magento pre-installed",
       "Redis and Elasticsearch included",
@@ -20,7 +20,7 @@ const useCases = [
     tab: "WooCommerce stores",
     eyebrow: "WooCommerce hosting",
     title: "WooCommerce hosting built to sell",
-    text: "WooCommerce comes pre-installed on servers tuned for WordPress stores, with staging to test changes before your customers see them.",
+    text: "Plan a WooCommerce environment around the product catalogue, transaction volume and a staging workflow for store updates.",
     points: [
       "WooCommerce pre-installed",
       "One-click staging and cloning",
@@ -32,7 +32,7 @@ const useCases = [
     tab: "WordPress sites",
     eyebrow: "WordPress hosting",
     title: "Everything a WordPress site needs, without extra plugins",
-    text: "Staging, cloning, backups, an unlimited CDN, image and code optimisation, edge caching and bulk WordPress management are all included at no extra cost.",
+    text: "For WordPress, review caching, staging, backup and CDN features alongside the site's plugins and media usage.",
     points: [
       "One-click staging, then push to live",
       "Bulk manage themes, plugins and users",
@@ -44,7 +44,7 @@ const useCases = [
     tab: "Multiple sites",
     eyebrow: "Multiple sites",
     title: "Run every website from one server",
-    text: "Deploy as many websites as the server's resources allow, split disk space between them, and manage them all with filters built for large numbers of sites.",
+    text: "Allocate resources according to the combined needs of each site, with attention to disk usage and administrative access.",
     points: [
       "No website limits",
       "Split disk space per site",
@@ -56,7 +56,7 @@ const useCases = [
     tab: "Publishers",
     eyebrow: "Publishers",
     title: "Stay fast and online through traffic spikes",
-    text: "Servers built to handle sudden surges of visitors, with advanced DDoS protection and email, SSL, backups and a CDN built in.",
+    text: "Estimate demand during promotions or breaking news, then review network protection, capacity and recovery requirements.",
     points: [
       "Enterprise DDoS protection",
       "Free CDN and edge cache",

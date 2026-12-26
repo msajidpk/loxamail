@@ -141,37 +141,37 @@ const webmailFeatures = [
   {
     title: "AI writing assistant",
     icon: Sparkles,
-    text: "Turn a few bullet points into a finished email, summarise a long thread, suggest a reply, translate a message or search your mail in plain words. It runs on an AI provider key you choose, so your mail is not used to train public models.",
+    text: "Use the optional AI assistant to draft, summarize, translate or search messages. Review the selected provider's data handling and usage terms before enabling it.",
     badge: "Basic and Enhanced",
   },
   {
     title: "Schedule send",
     icon: CalendarClock,
-    text: "Write now and have the email arrive at nine tomorrow, or on the day a payment falls due, even weeks ahead.",
+    text: "Schedule messages for the planned follow-up date, while reviewing their content before sending.",
     badge: "Basic and Enhanced",
   },
   {
     title: "Snooze",
     icon: Clock,
-    text: "Clear a message out of the inbox until the moment you can deal with it, and get a reminder when it comes back.",
+    text: "Temporarily defer a message until the time you intend to handle it.",
     badge: "Basic and Enhanced",
   },
   {
     title: "Chat and video calls",
     icon: Video,
-    text: "One-to-one chat and video calls from inside webmail, with screen sharing, recording, password-protected rooms and a lobby for guests.",
+    text: "Use integrated conversations and meetings where the selected mailbox supports those features.",
     badge: "Enhanced",
   },
   {
     title: "Team chat by topic",
     icon: MessagesSquare,
-    text: "Group conversations sorted into channels and topics, so a decision made last month is easy to find again. Share files and code inline.",
+    text: "Organize team discussions by topic and keep related files with the conversation.",
     badge: "Enhanced",
   },
   {
     title: "Online booking page",
     icon: CalendarCheck,
-    text: "Share a link and let clients book a free slot in your calendar, with buffer times and a video call link sent automatically. No more back-and-forth to find a time.",
+    text: "Publish availability for meeting bookings and configure scheduling preferences.",
     badge: "Enhanced",
   },
 ];
@@ -197,12 +197,12 @@ const appClients = [
 ];
 
 const securityFeatures = [
-  { title: "Spam and virus filtering", icon: ShieldCheck, tone: "emerald", text: "Every incoming message is scanned before it reaches the inbox. Fine-tune it with your own allow and block lists for addresses, domains and IPs." },
-  { title: "Two-factor login", icon: KeyRound, tone: "blue", text: "Add a code from your phone to the password on webmail, and use separate app passwords for desktop and phone apps. Available on Basic and Enhanced." },
-  { title: "Encrypted connections", icon: Lock, tone: "indigo", text: "Webmail, IMAP, POP and SMTP all run over TLS 1.2 with forward secrecy, and mail to other servers is encrypted whenever they support it." },
-  { title: "Deleted mail recovery", icon: Trash2, tone: "amber", text: "A daily archive of every folder means a deleted message can be brought back: for 30 days on Basic, and a full year on Enhanced." },
-  { title: "Sign-in history", icon: History, tone: "violet", text: "Each user can see recent logins, and administrators are warned about suspicious access to accounts on the domain." },
-  { title: "Ad-free and private", icon: EyeOff, tone: "rose", text: "No ads in webmail, no mining of your messages, and passwords stored only as strong one-way hashes." },
+  { title: "Spam and virus filtering", icon: ShieldCheck, tone: "emerald", text: "Review spam filtering and configure approved or blocked addresses, domains and IPs as needed." },
+  { title: "Two-factor login", icon: KeyRound, tone: "blue", text: "Enable additional sign-in verification and review app-password requirements for connected devices." },
+  { title: "Encrypted connections", icon: Lock, tone: "indigo", text: "Use encrypted protocol settings for supported mail applications and review the connection requirements." },
+  { title: "Deleted mail recovery", icon: Trash2, tone: "amber", text: "Check the recovery window for your mailbox plan: Basic provides 30 days and Enhanced provides one year." },
+  { title: "Sign-in history", icon: History, tone: "violet", text: "Review available sign-in history and administrator notifications for unusual account activity." },
+  { title: "Ad-free and private", icon: EyeOff, tone: "rose", text: "Assess mailbox privacy and security settings as part of the onboarding process." },
 ];
 
 const adminFeatures = [
@@ -222,10 +222,10 @@ const adminFeatures = [
 ];
 
 const migrationSteps = [
-  { number: "1", title: "Tell us what you have", description: "Your domain, the mailboxes you want to move and where they are hosted today. We confirm the plan and a date with you." },
-  { number: "2", title: "We copy your mail", description: "We copy every folder from your old mailboxes while you carry on using them, so nobody stops working." },
-  { number: "3", title: "Point the domain at us", description: "The domain's mail records are pointed at your new mailboxes, so new mail starts arriving with us." },
-  { number: "4", title: "A final pass", description: "A second copy picks up anything that arrived during the switch, and your team signs in to the new mailboxes." },
+  { number: "1", title: "Tell us what you have", description: "Share the domain, mailbox inventory, source platform and any migration constraints." },
+  { number: "2", title: "We copy your mail", description: "Plan the initial copy of existing mail before changing the delivery records." },
+  { number: "3", title: "Point the domain at us", description: "Update the mail delivery records at the agreed time after validating the destination." },
+  { number: "4", title: "A final pass", description: "Reconcile messages that arrived during the change and verify user access on the new service." },
 ];
 
 const migrationSources = [
@@ -238,22 +238,22 @@ const migrationSources = [
 ];
 
 const planGuide = [
-  { title: "Shops, clinics and small offices", icon: Store, tone: "blue", text: "Professional addresses for a handful of people who mainly send and receive email and use webmail or a phone.", pick: "Basic" },
-  { title: "Growing companies and consultants", icon: Briefcase, tone: "violet", text: "Calendars shared across phones and laptops, client documents edited together, and a booking page for meetings.", pick: "Enhanced" },
-  { title: "Finance, legal and Outlook-first teams", icon: Scale, tone: "emerald", text: "People who work in Outlook all day, with calendar and contacts synced to every device and a year of deleted-mail recovery behind them.", pick: "Enhanced" },
-  { title: "Teams needing Google or Microsoft apps", icon: Layers, tone: "amber", text: "Give the few who need Docs, Meet, Teams or desktop Office a licence, and everyone else a mailbox from us on the same domain.", pick: "Mix with Google Workspace or Microsoft 365" },
+  { title: "Shops, clinics and small offices", icon: Store, tone: "blue", text: "For a small team that relies primarily on email, compare the Basic mailbox allocation and device access.", pick: "Basic" },
+  { title: "Growing companies and consultants", icon: Briefcase, tone: "violet", text: "For staff who collaborate on files or manage appointments, review the Enhanced feature set.", pick: "Enhanced" },
+  { title: "Finance, legal and Outlook-first teams", icon: Scale, tone: "emerald", text: "For frequent Outlook users, compare calendar synchronization, contacts and recovery requirements.", pick: "Enhanced" },
+  { title: "Teams needing Google or Microsoft apps", icon: Layers, tone: "amber", text: "For teams using specialized productivity applications, review mailbox and suite licensing per employee.", pick: "Mix with Google Workspace or Microsoft 365" },
 ];
 
 export const faqItems = [
-  { q: "Can I use my own domain name?", a: "Yes. Every mailbox uses your domain, such as name@yourcompany.pk. If you do not have a domain yet, you can register one with us first." },
-  { q: "Can different people be on different plans?", a: "Yes. Basic and Enhanced mailboxes can live on the same domain, and storage is pooled across them. You pay for each mailbox's plan, not the most expensive one." },
-  { q: "Will I lose email when I move to you?", a: "We copy every folder from your old provider before the domain is switched over, then run a second pass afterwards to pick up anything that arrived in between. Migration is free on every plan." },
-  { q: "What happens when a mailbox fills up?", a: "Add storage in 25 GB steps, up to 50 GB on Basic and 200 GB on Enhanced, or move spare space across from another mailbox in your pool." },
-  { q: "Does it work with Outlook?", a: "Yes. Basic and Enhanced connect to Outlook over IMAP for email, and Enhanced can add calendar and contacts with a free sync add-in." },
-  { q: "Can I get my email on my phone?", a: "Yes, on iPhone, Android and any standard mail app. Basic syncs email; Enhanced also syncs calendar and contacts over ActiveSync." },
-  { q: "How is this different from Google Workspace or Microsoft 365?", a: "Our mailboxes cost less than half of either entry plan and include webmail, calendars and document editing. If your team needs Google's apps or the Office desktop apps and Teams, we sell those too, and you can mix them with our mailboxes on one domain." },
-  { q: "Can I recover an email I deleted?", a: "Yes. Every folder is archived daily, and deleted mail can be restored for 30 days on Basic and for a year on Enhanced." },
-  { q: "How do I pay?", a: "In rupees, by Visa, Mastercard, JazzCash or Easypaisa, through the client area where your invoices are kept." },
+  { q: "Can I use my own domain name?", a: "Yes. Use a company-owned domain for your mailbox addresses; register one first if needed." },
+  { q: "Can different people be on different plans?", a: "Basic and Enhanced can share a domain. Review each employee's storage and feature needs before assigning plans." },
+  { q: "Will I lose email when I move to you?", a: "Migration is included on the advertised mailbox plans. Prepare the mailbox list and source access so the copy and cutover can be planned." },
+  { q: "What happens when a mailbox fills up?", a: "Additional mailbox storage is available in 25 GB increments within the stated Basic and Enhanced limits." },
+  { q: "Does it work with Outlook?", a: "Outlook can connect through supported IMAP settings. Review Enhanced synchronization options for contacts and calendars." },
+  { q: "Can I get my email on my phone?", a: "Standard mail apps can connect to the service. Compare the additional synchronization options of Enhanced." },
+  { q: "How is this different from Google Workspace or Microsoft 365?", a: "Choose according to the applications your team needs: email and calendar, shared documents, Teams, Google apps or desktop Office. Compare the current licensing and features rather than assuming one plan fits everyone." },
+  { q: "Can I recover an email I deleted?", a: "Review the mailbox recovery period: 30 days on Basic and one year on Enhanced." },
+  { q: "How do I pay?", a: "Check available payment methods and the total per mailbox before checkout." },
 ];
 
 export default function BusinessEmailPage() {
@@ -281,10 +281,7 @@ export default function BusinessEmailPage() {
               </h1>
 
               <p className="mt-8 max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                Give everyone on your team an address at yourcompany.pk, with
-                webmail, calendars, file storage and spam protection built in.
-                Mix plans on one domain, pay in rupees, and we move your existing
-                mail across for free.
+                Create a professional email identity for every employee under your company domain. Compare storage, calendar, file features and access requirements, with help planning a migration from your existing provider.
               </p>
 
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -330,19 +327,14 @@ export default function BusinessEmailPage() {
                 title="Two mailboxes, one domain, pay per person"
               />
               <p className="max-w-2xl text-lg leading-8 text-slate-600">
-                Prices are per mailbox per month. Put the whole team on one
-                plan, or mix both on the same domain and pay only for what each
-                person uses. Extra mailbox storage: PKR 270 per 25 GB, added to
-                any mailbox up to its plan&apos;s limit.
+                Plan mailbox subscriptions by role. Basic and Enhanced may be combined on a domain, and additional storage costs PKR 270 per 25 GB within the applicable limit.
               </p>
             </div>
 
             <PlansSection />
 
             <p className="mt-8 text-sm text-slate-500">
-              Prices are per mailbox per month and exclude taxes where they
-              apply. Longer terms are billed up front for the whole term.
-              Migration from your current provider is free on every plan.
+              Compare the price per mailbox, selected billing term, taxes and migration scope before ordering.
             </p>
           </div>
         </section>
@@ -352,31 +344,28 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Need a full office suite?"
               title="We also sell Google Workspace and Microsoft 365"
-              lead="If your team needs Google Docs and Meet, or the Office desktop apps and Teams, buy them from us and pay in rupees. You can also give only the people who need them a Google or Microsoft licence and put everyone else on our mailboxes, on the same domain."
+              lead="For teams that depend on a particular productivity suite, compare Microsoft 365 and Google Workspace licensing with standalone business email."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2">
               <ServiceCard
                 index="01"
                 title="Google Workspace"
-                text="Gmail on your domain with Drive, Docs, Sheets, Meet and Gemini built in. A good fit for teams that already work in Google's apps."
+                text="Consider Google Workspace when your team primarily works with Gmail, Docs, Sheets and Meet."
                 className="bg-[#eef9f3]"
                 icon={<Mail className="h-8 w-8" />}
               />
               <ServiceCard
                 index="02"
                 title="Microsoft 365"
-                text="Outlook and Exchange mailboxes with Teams, OneDrive and, on Standard and Premium, the Word, Excel and PowerPoint desktop apps."
+                text="Consider Microsoft 365 when your staff relies on Outlook, Exchange, Teams and the Office apps included in the selected license."
                 className="bg-[#fff4e8]"
                 icon={<Mailbox className="h-8 w-8" />}
               />
             </div>
 
             <p className="mt-8 text-sm text-slate-500">
-              Google Workspace and Microsoft 365 prices are their published list
-              prices on an annual commitment, and both are also available month
-              to month. Our Basic and Enhanced mailboxes cost less than half of
-              either entry plan — ours start at PKR 900 a mailbox.
+              Suite licensing depends on the selected plan and term. LoxaMail mailbox plans start at PKR 900 per mailbox per month.
             </p>
           </div>
         </section>
@@ -386,7 +375,7 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Compare every feature"
               title="What each mailbox includes"
-              lead="Side by side, so you can give each person the mailbox that suits how they work. Both can share one domain."
+              lead="Compare Basic and Enhanced against the needs of each mailbox user, including storage, collaboration and recovery."
             />
 
             <div className="mt-12 space-y-10">
@@ -441,7 +430,7 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Mix plans on one domain"
               title="Pay for the mailbox each person needs, not the most expensive one"
-              lead="Most offices have a few people who live in their inbox and many who check it twice a day. Put them on different plans under the same domain. Everyone keeps a normal address, and storage is pooled, so you can hand space to whoever needs it without paying for more."
+              lead="Build a mailbox inventory first. Identify users who need more storage or collaboration features and assign a suitable plan to each."
             />
 
             <div className="mt-12 overflow-hidden rounded-[2rem] border border-blue-100 bg-white p-6 shadow-xl shadow-blue-900/5 sm:p-8">
@@ -534,7 +523,7 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Documents and drive"
               title="Open, edit and share office files without an Office licence"
-              lead="Every Enhanced mailbox comes with 15 GB of private drive and a document editor in the browser. Open an attachment, edit it with a colleague at the same time, and send it back, all without leaving webmail."
+              lead="Enhanced includes a 15 GB drive and browser document editing. Review file-sharing permissions before inviting colleagues to collaborate."
             />
 
             <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -563,7 +552,7 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Apps and devices"
               title="Keep the email app you already use"
-              lead="Every mailbox works in webmail and in standard email apps. The plan decides how much syncs beyond email itself. Basic: IMAP · POP · SMTP. Enhanced adds ActiveSync, CalDAV and CardDAV."
+              lead="For every user, confirm the email protocol and whether their device also needs contact or calendar synchronization."
             />
 
             <div className="mt-12 flex flex-wrap gap-3">
@@ -608,7 +597,7 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Security and privacy"
               title="Private by default, protected at every login"
-              lead="Your email is not scanned for advertising and never sold. These are the protections behind every mailbox."
+              lead="Review these available controls when preparing accounts for staff, particularly sign-in security and message recovery."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -669,7 +658,7 @@ export default function BusinessEmailPage() {
               <SectionHeading
                 eyebrow="Free migration"
                 title="We move your existing mail across for you"
-                lead="Moving email is the part people put off. Tell us where your mail lives now and we do the move for you, on every plan, at no charge."
+                lead="Before switching providers, prepare a mailbox inventory and identify calendars, contacts or archives that may need a separate migration approach."
               />
 
               <h3 className="font-display mt-10 text-lg font-semibold text-slate-950">
@@ -700,7 +689,7 @@ export default function BusinessEmailPage() {
             <SectionHeading
               eyebrow="Which plan fits"
               title="Pick by how people work, not by job title"
-              lead="A quick guide. If you are unsure, tell us how your team works and we will suggest a mix."
+              lead="Choose a mailbox plan according to how each employee works, not just the number of accounts."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2">
@@ -735,7 +724,7 @@ export default function BusinessEmailPage() {
               <SectionHeading
                 eyebrow="Questions"
                 title="Business email, answered"
-                lead="What people usually ask before they move their email to us. Not sure which plan suits your team? Talk to us."
+                lead="Use these questions to prepare for licensing, device setup and mail migration."
               />
 
               <div className="relative mt-10 overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-sm">
@@ -809,7 +798,7 @@ export default function BusinessEmailPage() {
         <CtaBanner
           eyebrow="Get started"
           title="Put your email on your own domain this week"
-          body="Choose a plan for each person, and we will move your existing mail across for free."
+          body="Compare plans for your team and request help organizing the move to your new company email service."
           ctaLabel="Compare plans"
           ctaHref="#plans"
         />

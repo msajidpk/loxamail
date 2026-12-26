@@ -16,22 +16,22 @@ export async function generateMetadata() {
 }
 
 const explanations = [
-  { title: "Registrar", text: "The company the domain is registered through. It is who the owner pays and who can move or release the name — not necessarily who runs the website." },
-  { title: "Registered on", text: "The date the name was first registered. An old date is often a sign the owner intends to keep it." },
-  { title: "Last updated", text: "When the record last changed. A recent update usually means the nameservers, the contact details or the lock were altered." },
-  { title: "Expires", text: "When the current registration term ends. A name is not free the moment it expires — registries hold it for a grace period first, and it may be renewed at any point during that." },
-  { title: "Nameservers", text: "The servers that answer DNS questions for the domain. These tell you where the site and the email are pointed, which is often the thing people are really checking." },
-  { title: "Status", text: "Registry codes such as clientTransferProhibited, which means the domain is locked against transfers. A lock has to be lifted by the current registrar before a name can move." },
-  { title: "DNSSEC", text: "Whether the domain's DNS answers are cryptographically signed. Signed records are harder to tamper with in transit." },
+  { title: "Registrar", text: "The registration provider associated with the domain; this may differ from the hosting provider." },
+  { title: "Registered on", text: "The initial registration date recorded by the registry." },
+  { title: "Last updated", text: "The most recent update date shown in the domain record; the record does not always explain what changed." },
+  { title: "Expires", text: "The current registration expiry date. Availability after expiry depends on the extension's renewal and redemption rules." },
+  { title: "Nameservers", text: "The authoritative nameservers listed for the domain. They identify the DNS service, not necessarily the web or mail host." },
+  { title: "Status", text: "Domain status codes show registry restrictions, such as a transfer lock." },
+  { title: "DNSSEC", text: "DNSSEC information can indicate whether DNS records have a chain of cryptographic validation." },
 ];
 
 const publishedCards = [
-  { icon: UserX, title: "Contact details are usually hidden", text: "For most global extensions the registrant name, address, email and phone are redacted by default. Where the registrar publishes them we show them in full, and where it redacts them we show the redaction as it is." },
-  { icon: ShieldCheck, title: "Privacy protection goes further", text: "Where a registry permits it, privacy protection replaces the published contact details with a forwarding service. It is offered in the cart on the extensions that allow it." },
-  { icon: TriangleAlert, title: "Some registries publish more", text: "Country registries set their own rules, and a few still publish details that the global extensions redact. Those cannot be hidden by us or by a privacy service." },
-  { icon: Clock, title: "Records can lag", text: "A change made at a registrar takes time to appear in the public record. A lookup made minutes after an update may still show the old values." },
-  { icon: Search, title: "Not every extension answers", text: "Some country registries publish no machine-readable record at all. Where that happens we say we could not read one rather than guessing at it." },
-  { icon: Lock, title: "A blank record is not an available name", text: "No record can mean unregistered, or simply unpublished. So for a name with no record we ask the registrar, and offer registration only when it confirms the name is free." },
+  { icon: UserX, title: "Contact details are usually hidden", text: "Public registrant details depend on the extension and privacy policy. Redacted fields are not necessarily an error." },
+  { icon: ShieldCheck, title: "Privacy protection goes further", text: "Some registries permit privacy services that hide certain contact details; review eligibility." },
+  { icon: TriangleAlert, title: "Some registries publish more", text: "Country extensions have individual disclosure rules. Check the relevant registry policy." },
+  { icon: Clock, title: "Records can lag", text: "Public lookup results can lag behind updates made at the registrar." },
+  { icon: Search, title: "Not every extension answers", text: "Not every extension supplies a machine-readable public lookup." },
+  { icon: Lock, title: "A blank record is not an available name", text: "A missing record alone does not establish availability. Use the registrar availability check before attempting registration." },
 ];
 
 const whatNext = [
@@ -47,13 +47,13 @@ const exploring = [
 ];
 
 const faq = [
-  { q: "What is a WHOIS record?", a: "The public record a registry keeps about a registered domain. It says which registrar the name is registered through, when it was registered and when it expires, which nameservers answer for it, and whether it is locked." },
-  { q: "Why can I not see the owner's name?", a: "Most extensions redact the registrant's name, address, email and phone by default following data protection rules. That is the registry's decision, not ours, and a redacted record is the normal case rather than a fault." },
-  { q: "Does a blank record mean the domain is free?", a: "Not on its own. No record can mean the name is unregistered, or that the registry publishes nothing for that extension. When a lookup finds no record we check with the registrar, and only a name it confirms as free is shown with a price and a Register button." },
-  { q: "Why does the lookup fail for some .pk domains?", a: "Country registries each set their own rules and some publish no machine-readable record. Where we cannot read one we say so rather than showing an empty record as though it were an answer." },
-  { q: "What does clientTransferProhibited mean?", a: "The domain is locked against transfers at the registrar. It is on by default on most names and is a security feature, not a problem — the current registrar lifts it when you ask, and it has to be lifted before a transfer will run." },
-  { q: "The record shows the old details after I changed them.", a: "Changes take time to reach the public record, and lookups are cached along the way. Wait a little and try again; if it has not caught up within a day, ask us and we will check it at the registry." },
-  { q: "Can I hide my own details?", a: "Where the registry allows it, privacy protection is offered in the cart when you register or transfer. Some country registries publish details by policy and those cannot be hidden." },
+  { q: "What is a WHOIS record?", a: "A domain lookup shows registration information made public by the registry or registrar, such as nameservers, dates and status codes." },
+  { q: "Why can I not see the owner's name?", a: "Some registrant details are intentionally withheld under applicable privacy rules." },
+  { q: "Does a blank record mean the domain is free?", a: "No. The absence of a public record may have several causes. Check availability through the registration search." },
+  { q: "Why does the lookup fail for some .pk domains?", a: "Country-code registries publish different kinds of data and may not provide a machine-readable lookup." },
+  { q: "What does clientTransferProhibited mean?", a: "The code indicates a transfer restriction. Ask the current registrar how to remove it if you are authorized to move the domain." },
+  { q: "The record shows the old details after I changed them.", a: "Updates can take time to appear in cached or public records. Check with the current registrar if the values remain inconsistent." },
+  { q: "Can I hide my own details?", a: "Review privacy protection options and disclosure policies for the extension before registering or transferring." },
   { q: "Do you keep the domains I look up?", a: "No. The lookup reads the registry and shows you the answer." },
 ];
 
@@ -95,7 +95,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
                   Look up the public record <span className="gradient-text">for any domain.</span>
                 </h1>
                 <p className="mt-8 max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                  Type a domain and read what the registry publishes about it: who it is registered through, when it was registered, when it expires, which nameservers answer for it and whether it is locked.
+                  Inspect public domain registration information such as the registrar, dates, nameservers and status codes. Use the results to prepare a transfer or investigate a domain configuration.
                 </p>
 
                 <form className="mt-10 flex max-w-xl gap-2.5 rounded-full border border-slate-200 bg-white p-2 shadow-sm" action="/whois" method="GET">
@@ -115,7 +115,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
                 </div>
 
                 <p className="mt-6 max-w-xl text-sm leading-6 text-slate-500">
-                  A record tells you what the registry publishes. When there is none, we ask the registrar whether the name can be registered and show the price if it can. Many country registries, Pakistan&apos;s among them, publish far less than the global extensions do.
+                  A lookup reports public information, not a definitive ownership certificate. If no record is returned, check registration availability separately.
                 </p>
               </div>
 
@@ -161,7 +161,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
 
         <RevealSection className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="Reading the record" title="What each line actually means" lead="A WHOIS record is short, and most of it is useful only once you know what you are looking at." />
+            <SectionHeading eyebrow="Reading the record" title="What each line actually means" lead="Learn what each field means before making a decision about your domain." />
             <dl className="mt-14 grid gap-x-10 sm:grid-cols-2">
               {explanations.map((e) => (
                 <div key={e.title} className="border-t border-slate-200 py-5">
@@ -176,7 +176,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
         <RevealSection className="bg-[#eef4ff]">
           <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-20 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-28">
             <div className="min-w-0">
-              <SectionHeading eyebrow="Why look one up" title="The record answers questions before they cost you money" lead="Most people check a record at a decision point — before buying a name from somebody, before starting a transfer, or when a site has stopped resolving and nobody is sure why." />
+              <SectionHeading eyebrow="Why look one up" title="The record answers questions before they cost you money" lead="Use registration records for practical checks when preparing a transfer, investigating DNS or reviewing renewal information." />
               <ul className="mt-8 space-y-3">
                 {[
                   "Buying a name from its current owner: see how long it has been held and when it next expires before you make an offer.",
@@ -200,7 +200,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
 
         <RevealSection className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="What is published, and what is not" title="Most personal details are redacted, and that is normal" lead="Registries and registrars stopped publishing contact details for most extensions after data protection rules changed. A sparse record is usually correct rather than broken." />
+            <SectionHeading eyebrow="What is published, and what is not" title="Most personal details are redacted, and that is normal" lead="Some fields may not be available for privacy or registry policy reasons. This does not necessarily mean the domain is unregistered." />
             <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {publishedCards.map(({ icon: Icon, title, text }) => (
                 <article key={title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
@@ -213,7 +213,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
               ))}
             </div>
             <p className="mt-8 max-w-4xl text-sm leading-6 text-slate-500">
-              We do not keep the records we look up, and the lookup is offered as a convenience rather than as a register of ownership. For anything legal, ask the registry direct.
+              Treat the lookup as informational. Confirm ownership, registration and legal questions with the appropriate registrar or registry.
             </p>
           </div>
         </RevealSection>
@@ -260,7 +260,7 @@ export default async function WhoisPage({ searchParams }: { searchParams?: Promi
         <CtaBanner
           eyebrow="Domains"
           title="Found the name you want?"
-          body="Register it, or move it to us and keep the time you have already paid for. Prices are in rupees, DNS management is included, and there are engineers on the other end of the phone."
+          body="Check availability or review transfer eligibility, then compare the applicable domain prices."
           ctaLabel="Check availability"
           ctaHref="/domains"
           secondaryLabel="Transfer a domain"

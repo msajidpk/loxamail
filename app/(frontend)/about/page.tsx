@@ -27,8 +27,8 @@ const startedServices = [
 ];
 
 const stats = [
-  { value: "2007", label: "The year LoxaMail was established" },
-  { value: "Thousands", label: "Of websites hosted here over that time" },
+  { value: "PKR", label: "Local billing currency" },
+  { value: "365", label: "Microsoft 365 services" },
   { value: "24/7", label: "Support, by phone and by ticket, every day of the year" },
   { value: "99.9%", label: "Uptime commitment" },
 ];
@@ -36,55 +36,55 @@ const stats = [
 const values = [
   {
     title: "Deliver reliable service",
-    text: "Uptime is the only feature nobody notices until it is missing. We commit to 99.9% and we publish what we actually measured.",
+    text: "Review service commitments, resource limits and recovery options before placing business-critical workloads on a plan.",
   },
   {
     title: "Keep the price right",
-    text: "Prices are in rupees, invoices are in rupees, and we do not raise the rate on a customer already with us to pay for an upgrade everybody gets.",
+    text: "Compare published service prices and renewal terms so your budget includes the ongoing cost.",
   },
   {
     title: "Support customers conveniently",
-    text: "A phone number that a person answers, tickets for anything that needs a record, and no contract to serve out if you would rather leave.",
+    text: "Use the contact channel that suits your request, whether it is a sales inquiry, account question or technical issue.",
   },
   {
     title: "Be fair",
-    text: "We tell you when a product is not the right one for you, including when the cheaper one would do, and when the thing you want is not something we can promise.",
+    text: "Choose technology for the actual business requirement rather than unnecessary features.",
   },
   {
     title: "Improve constantly",
-    text: "The platform is upgraded as better hardware and software earn their place, and existing customers get it without being asked to pay again.",
+    text: "Evaluate changes against the customer's workload, security needs and maintenance requirements.",
   },
 ];
 
 const whatWeDo = [
   {
     title: "Domains",
-    text: "Registration, transfers and renewals, with the pricing published up front.",
+    text: "Register and manage a business domain and understand its renewal and transfer conditions.",
     href: "/domains",
   },
   {
     title: "Web hosting",
-    text: "Shared, business and cloud hosting on NVMe storage, with free SSL and free migration on every plan.",
+    text: "Compare website hosting by application compatibility, resource allowance and migration requirements.",
     href: "/web-hosting",
   },
   {
     title: "Business email",
-    text: "Mailboxes on your own domain, plus Google Workspace and Microsoft 365 if you would rather have those.",
+    text: "Create company-domain mailboxes and compare Microsoft 365 and other available productivity options.",
     href: "/business-email",
   },
   {
     title: "Managed cloud and servers",
-    text: "Managed clouds, VPS and dedicated hardware, in Europe, the United States and Asia.",
+    text: "Discuss managed cloud infrastructure and server allocation according to workload requirements.",
     href: "/managed-cloud",
   },
   {
     title: "AI and app services",
-    text: "AI agents, automation and the integrations that keep them running.",
+    text: "Explore practical automation and application deployment around existing business processes.",
     href: "/ai-apps-services",
   },
   {
     title: "Looking after it",
-    text: "Backups, malware scanning, SSL and updates, handled for you rather than left on your list.",
+    text: "Plan ongoing administration, security configuration and backup requirements.",
     href: "/support",
   },
 ];
@@ -102,24 +102,24 @@ const contactDetails = [
 
 export const faqItems = [
   {
-    q: "How long have you been running?",
-    a: "Since 2007. The business has not changed hands and has not been merged into anybody else in that time.",
+    q: "Who operates LoxaMail?",
+    a: "LoxaMail is a product of ONLYZER. Contact our Lahore team for service and company information.",
   },
   {
     q: "Where are you based?",
-    a: "Lahore. The office is in Johar Town and the phone is answered there. Our servers are in data centres abroad and, for some products, peered locally in Pakistan.",
+    a: "Our team is based in Johar Town, Lahore. Review the available infrastructure locations separately for each service.",
   },
   {
     q: "Can I pay in rupees?",
-    a: "Yes. Prices are shown in rupees by default and invoices are issued in rupees. You can switch the site to dollars if you would rather compare that way.",
+    a: "Prices are shown in rupees by default, with a currency selector where available.",
   },
   {
     q: "Do I have to sign a contract?",
-    a: "No. Hosting, email and servers are billed monthly or annually and you can stop at the end of a term. Annual billing is cheaper, but it is a choice rather than a commitment we ask for.",
+    a: "Billing and cancellation terms depend on the service and selected term; review them before you order.",
   },
   {
     q: "Do you build websites as well as host them?",
-    a: "Yes, and that was part of the business from the start. Development is quoted per project rather than sold from a price list, because no two are the same size.",
+    a: "Yes. Website development is quoted based on the project scope and technical requirements.",
   },
 ];
 
@@ -142,15 +142,11 @@ export default function AboutPage() {
               </p>
 
               <h1 className="font-display mt-5 max-w-xl text-[clamp(2.6rem,5.5vw,4.6rem)] font-semibold leading-[.98] tracking-[-0.055em] text-slate-950">
-                The same people, looking after your business online.
+                Business technology, built around your work.
               </h1>
 
               <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
-                LoxaMail was set up to give businesses here a provider they could
-                actually reach: domains, hosting, business email and the work
-                that sits around them, bought in rupees and supported from
-                Lahore. We have been doing the same thing ever since, for
-                customers who are still with us.
+                LoxaMail is a business technology brand of ONLYZER based in Lahore, Pakistan. We help organizations establish a digital presence, communicate through company email and plan the infrastructure that supports their work.
               </p>
 
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -171,11 +167,11 @@ export default function AboutPage() {
 
             <div className="w-full max-w-md rounded-[2rem] border border-slate-200 bg-white p-8 shadow-xl shadow-slate-900/5 lg:ml-auto">
               <p className="font-display text-[clamp(4.5rem,10vw,7.5rem)] font-semibold leading-none tracking-[-0.06em] text-slate-950">
-                2007
+                Lahore
               </p>
 
               <p className="mt-3 text-lg font-medium leading-7 text-slate-700">
-                The year we started, and we have not changed hands since.
+                Our team supports businesses from Johar Town, Pakistan.
               </p>
 
               <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6">
@@ -198,33 +194,22 @@ export default function AboutPage() {
         <section className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
             <SectionHeading
-              eyebrow="How it started"
-              title="One provider, so nobody has to chase three"
+              eyebrow="Our approach"
+              title="Connect your domain, communication and technology"
             />
 
             <div className="mt-10 grid gap-10 lg:grid-cols-2">
               <div className="space-y-6 text-lg leading-8 text-slate-600">
                 <p>
-                  In 2007 a business in Pakistan that wanted to go online
-                  usually had to buy the domain in one place, the hosting in
-                  another, and find somebody else to build the thing. We started
-                  LoxaMail to put all of it in one place, on one invoice, with
-                  one number to call when something breaks.
+                  A domain, website, email system and hosting environment are connected parts of a business. LoxaMail helps customers understand how these services fit together, starting with their current setup and what they need to achieve.
                 </p>
 
                 <p>
-                  We understand what our customers need and we are committed to
-                  delivering the fastest and most secure hosting we can at the
-                  lowest price we can hold. To do that we keep innovating, take
-                  on new technology as it earns its place, and upgrade the
-                  service without putting the rate up on customers who are
-                  already with us.
+                  Our approach is to understand requirements before proposing technology. We consider how employees use their systems, who maintains them and what happens when a website, account or service needs to be moved.
                 </p>
 
                 <p>
-                  The business has not changed hands and has not been rolled into
-                  anybody else. The people you speak to when something is wrong
-                  are the people who run it.
+                  LoxaMail operates as a brand of ONLYZER. Speak to our team in Lahore about your company&apos;s current technology and the next step you want to take.
                 </p>
               </div>
 
@@ -257,8 +242,7 @@ export default function AboutPage() {
                 </div>
 
                 <p className="mt-6 text-sm leading-6 text-slate-500">
-                  We do not publish a customer count, because the number that
-                  matters is how many of them are still here after a decade.
+                  Review service options and published plans, or request a proposal based on your requirements.
                 </p>
               </div>
             </div>
@@ -271,16 +255,11 @@ export default function AboutPage() {
               Our mission
             </p>
             <h2 className="font-display mt-4 max-w-2xl text-3xl font-semibold tracking-tight text-white md:text-4xl">
-              Do it well, charge fairly, and be honest about both
+              Make technology practical for business
             </h2>
 
             <p className="mt-8 max-w-3xl text-lg leading-8 text-slate-300">
-              To consistently deliver the highest quality hosting to a worldwide
-              audience while keeping our honesty and integrity in how we do
-              business. We want an arrangement where our business and our
-              customers both do well out of it. We live, sleep and breathe
-              hosting, as individuals and as a team, and we genuinely like doing
-              it.
+              Our mission is to make business technology easier to understand and manage. We aim to help organizations select suitable services, establish professional communication and plan their systems with clear expectations about costs and responsibilities.
             </p>
           </div>
         </section>
@@ -289,7 +268,7 @@ export default function AboutPage() {
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
             <SectionHeading
               eyebrow="What we hold to"
-              title="Five things we do not trade away"
+              title="How we approach customer needs"
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -316,9 +295,9 @@ export default function AboutPage() {
         <section className="bg-[#eef4ff]">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
             <SectionHeading
-              eyebrow="What we do now"
-              title="Domains, hosting, email, servers and the work around them"
-              lead="The list has grown since 2007, but it is the same idea: everything a business needs to be online, from one provider, on one invoice."
+              eyebrow="Our services"
+              title="Technology for your business operations"
+              lead="Explore the services that connect your public website, company communication and ongoing technical operations."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -349,7 +328,7 @@ export default function AboutPage() {
               <SectionHeading
                 eyebrow="Where we are"
                 title="An office in Johar Town, Lahore"
-                lead="We are a Pakistani company with a Pakistani address and a landline, which matters more than it should when something has gone wrong at nine in the evening. Come in, call, or open a ticket."
+                lead="Our office is in Lahore. Contact us before visiting for a project discussion or use the listed support channels."
               />
 
               <Link
@@ -400,7 +379,7 @@ export default function AboutPage() {
         <CtaBanner
           eyebrow="Get started"
           title="Bring it over, or start something new"
-          body="Migrations are free and we will not move anything until you have seen it working on our side. If you are starting from nothing, tell us what the business does and we will tell you what it actually needs."
+          body="Tell us whether you are starting a new setup or replacing an existing provider. We can discuss the services, dependencies and migration requirements."
           ctaLabel="Talk to us"
           ctaHref="/contact"
           secondaryLabel="See hosting plans"

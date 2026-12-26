@@ -37,32 +37,32 @@ const why = [
   {
     icon: LayoutDashboard,
     title: "One dashboard for everything",
-    text: "Domain, DNS, hosting and mailboxes on one login and one invoice, instead of chasing a password for a registrar you last used four years ago.",
+    text: "Manage eligible domains alongside the hosting and email services that depend on them.",
   },
   {
     icon: Headphones,
     title: "Support that reads the error",
-    text: "Registry failures come back in jargon. Our engineers read the response, fix the cause and tell you in plain words what happened.",
+    text: "Get assistance understanding transfer status messages and the actions required by your registrar.",
   },
   {
     icon: Lock,
     title: "Locked and watched",
-    text: "Transfer lock on by default, authorisation codes released only to you, and renewal reminders that reach a person rather than an unattended inbox.",
+    text: "Review registrar locking, authorization and renewal settings when the domain is under new management.",
   },
   {
     icon: RefreshCw,
     title: "Renewals lined up",
-    text: "Bring several domains across and their renewal dates line up on one invoice, so nothing expires because it sat on an old card.",
+    text: "Organize your domain portfolio and review each registration's renewal date.",
   },
   {
     icon: Network,
     title: "Records set before cutover",
-    text: "We copy your existing DNS records first, so the moment the transfer completes the site and mail answer exactly as they did before.",
+    text: "Keep an inventory of the current DNS records and verify website and email resolution after transfer.",
   },
   {
     icon: Globe,
     title: "Local billing, local hours",
-    text: "Pay in rupees or dollars, get a tax invoice, and talk to somebody in your timezone on your public holidays.",
+    text: "Review the transfer fee, term and available billing currency before placing your order.",
   },
 ];
 
@@ -71,31 +71,31 @@ const steps = [
     n: "1",
     title: "Unlock the domain",
     time: "5 minutes",
-    text: "Sign in at your current registrar and switch off the transfer lock, sometimes called registrar lock or theft protection. It is usually one toggle on the domain's settings page.",
+    text: "Check the current registrar account for transfer eligibility and disable the lock when the move is authorized.",
   },
   {
     n: "2",
     title: "Get the authorisation code",
     time: "Minutes to hours",
-    text: "Ask the same registrar for the EPP or authorisation code. Most send it to the registrant email address within minutes. If WHOIS privacy hides that address, switch privacy off first so the mail reaches you.",
+    text: "Request the authorization code through the current registrar's secure procedure and verify access to the appropriate contact address.",
   },
   {
     n: "3",
     title: "Start the transfer with us",
     time: "5 minutes",
-    text: "Enter the domain and press Start transfer. In the cart you paste the code and check out, paying by bank transfer or in cash. Once the payment is recorded we submit the request to the registry.",
+    text: "Enter your eligible domain, provide the required code and review the transfer order before payment.",
   },
   {
     n: "4",
     title: "Approve the release",
     time: "Same day",
-    text: "The registry emails the registrant to confirm the move, and your old registrar may ask separately. Approving both is what turns a five-day wait into a same-day transfer.",
+    text: "Follow any approval instructions from the registrars involved and monitor the transfer status.",
   },
   {
     n: "5",
     title: "We finish the setup",
     time: "Up to 5 days",
-    text: "Once the registry hands the domain over we confirm the DNS records, check mail still resolves and add a year to your registration. You get a note when it is done.",
+    text: "After completion, verify registration details, DNS configuration and the renewed term where applicable.",
   },
 ];
 
@@ -181,35 +181,35 @@ const related = [
 const faq = [
   {
     q: "Will my website or email go down during the transfer?",
-    a: "No. A transfer changes the registrar that manages the domain, not where it points. Your nameservers stay as they are unless you ask us to change them, so the site and mailboxes keep answering throughout.",
+    a: "A registrar transfer normally changes management of the domain rather than its website or mail hosting. Preserve current DNS and verify records before and after the transfer.",
   },
   {
     q: "How long does a domain transfer take?",
-    a: "Usually within 24 hours for extensions such as .com, .net and .org, provided the domain is unlocked and both approval emails are answered. Registries allow up to five days before completing a valid transfer automatically. Country extensions follow their own timetable.",
+    a: "Processing time depends on the extension, transfer eligibility and approvals. Many generic extensions allow several days; country registries have separate processes.",
   },
   {
     q: "Do I lose the time left on my registration?",
-    a: "No. A transfer adds a year to the registration and keeps every day already on it. If your domain had eight months left, it will have twenty months after the transfer.",
+    a: "For eligible extensions, a transfer typically extends the current term. Check the specific registry rules before ordering.",
   },
   {
     q: "What is an EPP or authorisation code?",
-    a: "It is a password the registry uses to prove you authorised the move. Your current registrar issues it, usually by email to the registrant address, and it is only valid for a limited time.",
+    a: "An authorization or EPP code establishes permission to transfer an eligible domain. Obtain it securely from the current registrar.",
   },
   {
     q: "Why was my transfer rejected?",
-    a: "Almost always a lock left on, an expired authorisation code, an approval email sent to an old address, or the sixty-day rule after a registration or previous transfer. We tell you which one it was and resubmit without charging again.",
+    a: "Review domain lock status, authorization code validity, contact access and any recent registration or transfer restrictions.",
   },
   {
     q: "Can I transfer a .pk domain?",
-    a: "Not online yet: .pk and .com.pk are not in our online price list. They follow the national registry's own process rather than the standard flow, so contact us and our team will tell you how.",
+    a: "Contact us about .pk and .com.pk transfers, which use a different registry process and are not currently listed for online transfer.",
   },
   {
     q: "Can I move several domains at once?",
-    a: "Yes. Add each one to the cart and enter its authorisation code there; they go on one order and one invoice.",
+    a: "Review each domain's eligibility and authorization requirements before submitting a multi-domain order.",
   },
   {
     q: "What does it cost?",
-    a: "The transfer price for that extension, charged once, which also extends the registration by a year. Prices are in the table above and on the pricing page, in rupees or dollars.",
+    a: "The applicable transfer fee and term are shown in the pricing information for that extension. Confirm them before purchase.",
   },
 ];
 
@@ -230,9 +230,7 @@ export default function DomainTransferPage() {
                 Move your domain <span className="gradient-text">without taking anything offline.</span>
               </h1>
               <p className="mt-8 max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                Bring a domain from any registrar and manage it beside your hosting and
-                mail. The transfer adds a year to your registration and keeps every day
-                already on it, and nothing about your live site changes while it runs.
+                Move an eligible domain to LoxaMail while keeping the website and email configuration under control. Check transfer requirements, record the current DNS settings and plan the renewal term.
               </p>
 
               <div className="mt-10 grid gap-3.5 sm:grid-cols-2">
@@ -259,7 +257,7 @@ export default function DomainTransferPage() {
             <SectionHeading
               eyebrow="Why move to us"
               title="What changes when the domain sits with your host"
-              lead="Nothing about the name changes. What changes is who answers when something breaks at two in the morning."
+              lead="A registrar transfer is an administrative change. Prepare contact details, domain access and renewal information before starting."
             />
             <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {why.map(({ icon: Icon, title, text }) => (
@@ -285,7 +283,7 @@ export default function DomainTransferPage() {
             <SectionHeading
               eyebrow="How a transfer runs"
               title="Five steps, most of them ours"
-              lead="You do the first two at your current registrar. We do the rest and keep you posted."
+              lead="Prepare the current registrar account first, then monitor authorization and completion with our team."
             />
             <ol className="mt-14 list-none">
               {steps.map((step, index) => (
@@ -320,9 +318,7 @@ export default function DomainTransferPage() {
               ))}
             </ol>
             <p className="mt-10 max-w-4xl border-t border-slate-200 pt-7 text-sm leading-7 text-slate-500">
-              Most gTLD transfers complete within 24 hours when both approvals come back
-              quickly. Registries allow up to five days before a transfer completes
-              automatically, and country extensions follow their own process.
+              Allow time for both registrar and registry processing. Generic and country-code extensions use different procedures.
             </p>
           </div>
         </RevealSection>
@@ -332,7 +328,7 @@ export default function DomainTransferPage() {
             <SectionHeading
               eyebrow="Before you start"
               title="Four things that decide whether it goes through today"
-              lead="Every failed transfer we see comes down to one of these."
+              lead="Check transfer eligibility before paying, particularly if registration details were recently changed."
             />
             <div className="mt-12 grid gap-3.5 md:grid-cols-2">
               {checks.map((check) => (
@@ -351,8 +347,7 @@ export default function DomainTransferPage() {
               ))}
             </div>
             <p className="mt-8 max-w-4xl text-sm leading-6 text-slate-600">
-              Not sure about any of these? Send us the domain and we will look up its
-              status, tell you what is blocking it and what to click.
+              Ask us to review the status of your domain if you cannot determine the next action.
             </p>
           </div>
         </RevealSection>
@@ -362,9 +357,7 @@ export default function DomainTransferPage() {
             <TransferPrices />
             <div className="mt-10 flex flex-wrap items-center justify-between gap-5 border-t border-slate-200 pt-7">
               <p className="max-w-[620px] text-sm leading-6 text-slate-500">
-                Some country extensions work differently, and a few cannot be transferred
-                at all while a dispute or a registry hold is open. We check before taking
-                payment.
+                Country extensions and domains subject to holds may require special processing. Check eligibility before submitting the request.
               </p>
               <Link
                 href="/domain-pricing"
@@ -389,8 +382,7 @@ export default function DomainTransferPage() {
                   Why nothing goes dark during a transfer
                 </h2>
                 <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 md:text-lg">
-                  A transfer changes who bills you for the name. It does not, by itself,
-                  move your website or your mail.
+                  Keep DNS and hosting settings unchanged unless you are also planning a service migration.
                 </p>
 
                 <div className="mt-10 grid gap-x-8 gap-y-7 lg:grid-cols-3">
@@ -411,7 +403,7 @@ export default function DomainTransferPage() {
             <SectionHeading
               eyebrow="When a transfer stalls"
               title="The usual reasons, and what fixes each one"
-              lead="If a transfer has not moved in a day, it is almost always one of these."
+              lead="If the request stalls, review these common causes and confirm the status with your current registrar."
             />
             <dl className="mt-14 grid">
               {stalls.map((item, index) => (
@@ -429,8 +421,7 @@ export default function DomainTransferPage() {
               ))}
             </dl>
             <p className="mt-8 max-w-4xl text-sm leading-6 text-slate-500">
-              Every stalled transfer we take on gets a status and a next action, not an
-              automated reply telling you to contact your old registrar.
+              Share the transfer status and any error message so we can help identify the next action.
             </p>
           </div>
         </RevealSection>
@@ -474,7 +465,7 @@ export default function DomainTransferPage() {
         <CtaBanner
           eyebrow="Domain transfer"
           title="Bring your domains home"
-          body="Send us the list and we will check each one, tell you what is blocking it and move them together."
+          body="Send the domains you wish to move, along with their current registration status, for a transfer review."
           ctaLabel="Start a transfer"
           ctaHref="#top"
           secondaryLabel="Talk to an expert"

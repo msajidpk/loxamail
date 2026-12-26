@@ -10,22 +10,22 @@ import {
 } from "lucide-react";
 
 const products = [
-  { title: "Domains", href: "/domains", text: "Register, transfer and manage .com, .net and 343 extensions, with live search and prices in rupees or dollars." },
-  { title: "Web Hosting", href: "/web-hosting", text: "Four ways to be hosted, on NVMe storage, with free SSL and free migration on every one." },
-  { title: "Business Email", href: "/business-email", text: "Enterprise mail on your own domain — centrally administered, with retention and audit controls.", popular: true },
-  { title: "VPS Hosting", href: "/web-hosting", text: "Full root access on SSD and NVMe virtual servers, ready in minutes." },
-  { title: "Cloud Servers", href: "/managed-cloud", text: "Elastic cores, RAM and storage for applications whose traffic refuses to sit still." },
-  { title: "Dedicated Servers", href: "/web-hosting", text: "Single-tenant hardware with anti-DDoS for regulated and high-load workloads." },
-  { title: "Cloud Hosting", href: "/web-hosting", text: "Managed cloud hosting with no CPU, RAM or process caps." },
-  { title: "WordPress Hosting", href: "/web-hosting", text: "A stack tuned for WordPress: LiteSpeed cache, one-click installs, staging and automatic core updates." },
-  { title: "Managed Cloud Servers", href: "/managed-cloud", text: "Your own cloud server, built, patched, backed up and monitored by our engineers." },
-  { title: "Managed AWS Servers", href: "/managed-cloud", text: "EC2 compute in any AWS region with isolated VPC networking — fully managed." },
-  { title: "Managed GCP Servers", href: "/managed-cloud", text: "Google Cloud compute on the premium tier network, in the region you choose." },
-  { title: "Managed Magento Hosting", href: "/managed-cloud", text: "A stack tuned for Magento 2 — Redis, Elasticsearch and dedicated resources." },
+  { title: "Domains", href: "/domains", text: "Secure your business name across 343 domain extensions. Search availability and compare registration, renewal and transfer prices in PKR or USD." },
+  { title: "Web Hosting", href: "/web-hosting", text: "Choose hosting around the software, storage and capacity your site needs. Eligible plans include SSL and website migration." },
+  { title: "Business Email", href: "/business-email", text: "Give employees a company email address and select the mailbox and collaboration features that fit their daily work.", popular: true },
+  { title: "VPS Hosting", href: "/web-hosting", text: "Run applications that need root access on SSD or NVMe virtual servers; confirm your resource requirements before ordering." },
+  { title: "Cloud Servers", href: "/managed-cloud", text: "Plan compute, memory and storage for workloads that need room to expand." },
+  { title: "Dedicated Servers", href: "/web-hosting", text: "Assess dedicated hardware when your application needs isolated server resources and network protection." },
+  { title: "Cloud Hosting", href: "/web-hosting", text: "Consider managed cloud hosting for growing websites that require flexible resources." },
+  { title: "WordPress Hosting", href: "/web-hosting", text: "Choose WordPress hosting for site management, caching, staging and available update features." },
+  { title: "Managed Cloud Servers", href: "/managed-cloud", text: "Get assistance with server setup, patching, backup arrangements and monitoring." },
+  { title: "Managed AWS Servers", href: "/managed-cloud", text: "Deploy AWS EC2 infrastructure with VPC networking and managed administration." },
+  { title: "Managed GCP Servers", href: "/managed-cloud", text: "Select a Google Cloud region and review the Premium Tier network and management options." },
+  { title: "Managed Magento Hosting", href: "/managed-cloud", text: "Plan a Magento 2 deployment around dedicated resources, Redis and Elasticsearch." },
 ];
 
 const featuredPlans = [
-  { tag: "Most chosen", title: "Cloud Hosting", subtitle: "The one most businesses settle on", price: "PKR 7,500", per: "a month", features: ["10 websites, unmetered bandwidth", "50 GB NVMe storage", "No CPU, RAM or process caps", "Autoscaling and high availability", "10 mailboxes at 10 GB each", "Free migration, CDN and wildcard SSL"], dark: true },
+  { tag: "Cloud option", title: "Cloud Hosting", subtitle: "For growing websites and applications", price: "PKR 7,500", per: "a month", features: ["10 websites, unmetered bandwidth", "50 GB NVMe storage", "No CPU, RAM or process caps", "Autoscaling and high availability", "10 mailboxes at 10 GB each", "Free migration, CDN and wildcard SSL"], dark: true },
   { tag: "", title: "Personal Hosting", subtitle: "A first site, a portfolio or a blog", price: "PKR 1,042", per: "a month", features: ["1 GB space, 15 GB a month", "3 mailboxes, free SSL"] },
   { tag: "", title: "Business Hosting", subtitle: "A business site on cPanel, on US servers", price: "PKR 2,500", per: "a month", features: ["20 GB NVMe, 200 GB transfer", "400+ one-click applications"] },
   { tag: "", title: "Windows Hosting", subtitle: "ASP.NET and MS SQL Server on Plesk", price: "PKR 2,100", per: "a month", features: ["Unmetered disk and transfer", "Unlimited mailboxes, free SSL"] },
@@ -40,9 +40,9 @@ const alsoAvailable = [
 ];
 
 const managed = [
-  { tag: "Managed", title: "LoxaMail Cloud", text: "Our own cloud platform, billed in rupees and supported from Lahore.", price: "PKR 6,600", spec: "1 vCPU · 1 GB RAM · 25 GB · 1 TB", list: ["Eight data centres across three continents", "Free migration from your current host", "Daily off-site backups", "Scale CPU, RAM or disk on request"] },
-  { tag: "Managed", title: "Google Cloud", text: "Google Cloud compute on the premium tier network, run by us.", price: "PKR 27,600", spec: "1 vCPU · 3.75 GB RAM · 20 GB · Pay as you go", list: ["Choose your Google Cloud region", "Premium tier network routing", "Cloud CDN and load balancing on request", "Built, patched and monitored by us"] },
-  { tag: "Managed", title: "AWS", text: "EC2 power for demanding, compliance-heavy workloads.", price: "PKR 8,400", spec: "2 vCPU · 1 GB RAM · 20 GB · Pay as you go", list: ["Deploy in any AWS region", "Isolated VPC networking", "Suited to enterprise and regulated data", "Built, patched and monitored by us"] },
+  { tag: "Managed", title: "LoxaMail Cloud", text: "Compare LoxaMail Cloud resources and location options with billing in Pakistani rupees.", price: "PKR 6,600", spec: "1 vCPU · 1 GB RAM · 25 GB · 1 TB", list: ["Eight data centres across three continents", "Free migration from your current host", "Daily off-site backups", "Scale CPU, RAM or disk on request"] },
+  { tag: "Managed", title: "Google Cloud", text: "Combine Google Cloud infrastructure with help operating and maintaining your server.", price: "PKR 27,600", spec: "1 vCPU · 3.75 GB RAM · 20 GB · Pay as you go", list: ["Choose your Google Cloud region", "Premium tier network routing", "Cloud CDN and load balancing on request", "Built, patched and monitored by us"] },
+  { tag: "Managed", title: "AWS", text: "Use AWS infrastructure when your project has particular networking or deployment requirements.", price: "PKR 8,400", spec: "2 vCPU · 1 GB RAM · 20 GB · Pay as you go", list: ["Deploy in any AWS region", "Isolated VPC networking", "Suited to enterprise and regulated data", "Built, patched and monitored by us"] },
 ];
 
 const managedFeatures = [
@@ -51,7 +51,7 @@ const managedFeatures = [
   { title: "Updates", text: "Patching & hardening" },
   { title: "Backups", text: "Daily, off-site" },
   { title: "Monitoring", text: "24/7, we fix it" },
-  { title: "Migration", text: "Free, zero downtime" },
+  { title: "Migration", text: "Migration planning included" },
 ];
 
 const journey = [
@@ -64,44 +64,44 @@ const journey = [
 ];
 
 const services = [
-  { n: "01", title: "Website Development", stack: "WordPress · Laravel · Next.js · Custom", text: "Fast, responsive sites — WordPress, Laravel, headless or fully custom." },
-  { n: "02", title: "eCommerce", stack: "WooCommerce · Shopify · Custom", text: "Stores with payments, shipping and analytics tuned before launch." },
-  { n: "03", title: "Software Development", stack: "Web Apps · SaaS · Business Systems", text: "Secure, scalable systems that replace spreadsheets and disconnected tools." },
-  { n: "04", title: "Mobile App Development", stack: "iOS · Android · Cross-platform", text: "Customer and business apps for iOS and Android, integrated with your systems." },
-  { n: "05", title: "AI Agents & Automation", stack: "AI Agents · AI Assistants · Business Automation", text: "Agents, assistants and automated workflows that connect to your systems." },
-  { n: "06", title: "Custom AI Development", stack: "AI Apps · RAG · AI Integrations", text: "AI applications, private knowledge systems and integrations built on your data." },
-  { n: "07", title: "SEO, AEO & GEO", stack: "Technical SEO · AI Search · Local Search", text: "Be found across Google, local search and AI-powered generative search." },
-  { n: "08", title: "PPC & Digital Marketing", stack: "Google · Meta · Analytics", text: "Campaigns focused on qualified traffic and measurable results." },
-  { n: "09", title: "ERP & CRM Solutions", stack: "Odoo · ERP Implementation · Custom CRM", text: "Odoo implementation or custom systems linking sales, finance, inventory and HR." },
-  { n: "10", title: "Website Care & Security", stack: "Maintenance · Monitoring · Security · Backups", text: "Ongoing maintenance, monitoring, security checks and recovery protection." },
-  { n: "11", title: "Performance Optimisation", stack: "Core Web Vitals · Speed · Technical", text: "Fix the bottlenecks — code, images, caching and Core Web Vitals." },
-  { n: "12", title: "Cloud Share & Backup", stack: "Secure Storage · Backup · File Sharing", text: "A shared drive for the whole team on your own domain, backed up off the server." },
+  { n: "01", title: "Website Development", stack: "WordPress · Laravel · Next.js · Custom", text: "Match the website architecture to your content, customer journey and maintenance needs." },
+  { n: "02", title: "eCommerce", stack: "WooCommerce · Shopify · Custom", text: "Build an online store around catalogue management, checkout, shipping and payment workflows." },
+  { n: "03", title: "Software Development", stack: "Web Apps · SaaS · Business Systems", text: "Connect business processes that currently rely on disconnected spreadsheets and manual handovers." },
+  { n: "04", title: "Mobile App Development", stack: "iOS · Android · Cross-platform", text: "Design mobile applications that connect to the systems your team already uses." },
+  { n: "05", title: "AI Agents & Automation", stack: "AI Agents · AI Assistants · Business Automation", text: "Connect routine tasks with AI-assisted workflows and review points for your staff." },
+  { n: "06", title: "Custom AI Development", stack: "AI Apps · RAG · AI Integrations", text: "Build applications that help employees find and use approved business information." },
+  { n: "07", title: "SEO, AEO & GEO", stack: "Technical SEO · AI Search · Local Search", text: "Improve discoverability with useful content, accessible pages and accurate business information." },
+  { n: "08", title: "PPC & Digital Marketing", stack: "Google · Meta · Analytics", text: "Plan campaigns around relevant audiences, conversion goals and measurable outcomes." },
+  { n: "09", title: "ERP & CRM Solutions", stack: "Odoo · ERP Implementation · Custom CRM", text: "Connect sales, inventory and operational information through Odoo or a tailored business system." },
+  { n: "10", title: "Website Care & Security", stack: "Maintenance · Monitoring · Security · Backups", text: "Plan ongoing site maintenance, monitoring and recovery arrangements." },
+  { n: "11", title: "Performance Optimisation", stack: "Core Web Vitals · Speed · Technical", text: "Identify slow pages and prioritize performance improvements across assets, caching and code." },
+  { n: "12", title: "Cloud Share & Backup", stack: "Secure Storage · Backup · File Sharing", text: "Give colleagues a shared place to organize files and plan backup protection." },
 ];
 
 const tech = [
   { icon: Zap, title: "Performance", text: "NVMe storage, per-site caching, PHP 5.6 to 8.4 and local peering in Pakistan." },
-  { icon: RefreshCcw, title: "Reliability", text: "A 99.9% uptime commitment in writing, and 100% measured over the last twelve months." },
+  { icon: RefreshCcw, title: "Reliability", text: "Review the applicable uptime commitment and recovery arrangements for the hosting plan you select." },
   { icon: ShieldCheck, title: "Security", text: "DDoS protection, malware scanning, brute-force lockouts and free SSL on every domain." },
-  { icon: TrendingUp, title: "Scalability", text: "Shared, cloud or a server of your own, on one account — and we move the sites for you." },
-  { icon: Headset, title: "Expert support", text: "Engineers, not scripts, on chat, phone and tickets, 24/7." },
-  { icon: Users, title: "One partner", text: "Domains, hosting, servers, email and marketing on one invoice, in rupees." },
+  { icon: TrendingUp, title: "Scalability", text: "Choose a hosting tier that matches your current workload and plan the next upgrade before capacity becomes an issue." },
+  { icon: Headset, title: "Expert support", text: "Discuss technical requirements with our Lahore-based team through the available support channels." },
+  { icon: Users, title: "One partner", text: "Plan your domain, hosting and employee email together so each service supports the next." },
 ];
 
-const testimonials = [
-  { initials: "WH", name: "Wajeeh ul Hassan", site: "boutiquederoyal.pk", quote: "Over the years their domain, hosting, email and development services have consistently exceeded my expectations. Reliability and performance are unparalleled, and support always goes above and beyond." },
-  { initials: "KM", name: "Khwaja Masood", site: "khushabtex.com", quote: "A customer since 2010. Their business email hosting is essential to how we communicate — seamless, reliable, and the support team responds fast enough that downtime never becomes a problem." },
-  { initials: "AI", name: "Ali Imran", site: "ghanigroup.com.pk", quote: "We moved a decade of infrastructure across in a single night with zero downtime. I was completely impressed with their professionalism and customer service." },
+const businessScenarios = [
+  { initials: "01", name: "New business", site: "Domain and email", quote: "Register the company domain, identify who needs individual mailboxes, and plan account security before opening communication with customers." },
+  { initials: "02", name: "Growing team", site: "Microsoft 365 migration", quote: "Inventory current mailboxes, calendars and shared addresses. Agree a migration window and validate access before changing mail delivery records." },
+  { initials: "03", name: "Online store", site: "Website hosting and cloud", quote: "Review visitor traffic, checkout load, available backups and application dependencies. Size the hosting around typical demand as well as peak periods." },
 ];
 
 export const faqItems = [
-  { q: "Which hosting plan should I choose?", a: "Personal Hosting suits a first website or a small project. Business Hosting adds room and cPanel; Windows Hosting is the one to pick if you run ASP.NET or MS SQL Server. Growing companies usually land on Cloud Hosting, where nothing is capped on CPU, RAM or processes. High-traffic stores and applications belong on a VPS, a cloud server or dedicated hardware — and you can move up at any time." },
-  { q: "Can I transfer my existing domain to LoxaMail?", a: "Yes. We handle the transfer end to end and the new term is added to your current registration at no extra cost." },
-  { q: "Will you migrate my site from my current host?", a: "Yes — for free. We move files, databases and mail, and switch DNS only after you have confirmed the copy works." },
-  { q: "What's the difference between shared hosting and VPS?", a: "Shared hosting runs your site on a server shared with others, which keeps it affordable. A VPS gives you dedicated slices of CPU, RAM and disk with root access, for heavier traffic." },
-  { q: "Do you offer professional business email?", a: "Yes. Our own mailboxes are available from PKR 900 per mailbox a month, and we also sell Google Workspace and Microsoft 365." },
-  { q: "How do I pay, and can I pay in rupees?", a: "In rupees by Visa, Mastercard, JazzCash or Easypaisa through the client area. Annual billing is standard; multi-year terms cost less." },
-  { q: "Can I cancel, and do you refund?", a: "You can cancel before renewal. We do not offer a money-back guarantee, so ask us anything you are unsure about before you buy." },
-  { q: "How do I reach support?", a: "Phone, chat or ticket, 24 hours a day, every day of the year — answered by the people who run the platform." },
+  { q: "Which hosting plan should I choose?", a: "Start with your application requirements. A lightweight company website may fit personal hosting; a site needing cPanel or more capacity may fit business hosting. ASP.NET and SQL Server applications require a compatible Windows environment. For larger workloads, compare cloud, VPS and dedicated resources." },
+  { q: "Can I transfer my existing domain to LoxaMail?", a: "Yes. Check whether the extension permits transfer, confirm the current registration status and obtain any required authorization code. Review the transfer price and renewal term before starting." },
+  { q: "Will you migrate my site from my current host?", a: "Website migration is included on eligible hosting plans. Share the current platform, site size and any connected email services so we can plan the transfer and DNS change." },
+  { q: "What's the difference between shared hosting and VPS?", a: "Shared hosting suits websites that can operate within a plan allocation. A VPS is better when an application requires administrative access or separately allocated resources." },
+  { q: "Do you offer professional business email?", a: "Business email starts at PKR 900 per mailbox each month. Compare our mailbox plans with Microsoft 365 or Google Workspace based on the applications your team actually uses." },
+  { q: "How do I pay, and can I pay in rupees?", a: "Review the available payment options, billing currency and term at checkout. Hosting and mailbox billing intervals differ by service." },
+  { q: "Can I cancel, and do you refund?", a: "Review the cancellation terms for your chosen plan before purchase. Domain registrations and other non-refundable services have separate conditions." },
+  { q: "How do I reach support?", a: "Use the contact page to choose the support channel for your request. Include the domain or service name and any relevant error message." },
   { q: "Can I register a domain, host my website and set up business email with LoxaMail?", a: "Yes. LoxaMail offers domain registration and transfer, web hosting and business email on your own domain. Review the separate plans, registration and renewal prices, and the configuration you need before ordering." },
   { q: "What should I compare when choosing a web hosting provider?", a: "Consider the website platform, expected traffic, disk and resource limits, backups, SSL, migration scope, support and renewal charges. Compare the current plan terms rather than just the introductory price." },
   { q: "Can LoxaMail help a small business move to Microsoft 365?", a: "LoxaMail provides Microsoft 365 setup, email migration, domain and DNS configuration, email security and ongoing administration. Use the free migration guide to prepare your mailbox inventory and cutover checklist, and request a quote based on your team’s needs." },
@@ -117,15 +117,13 @@ export default function HomeV2() {
         <div className="relative mx-auto max-w-7xl px-6 pb-20 pt-14 sm:px-8 sm:pt-20 lg:px-10 lg:pb-28 lg:pt-24">
           <p className="animate-fade-up text-sm font-semibold uppercase tracking-[.2em] text-blue-600">LoxaMail · A brand of ONLYZER</p>
           <h1 className="animate-fade-up-delay-1 font-display mt-4 max-w-3xl text-[clamp(2.7rem,5.5vw,5.4rem)] font-semibold leading-[.95] tracking-[-0.065em] text-slate-950">
-            Microsoft 365, business email &amp; <span className="gradient-text">web hosting.</span>
+            Business email, Microsoft 365 &amp; <span className="gradient-text">web hosting.</span>
           </h1>
 
           <div className="mt-16 grid items-start gap-14 lg:grid-cols-[1fr_.9fr]">
             <div>
               <p className="max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                LoxaMail helps businesses set up Microsoft 365, professional email,
-                email migration and security, domains and web hosting.
-                Speak to our team in Johar Town, Lahore.
+                Your company deserves a digital setup that is easy to operate. Connect your domain, website, company email and Microsoft 365 with a team based in Johar Town, Lahore.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3 border-t border-slate-200 pt-8">
@@ -138,7 +136,7 @@ export default function HomeV2() {
 
             <div className="rounded-[2rem] border border-slate-200 bg-slate-950 p-8 text-white shadow-[0_30px_80px_-30px_rgba(15,23,42,.4)]">
               <h3 className="font-display text-xl font-semibold">Find your domain</h3>
-              <p className="mt-2 text-sm text-slate-400">Check any name and we suggest the extensions worth holding beside it, with the real price of each.</p>
+              <p className="mt-2 text-sm text-slate-400">Enter your preferred domain to compare available extensions and their published prices.</p>
               <DomainSearchForm className="mt-6 max-w-xl text-slate-950" />
               <div className="mt-6 flex flex-wrap gap-2">
                 {[".com", ".net", ".org", ".co", ".io", ".shop"].map((tld) => (
@@ -156,8 +154,8 @@ export default function HomeV2() {
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
           <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
-            <SectionHeading eyebrow="One platform" title="Everything you need online, under one roof" />
-            <p className="max-w-2xl text-lg leading-8 text-slate-600">From your first domain to enterprise cloud — billed in rupees, supported in your timezone, migrated in for free.</p>
+            <SectionHeading eyebrow="One platform" title="Connect the technology behind your business" />
+            <p className="max-w-2xl text-lg leading-8 text-slate-600">Start with the business outcome you need, then compare the services and billing terms that support it.</p>
           </div>
 
           <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -176,7 +174,7 @@ export default function HomeV2() {
       {/* Plans */}
       <section className="bg-slate-50">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="Plans and prices" title="Start where you are. Move up without moving house." lead="Five ways to be hosted, from a first portfolio to a machine of your own. Every price below is read from that product's own page — what you see here is what you pay there." />
+          <SectionHeading eyebrow="Plans and prices" title="Hosting for the next stage of your business" lead="Compare website and server options by workload, resource limits and monthly equivalent cost before selecting a plan." />
 
           <div className="mt-14 grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
             {featuredPlans.map((plan) => (
@@ -213,7 +211,7 @@ export default function HomeV2() {
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-200">Cloud Share</p>
           <h2 className="font-display mt-4 max-w-2xl text-4xl font-semibold tracking-tight md:text-5xl">Your files. Your cloud. Backed up twice.</h2>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-blue-50">Managed Nextcloud hosted by LoxaMail — secure storage, sync and collaboration for your whole team, on your own domain, with no IT specialist required.</p>
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-blue-50">Use managed Nextcloud to organize company files, synchronize devices and collaborate under your own domain.</p>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <a href="#" className="rounded-full bg-white px-7 py-4 text-center text-sm font-semibold text-slate-950 transition hover:bg-slate-100">Explore Cloud Share</a>
@@ -234,7 +232,7 @@ export default function HomeV2() {
       {/* Managed cloud */}
       <section className="bg-slate-950 text-white">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="Managed Cloud Servers" title="Enterprise cloud, without the enterprise admin." lead="Choose your platform — we handle provisioning, patching, backups, security and 24/7 monitoring. No sysadmin needed on your side." />
+          <SectionHeading eyebrow="Managed Cloud Servers" title="Cloud infrastructure with managed administration" lead="Choose the underlying cloud platform, then discuss provisioning, security updates, backups and ongoing administration." />
 
           <div className="mt-14 grid gap-4 md:grid-cols-3">
             {managed.map((m) => (
@@ -286,7 +284,7 @@ export default function HomeV2() {
       {/* Digital services */}
       <section className="bg-slate-50">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="Digital services" title="Build it. Grow it. Scale it." lead="More than a hosting company — our in-house team builds digital products, implements business systems, applies AI and helps businesses grow." />
+          <SectionHeading eyebrow="Digital services" title="Build it. Grow it. Scale it." lead="Connect your infrastructure with digital products, operational software and practical automation for the people who use them." />
           <div className="mt-14 grid gap-4 sm:grid-cols-2">
             {services.map((s) => (
               <article key={s.n} className="group rounded-[1.5rem] border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
@@ -306,13 +304,13 @@ export default function HomeV2() {
       {/* Why / technology */}
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="Why LoxaMail" title="Technology that works for your business" lead="Nineteen years, thousands of websites and a support desk that has never gone dark." />
+          <SectionHeading eyebrow="Why LoxaMail" title="Make technology choices with confidence" lead="Make informed technology decisions using plan specifications, support options and a migration checklist." />
 
           <div className="mt-14 grid grid-cols-3 gap-4 pb-14">
             {[
-              { v: "100%", l: "Uptime measured, 12 months" },
-              { v: "Thousands", l: "Of websites hosted" },
-              { v: "19 yrs", l: "Operating since 2007" },
+              { v: "365", l: "Microsoft 365 services" },
+              { v: "DNS", l: "Domain and email configuration" },
+              { v: "PKR", l: "Local pricing options" },
             ].map((s) => (
               <div key={s.l} className="rounded-3xl bg-slate-50 p-8 text-center">
                 <p className="font-display text-4xl font-semibold text-slate-950">{s.v}</p>
@@ -336,11 +334,11 @@ export default function HomeV2() {
       {/* Customers */}
       <section className="bg-slate-50">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="Customers" title="Trusted by businesses that depend on being online" lead="Ghani Group, the Government of the Punjab, ITACEC, PakLawyer, EdTech Pakistan and Khushab Textile all run on LoxaMail." />
+          <SectionHeading eyebrow="Business scenarios" title="Plan your next technology decision" lead="Explore these illustrative scenarios and the questions a business should ask before selecting a service." />
           <div className="mt-14 grid gap-4 md:grid-cols-3">
-            {testimonials.map((t) => (
+            {businessScenarios.map((t) => (
               <figure key={t.name} className="rounded-[1.75rem] border border-slate-200 bg-white p-7 transition hover:-translate-y-1.5 hover:shadow-xl">
-                <blockquote className="text-sm leading-7 text-slate-600">“{t.quote}”</blockquote>
+                <blockquote className="text-sm leading-7 text-slate-600">{t.quote}</blockquote>
                 <figcaption className="mt-6 flex items-center gap-3">
                   <span className="flex h-11 w-11 items-center justify-center rounded-full bg-blue-600 text-sm font-bold text-white">{t.initials}</span>
                   <div>
@@ -357,7 +355,7 @@ export default function HomeV2() {
       {/* FAQ */}
       <section className="bg-white">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="FAQ" title="Questions, answered" lead="Pick a question and the answer opens right away." />
+          <SectionHeading eyebrow="FAQ" title="Questions, answered" lead="Find answers about setup, pricing, migration and support before making a decision." />
           <FaqAccordion items={faqItems} />
         </div>
       </section>
@@ -365,8 +363,8 @@ export default function HomeV2() {
       {/* CTA */}
       <section className="bg-blue-600">
         <div className="mx-auto max-w-5xl px-6 py-20 text-center sm:px-8 lg:py-28">
-          <h2 className="font-display text-4xl font-semibold tracking-tight text-white sm:text-6xl">Ready to build something better?</h2>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-blue-50">Pick a plan, move your work across and let us handle the rest. If you would rather talk first, an engineer will size the right stack.</p>
+          <h2 className="font-display text-4xl font-semibold tracking-tight text-white sm:text-6xl">Plan your business technology with LoxaMail</h2>
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-blue-50">Tell us what you want to launch or move. We can help compare your options and identify the details needed for a proposal.</p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <a href="/business-email" className="rounded-full bg-white px-7 py-4 text-sm font-semibold text-slate-950 transition hover:bg-slate-100">Explore plans</a>
             <a href="/contact" className="rounded-full border border-white/40 px-7 py-4 text-sm font-semibold text-white transition hover:bg-white/10">Talk to an expert</a>

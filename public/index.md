@@ -1,6 +1,6 @@
 # LoxaMail
 
-LoxaMail is a business technology services provider based in Lahore, Pakistan, and a brand of ONLYZER. It has operated since 2007.
+LoxaMail is a business technology services provider based in Lahore, Pakistan, and a brand of ONLYZER.
 
 LoxaMail sells domains, NVMe web hosting, managed cloud, dedicated servers, business email, Microsoft 365 setup and support, AI/app services and digital marketing. Prices are shown in rupees or dollars, and invoices are issued in rupees. Support is available 24/7 by phone and ticket.
 

@@ -52,7 +52,7 @@ const sharedPlans = [
   {
     name: "LXP1",
     tagline: "A first site, a portfolio, a small blog",
-    description: "One GB is more room than a site like that usually fills in years.",
+    description: "An entry-level option for modest content and a small number of email accounts.",
     price: [
       { pkr: 12500, usd: 41.5 },
       { pkr: 21250 / 2, usd: 71 / 2 },
@@ -84,7 +84,7 @@ const sharedPlans = [
   {
     name: "LXP2",
     tagline: "A growing site with a few mailboxes",
-    description: "For sites that are past the first draft and growing.",
+    description: "More storage and transfer capacity for a site with regularly updated content.",
     popular: true,
     price: [
       { pkr: 15000, usd: 50 },
@@ -153,49 +153,49 @@ const features = [
     title: "Free SSL certificate",
     icon: ShieldCheck,
     tone: "emerald",
-    text: "A certificate is issued and renewed for you, so the padlock is there from the first day and stays there. Nobody has to remember an expiry date.",
+    text: "SSL encrypts traffic between browsers and the website. Confirm the certificate is active after changing a domain.",
   },
   {
     title: "A control panel you can use",
     icon: LayoutGrid,
     tone: "blue",
-    text: "Files, email accounts, databases, sub-domains and backups in one place, in a browser, without a command line or a manual.",
+    text: "Use the browser-based panel to organize files, databases, mailboxes, subdomains and backups.",
   },
   {
     title: "One-click app installs",
     icon: MousePointerClick,
     tone: "violet",
-    text: "WordPress and the other common applications install from a menu rather than by uploading files and editing a configuration by hand.",
+    text: "Start a compatible application through the installer instead of configuring its initial files manually.",
   },
   {
     title: "Email on your own domain",
     icon: Mail,
     tone: "sky",
-    text: "Mailboxes at your own name rather than a free address, with webmail and the usual IMAP and SMTP settings for your phone.",
+    text: "Set up company-domain email addresses and connect supported mail applications via standard protocols.",
   },
   {
     title: "MySQL databases",
     icon: Database,
     tone: "indigo",
-    text: "Databases for WordPress or anything else that needs one, created from the panel with their own users and passwords.",
+    text: "Create a database and separate credentials for each application through the hosting panel.",
   },
   {
     title: "Security on the server",
     icon: Lock,
     tone: "amber",
-    text: "Virus and malware scanning runs on the server, and the platform is patched and watched by us rather than by you.",
+    text: "Server-side security scanning and updates complement the security of your own website software.",
   },
   {
     title: "We move your site for you",
     icon: ArrowRightLeft,
     tone: "cyan",
-    text: "Bring an existing site and domain across and we will do the moving. Nothing switches over until you have seen it working here.",
+    text: "Plan the website transfer with us and test the destination before pointing the domain to it.",
   },
   {
     title: "Support that answers",
     icon: Headset,
     tone: "rose",
-    text: "A phone number and a ticket system, 24 hours a day, every day of the year, answered by the people who run the platform.",
+    text: "Use phone or ticket support for the hosting service and include your account or domain details.",
   },
 ];
 
@@ -204,55 +204,55 @@ const steps = [
     number: "1",
     title: "Pick a plan",
     description:
-      "Three of them, and the smallest is enough for most first sites. You can move up at any time and we bill the difference.",
+      "Estimate your storage, monthly traffic and mailbox requirements before choosing an allocation.",
   },
   {
     number: "2",
     title: "Point a domain at it",
     description:
-      "Bring one you already own, or buy one with the plan at half price for the first year. Either way we set the records up for you.",
+      "Use a domain you own or compare the discounted first-year price for a new domain purchased with hosting.",
   },
   {
     number: "3",
     title: "Install what you need",
     description:
-      "WordPress in one click, or upload your own files. The SSL certificate is issued while you do it.",
+      "Install the application or upload the website, then verify HTTPS and any required database settings.",
   },
   {
     number: "4",
     title: "Tell us when something is wrong",
     description:
-      "Phone or ticket, any hour. If you would rather we moved an existing site across, say so and we will do that part too.",
+      "If you are migrating, tell us about the existing site, email and database before scheduling the switch.",
   },
 ];
 
 const forYou = [
   {
     title: "A first website",
-    text: "A portfolio, a CV, a small blog or a single-page site for a shop. One GB is more room than a site like that usually fills in years.",
+    text: "For a portfolio or brochure website, estimate the combined size of images, documents and site files.",
   },
   {
     title: "A small business site",
-    text: "A few pages, a contact form and mailboxes on your own domain. LXP3 has the room and the mailboxes for a small team.",
+    text: "A small company with multiple staff accounts may benefit from the larger LXP3 mailbox allowance.",
   },
   {
     title: "A WordPress site with normal traffic",
-    text: "WordPress installs in one click and runs perfectly well here. If it becomes the main way you take orders, move up to cloud hosting.",
+    text: "For WordPress, allow space for media uploads and database growth. Review cloud options if workload increases.",
   },
 ];
 
 const notForYou = [
   {
     title: "Not for a busy online store",
-    text: "A shop with a real catalogue and constant checkout traffic wants resources that do not sit behind a shared ceiling. Start on cloud hosting instead.",
+    text: "An online store with sustained checkout activity may need cloud resources and a stronger recovery plan.",
   },
   {
     title: "Not for an application you are building",
-    text: "If you need SSH, Git, your own PHP build or a background worker, this is the wrong shape. A cloud server gives you the whole machine.",
+    text: "If your application requires custom runtimes, background processes or administrative access, consider a cloud server.",
   },
   {
     title: "Not for something that cannot go down",
-    text: "We commit to 99.9% and we mean it, but anything where an hour of downtime costs real money belongs on a platform that autoscales.",
+    text: "Business-critical workloads should be assessed against their availability, recovery and capacity requirements.",
   },
 ];
 
@@ -296,31 +296,31 @@ const relatedHosting = [
 export const faqItems = [
   {
     q: "Is a domain included?",
-    a: "No. A domain is a separate thing you own, and we would rather sell it to you honestly than give it away and recover the cost at renewal. Buy one with a plan and the first year is half price; it renews at our normal published rate.",
+    a: "The domain is purchased separately. Eligible domains purchased with a hosting plan receive the existing first-year discount and renew at the published standard rate.",
   },
   {
     q: "Can I pay monthly?",
-    a: "These plans are billed once a year. If you would rather pay monthly, cloud hosting is billed that way and can be cancelled at the end of any month.",
+    a: "These hosting plans use annual billing. Review cloud hosting if monthly billing is more suitable.",
   },
   {
     q: "Which plan should I start on?",
-    a: "LXP1, unless you already know you need more than three mailboxes. One GB of space is more than most first sites use, and moving up later takes minutes and costs only the difference.",
+    a: "Start with LXP1 if its storage and three mailboxes fit your needs. Compare LXP2 or LXP3 for additional capacity.",
   },
   {
     q: "Can I run WordPress on it?",
-    a: "Yes, and it installs in one click. If WordPress becomes the way your business actually earns, our WordPress hosting runs it on the autoscaling platform instead, with caching and staging.",
+    a: "Yes. WordPress can be installed through the application installer. Consider a cloud-based option if the site needs more resources.",
   },
   {
     q: "What happens if I go over the bandwidth?",
-    a: "We tell you rather than switching the site off without warning. In practice a personal site rarely comes close, and if yours does it is usually a sign the site should move up a tier.",
+    a: "Compare your expected transfer volume with the plan allowance and contact us if the site is approaching its limit.",
   },
   {
     q: "Do you move my existing site?",
-    a: "Yes, and we do the work. Nothing is switched over until you have looked at the copy running here and told us it is right.",
+    a: "Website migration is included. Discuss the source environment and test the transferred website before DNS cutover.",
   },
   {
     q: "Can I get a refund if I change my mind?",
-    a: "We do not offer a money-back guarantee, so please ask us anything you are unsure about before you buy rather than after. Tell us what you are building and we will say honestly whether this is the right plan for it, or whether you want something else. A domain, once registered, belongs to you and cannot be refunded by anyone.",
+    a: "No money-back guarantee is offered on these plans. Check the service terms before ordering, especially the domain registration policy.",
   },
 ];
 
@@ -343,18 +343,15 @@ export default function WebHostingPage() {
               </div>
 
               <h1 className="font-display max-w-4xl text-[clamp(3rem,6.5vw,5.6rem)] font-semibold leading-[.95] tracking-[-0.06em] text-slate-950">
-                Somewhere to put the site
+                Web hosting for
                 <br />
-                <span className="gradient-text">you have been meaning to build.</span>
+                <span className="gradient-text">your business website.</span>
               </h1>
 
               <div className="mt-12 grid items-start gap-14 lg:grid-cols-[1fr_.9fr]">
                 <div>
                   <p className="max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-                    A first website does not need a server, a cloud platform or a
-                    monthly subscription you forget about. It needs space, an address,
-                    a padlock in the browser and somebody to answer when it breaks.
-                    That is the whole of this product, paid once a year, in rupees.
+                    Publish your company website on a hosting plan sized for its content and visitors. Start by comparing storage, transfer allowance, mailboxes and included management features, then select an annual term.
                   </p>
 
                   <ul className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:max-w-xl">
@@ -427,9 +424,7 @@ export default function WebHostingPage() {
               </div>
 
               <p className="mt-10 text-sm text-slate-500">
-                Prices are per year and include everything listed. Paying for
-                two, three or four years takes 10%, 15% or 25% off. There is no
-                setup fee and nothing renews at a surprise rate.
+                Compare the annual price and displayed term discounts before ordering. Confirm the billing amount and any applicable taxes.
               </p>
             </div>
           </div>
@@ -440,13 +435,10 @@ export default function WebHostingPage() {
             <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
               <SectionHeading
                 eyebrow="Plans and prices"
-                title="Three plans, one price each, billed once a year"
+                title="Compare shared hosting by storage and account capacity"
               />
               <p className="max-w-2xl text-lg leading-8 text-slate-600">
-                They differ in room rather than in kind: every plan has the same
-                control panel, the same free SSL and the same support. Pick on
-                how much space and how many mailboxes you need, and move up later
-                without moving house.
+                All three plans include core hosting features. The differences in storage, transfer, databases and email accounts help you match the plan to the site you intend to run.
               </p>
             </div>
 
@@ -462,10 +454,7 @@ export default function WebHostingPage() {
             <div className="mt-6 flex flex-wrap items-start gap-3 rounded-2xl border border-blue-100 bg-blue-50 px-5 py-4">
               <Check className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
               <p className="min-w-0 flex-1 text-sm leading-6 text-slate-700">
-                A domain is not included, but any domain bought with a plan is
-                half price for its first year and renews at the normal published
-                rate afterwards. You can move up at any time and we bill the
-                difference.
+                A domain is separate from hosting. Review the eligible first-year discount and standard renewal price on the domain pricing page.
               </p>
             </div>
           </div>
@@ -476,7 +465,7 @@ export default function WebHostingPage() {
             <SectionHeading
               eyebrow="What you get"
               title="Everything on this page is on every plan"
-              lead="The differences between the three are space and mailboxes. Nothing in this list is held back for the dearer plan, and nothing here is an add-on you discover at the checkout."
+              lead="Use this checklist to understand the management features that are included across the tiers before comparing capacity."
             />
 
             <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -502,8 +491,7 @@ export default function WebHostingPage() {
             </div>
 
             <p className="mt-8 text-sm text-slate-500">
-              A dedicated IP address, extra storage and extra mailboxes can be
-              added to any plan. Ask and we will quote before anything changes.
+              Additional IP addresses, storage and mailboxes are available by quotation.
             </p>
           </div>
         </section>
@@ -589,13 +577,12 @@ export default function WebHostingPage() {
               <SectionHeading
                 eyebrow="Getting started"
                 title="Online this afternoon, not next week"
-                lead="Nothing here needs a phone call unless you want one, and nothing needs you to understand hosting."
+                lead="Prepare the domain, site files and database details before ordering or scheduling a migration."
               />
               <Stepper steps={steps} />
             </div>
             <p className="mt-8 text-sm text-slate-500">
-              Tell us what you are moving and we will say how long it will take
-              before you pay for anything.
+              Share the current hosting environment and any deadline so we can discuss the transfer scope.
             </p>
           </div>
         </section>
@@ -609,14 +596,10 @@ export default function WebHostingPage() {
                     About the domain
                   </p>
                   <h2 className="font-display mt-4 max-w-xl text-3xl font-semibold tracking-[-.045em] sm:text-5xl">
-                    The domain is not free any more, it is half price
+                    Understand the domain cost beyond year one
                   </h2>
                   <p className="mt-5 max-w-xl text-base leading-8 text-slate-300">
-                    A free domain is only free once, and it usually renews at a
-                    price nobody mentioned at the time. We stopped doing that.
-                    Buy a domain with a plan and its first year is half price;
-                    after that it renews at our normal published rate, which you
-                    can check before you commit.
+                    Compare the first-year domain discount with the published renewal price to budget beyond the initial hosting term.
                   </p>
                   <Link
                     href="/domain-pricing"
@@ -683,9 +666,9 @@ export default function WebHostingPage() {
           <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-28">
             <div className="lg:sticky lg:top-28 lg:self-start">
               <SectionHeading
-                eyebrow="Worth asking"
+                eyebrow="Hosting questions"
                 title="Personal hosting, answered plainly"
-                lead="Not sure which one? Tell us what you are building and we will say. Ask us anytime."
+                lead="Have a question about resources, email accounts or migration? Find the answers below or contact our team."
               />
 
               <div className="relative mt-10 overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-sm">
@@ -699,7 +682,7 @@ export default function WebHostingPage() {
                   Still have questions?
                 </h3>
                 <p className="relative mt-2 text-sm leading-6 text-slate-600">
-                  Our team answers around the clock, before and after you order.
+                  Contact the team with your domain and website requirements before or after placing an order.
                 </p>
 
                 <ul className="relative mt-6 space-y-3 border-t border-slate-100 pt-6">
@@ -756,8 +739,8 @@ export default function WebHostingPage() {
 
         <CtaBanner
           eyebrow="Get started"
-          title="Get the site up"
-          body="Pick a plan, point a domain at it, and put the thing online. If you would rather we did the moving, that part is on us."
+          title="Prepare your website for launch"
+          body="Choose the hosting allocation your website needs, or request help planning a transfer from another provider."
           ctaLabel="See plans and prices"
           ctaHref="#plans"
           secondaryLabel="Talk to us"
