@@ -37,6 +37,22 @@ No backlink database is connected, so competitor referring-domain counts, link a
 
 No bought links, artificial traffic, mass directory submissions or fake testimonials. External editors control acceptance, and link placement is not guaranteed.
 
+## Verified external mentions and citation gaps
+
+These specific public pages mention or link to competing services; they are observed opportunities, not a measured full backlink profile:
+
+- HostingWala: [LetFindOut](https://www.letfindout.com/hostingwala-pk), [PKBizGuide](https://www.pkbizguide.com/hosting-wala), [BizBranches](https://www.bizbranches.pk/hosting-wala). Check whether LoxaMail already has a listing and whether the directories accept the business category before submitting.
+- WebSols: [Crunchbase profile](https://www.crunchbase.com/organization/websols-pakistan). Consider an accurate company/product relationship only if the platform's eligibility rules allow it.
+- MXToolbox: [one.com email troubleshooting guide](https://help.one.com/hc/en-us/articles/33159511385105-Email-troubleshooting-guide) recommends its diagnostic tool. Comparable editorial use is the model for outreach to real hosting/support resource authors, not link exchanges.
+
+Existing LoxaMail citations independently located (do not duplicate):
+- [UrduPoint](https://www.urdupoint.com/business/directory/detail/loxamail-120649.html)
+- [LinkedPK](https://linked.pk/business/loxamail-lahore)
+- [Kahan](https://kahan.pk/b/loxamail-xed7a1384da/)
+- [ListAllBusiness](https://listallbusiness.com/pk/lahore/information-technology-software/loxamail/)
+
+LinkedPK currently reports weekday 9am–5pm and closed Saturday and Sunday; compare with owner-confirmed visitor office hours before correcting. Do not equate a directory citation with a verified dofollow link or an actual customer lead.
+
 ## Seven-day organic content rotation
 
 Use a real tool screenshot or existing official Canva brand asset; no fabricated user testimonials. Publish only once per day on approved channels. Keep link destination the relevant live tool. Example URLs use UTM fields for campaign attribution; keep normal canonical page URLs.
