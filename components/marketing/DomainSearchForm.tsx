@@ -25,7 +25,7 @@ const STATUS_LABELS: Record<string, string> = {
   unknown: "Couldn't check",
 };
 
-export default function DomainSearchForm() {
+export default function DomainSearchForm({ className = "mt-10 max-w-xl" }: { className?: string }) {
   const [query, setQuery] = useState("");
   const [loading, setLoading] = useState(false);
   const [results, setResults] = useState<Result[]>([]);
@@ -90,15 +90,21 @@ export default function DomainSearchForm() {
   );
 
   return (
-    <div className="mt-10 max-w-xl">
-      <form onSubmit={search} className="flex gap-2.5 rounded-full border border-slate-200 bg-white p-2 shadow-sm">
+    <div className={className}>
+      <form aria-label="Domain availability search" onSubmit={search} className="flex gap-2.5 rounded-full border border-slate-200 bg-white p-2 shadow-sm">
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="flex-1 px-4 py-3 text-sm outline-none"
+          name="domain"
+          aria-label="Domain name"
+          required
+          autoCapitalize="none"
+          spellCheck={false}
+          className="min-w-0 flex-1 bg-transparent px-4 py-3 text-sm text-slate-950 outline-none"
           placeholder="yourname.com"
         />
         <button
+          type="submit"
           disabled={loading}
           className="rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 disabled:opacity-60"
         >
@@ -107,7 +113,7 @@ export default function DomainSearchForm() {
       </form>
 
       {error ? (
-        <p className="mt-4 rounded-2xl border border-red-100 bg-red-50 p-4 text-sm text-red-600">{error}</p>
+        <p role="alert" className="mt-4 rounded-2xl border border-red-100 bg-red-50 p-4 text-sm text-red-600">{error}</p>
       ) : null}
 
       {results.length ? (
@@ -208,3 +214,4 @@ export default function DomainSearchForm() {
     </div>
   );
 }
+
