@@ -4,6 +4,7 @@ import Header from "@/components/marketing/Header";
 import Footer from "@/components/marketing/Footer";
 import JsonLd from "@/components/seo/JsonLd";
 import SeoPageExtras from "@/components/seo/SeoPageExtras";
+import { FreeEmailToolsSection } from "@/components/marketing/EmailResourcePage";
 import { getService, services } from "@/content/services";
 import { serviceJsonLd, servicePath } from "@/lib/seo";
 import { managedPathMetadata } from "@/lib/seo-store";
@@ -234,6 +235,8 @@ export default async function ServicePage({ params }: ServicePageProps) {
             </div>
           </div>
         </section>
+
+        <FreeEmailToolsSection />
 
         <section className="bg-[#f7f7f5]">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
