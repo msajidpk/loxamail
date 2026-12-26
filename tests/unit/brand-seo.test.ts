@@ -29,6 +29,36 @@ describe("LoxaMail brand SEO", () => {
     expect(existsSync("public/brand/loxamail-logo.webp")).toBe(true);
   });
 
+  it("describes real service pages under the organization catalog", () => {
+    const catalog = organizationJsonLd.hasOfferCatalog;
+    const knownPaths = new Set(publicSeoDefaults.map((entry) => entry.path));
+    expect(catalog["@type"]).toBe("OfferCatalog");
+    expect(catalog.itemListElement).toHaveLength(11);
+    for (const offer of catalog.itemListElement) {
+      expect(offer["@type"]).toBe("Offer");
+      expect(offer.itemOffered["@type"]).toBe("Service");
+      expect(offer.itemOffered.provider["@id"]).toBe(organizationJsonLd["@id"]);
+      expect(knownPaths.has(new URL(offer.url).pathname)).toBe(true);
+      expect(offer).not.toHaveProperty("price");
+      expect(offer.itemOffered).not.toHaveProperty("aggregateRating");
+    }
+  });
+
+  it("references all free email resources from the public AI index", () => {
+    const index = readFileSync("public/llms.txt", "utf8");
+    for (const path of [
+      "/tools/email-security-checker",
+      "/tools/spf-record-generator",
+      "/tools/dmarc-record-generator",
+      "/tools/mx-record-lookup",
+      "/tools/business-email-cost-calculator",
+      "/guides/microsoft-365-migration",
+    ]) {
+      expect(index).toContain(`https://loxamail.com${path})`);
+    }
+    expect(index).toContain("https://loxamail.com/llms-full.txt");
+  });
+
   it("ships the declared browser and Apple icons at the expected dimensions", () => {
     expect(brandIcons).toEqual({
       icon: [
