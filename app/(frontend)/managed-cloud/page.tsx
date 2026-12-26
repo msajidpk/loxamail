@@ -103,7 +103,7 @@ const clouds = [
   {
     name: "LoxaMail Cloud",
     from: "PKR 6,600",
-    text: "Our own cloud platform, with the most resources for the price: generous SSD storage and bandwidth on every plan, at the same price in every location.",
+    text: "Compare disk capacity, bandwidth and deployment locations on the LoxaMail Cloud platform.",
     points: [
       "10 plans, from 1 to 48 cores",
       "Up to 1,920 GB SSD and 40 TB bandwidth included",
@@ -113,7 +113,7 @@ const clouds = [
   {
     name: "AWS",
     from: "PKR 8,400",
-    text: "Amazon Web Services servers without the AWS administration. One monthly price includes the AWS charges, and everything is managed from our control panel.",
+    text: "Use AWS infrastructure with managed administration and review the included resources and usage charges.",
     points: [
       "8 plans, up to 32 cores and 128 GB RAM",
       "27 AWS regions, including Mumbai, Bahrain and the UAE",
@@ -123,7 +123,7 @@ const clouds = [
   {
     name: "Google Cloud",
     from: "PKR 27,600",
-    text: "Google Cloud servers carried over Google's Premium Tier network, with the management, security and support handled by us.",
+    text: "Choose Google Cloud where the region or network is important to your application, with management through LoxaMail.",
     points: [
       "8 plans, up to 64 cores and 256 GB RAM",
       "36 regions, including Mumbai, Delhi and Tel Aviv",
@@ -133,15 +133,15 @@ const clouds = [
 ];
 
 const expect = [
-  { title: "We run the server", tone: "blue", icon: Server, text: "You do not manage the server, install software or keep it updated. We do, and our support team helps with anything else." },
-  { title: "Next-generation cloud servers", tone: "sky", icon: Cpu, text: "Servers optimised for significantly higher disk performance, with customised PHP-FPM and OPcache and no cap on PHP workers." },
-  { title: "Unlimited websites", tone: "indigo", icon: LayoutGrid, text: "Host as many websites as your server's specification allows, and upgrade to a larger server any time." },
-  { title: "24/7 expert support", tone: "emerald", icon: LifeBuoy, text: "Live chat and tickets around the clock, backed by a knowledge base and video guides." },
-  { title: "Fast, reliable network", tone: "amber", icon: Zap, text: "A multiple-redundant network that keeps your sites fast, even during traffic spikes." },
-  { title: "One clear monthly price", tone: "violet", icon: Wallet, text: "24/7 support, SSL, CDN and email are included, with no hidden extras added later." },
-  { title: "Build almost anything", tone: "rose", icon: Code2, text: "Servers optimised for PHP, WordPress, Joomla, Magento, WooCommerce, Laravel, Node.js and .NET Core." },
+  { title: "We run the server", tone: "blue", icon: Server, text: "Managed service covers the server administration described by the plan. Agree responsibility for application updates and configuration before deployment." },
+  { title: "Next-generation cloud servers", tone: "sky", icon: Cpu, text: "Review the storage and PHP runtime configuration against the requirements of your web applications." },
+  { title: "Unlimited websites", tone: "indigo", icon: LayoutGrid, text: "Estimate combined site resource usage and upgrade the server allocation when capacity requires it." },
+  { title: "24/7 expert support", tone: "emerald", icon: LifeBuoy, text: "Use the available technical support channels and documentation for server administration questions." },
+  { title: "Fast, reliable network", tone: "amber", icon: Zap, text: "Assess network, availability and traffic requirements when sizing your environment." },
+  { title: "One clear monthly price", tone: "violet", icon: Wallet, text: "Review the included support, SSL, CDN and email services alongside the server subscription." },
+  { title: "Build almost anything", tone: "rose", icon: Code2, text: "Match the server environment to your application, including supported PHP, Node.js or .NET workloads." },
   { title: "Ultra-secure hosting", tone: "cyan", icon: ShieldCheck, text: "PCI-compliant hosting, malware scanning, 1 Tbps+ DDoS protection, a web application firewall, brute-force protection, FTP lock and two-factor login." },
-  { title: "AI assistant", tone: "fuchsia", icon: Sparkles, text: "A built-in assistant in the control panel for debugging, usage statistics and account insights, free with no usage limits." },
+  { title: "AI assistant", tone: "fuchsia", icon: Sparkles, text: "Some administrative tasks can use the included control panel assistant. Verify its output before applying changes." },
 ];
 
 const tones: Record<string, string> = {
@@ -258,16 +258,16 @@ const fullyLoaded = [
 ];
 
 const migrationSteps = [
-  { number: "1", title: "Choose what to move", description: "Pick the websites, databases and mailboxes you want to bring over, and decide when the move happens." },
-  { number: "2", title: "Everything is copied across", description: "Your sites, databases and email are migrated automatically from your current host, exactly as they are." },
-  { number: "3", title: "Go live without downtime", description: "Visitors keep seeing your site throughout, and nothing is lost along the way." },
+  { number: "1", title: "Choose what to move", description: "Record the sites, mailboxes, databases and dependencies that will be moved." },
+  { number: "2", title: "Everything is copied across", description: "Copy the workloads to the destination and test functionality before redirecting traffic." },
+  { number: "3", title: "Go live without downtime", description: "Plan the cutover and a rollback option to reduce disruption and verify data consistency." },
 ];
 
 const migrationChips = ["Always free", "Unlimited sites", "Zero downtime", "No data loss"];
 
 const greenHosting = [
-  { title: "100% renewable energy", icon: Leaf, text: "Every LoxaMail Cloud server runs on power from renewable sources." },
-  { title: "Low-PUE data centres", icon: Wind, text: "Facilities with a power usage effectiveness as low as 1.2, so little energy is wasted beyond the servers themselves." },
+  { title: "Data-centre energy information", icon: Leaf, text: "Ask about the energy profile of your selected deployment location." },
+  { title: "Low-PUE data centres", icon: Wind, text: "Compare the available facility and efficiency information for your selected region." },
   { title: "Onsite technicians 24x7x365", icon: HardHat, text: "Engineers on site around the clock, every day of the year." },
   { title: "Redundant power", icon: BatteryCharging, text: "Redundant power supplies, UPS and generators behind every rack." },
 ];
@@ -279,16 +279,16 @@ const keepExploring = [
 ];
 
 export const faqItems = [
-  { q: "What are managed cloud servers?", a: "Managed cloud servers give you the power of cloud hosting without the extra work. You do not manage the server, install software or keep it updated; we do that, and support helps whenever you need it. You control all your sites through our control panel, with a free CDN, bulk website management and automatic migrations." },
-  { q: "Which cloud should I choose?", a: "LoxaMail Cloud gives you the most storage and bandwidth for the price, at the same price in all eight locations. Choose AWS or Google Cloud when you want their infrastructure or need a region they offer, such as Mumbai, Bahrain or the UAE. Management, the control panel and support are the same on all three." },
-  { q: "What level of support is included?", a: "Full access to our technical support team, 24/7, by live chat and tickets, plus documentation, video guides and an AI assistant in the control panel that can debug code and report usage statistics." },
-  { q: "Can I host several websites on one server?", a: "Yes, as many as the server's capacity allows. You can split disk space between sites, and upgrading to a bigger server is one click, with no interruption." },
-  { q: "Do I get email?", a: "Yes. Unlimited 10 GB mailboxes on a clustered mail platform, stored and processed separately from your server, with autoresponders, forwarders and more, all managed from the control panel." },
-  { q: "Can I choose a different operating system?", a: "No. The control panel runs on AlmaLinux 9, and no other operating system can be installed on a managed server. If you need a different OS, ask us about an unmanaged server instead." },
-  { q: "Is SSL included?", a: "Yes. Unlimited free Let's Encrypt certificates, including wildcards, are added in one click and renew automatically every three months." },
-  { q: "I'm used to cPanel. How hard is it to switch?", a: "Our control panel is designed to be intuitive and is free, with no licence fees. Automated migrations move your sites with no downtime or data loss, and documentation, video guides and our support team are there if you need them." },
-  { q: "Do AWS and Google Cloud prices include their charges?", a: "Yes. The monthly price includes the AWS or Google Cloud hosting charges. Their servers start with 20 GB of SSD storage you can increase, and bandwidth is billed as you use it." },
-  { q: "Is there a contract?", a: "No. Every plan is monthly, with no contract, and you can cancel any time." },
+  { q: "What are managed cloud servers?", a: "Managed cloud combines server infrastructure with agreed administration. Review the application stack, supported software, backups, networking and response arrangements before deployment." },
+  { q: "Which cloud should I choose?", a: "Compare workload requirements, location, disk and transfer charges. LoxaMail Cloud, AWS and Google Cloud each offer different infrastructure and billing models." },
+  { q: "What level of support is included?", a: "Use the available support channels and management documentation. Ask which tasks are included with the selected service." },
+  { q: "Can I host several websites on one server?", a: "Yes, subject to the combined resource needs of your sites. Review disk, memory and CPU usage when planning upgrades." },
+  { q: "Do I get email?", a: "Review the included 10 GB mailboxes and clustered mail service, including any capacity and configuration conditions." },
+  { q: "Can I choose a different operating system?", a: "Managed servers use the AlmaLinux 9 control panel environment. Ask about unmanaged server options if another operating system is required." },
+  { q: "Is SSL included?", a: "The advertised managed plans include Let's Encrypt SSL certificates. Verify issue and renewal status after DNS changes." },
+  { q: "I'm used to cPanel. How hard is it to switch?", a: "The included panel provides site administration and migration tools. Schedule a migration review and test the destination before routing traffic." },
+  { q: "Do AWS and Google Cloud prices include their charges?", a: "Check the selected plan, included cloud resources and separately billed variable usage such as bandwidth." },
+  { q: "Is there a contract?", a: "The displayed plans use monthly terms. Review the applicable cancellation and billing conditions before ordering." },
 ];
 
 export default function ManagedCloudPage() {
@@ -313,10 +313,7 @@ export default function ManagedCloudPage() {
                 <span className="gradient-text">LoxaMail Cloud, AWS or Google Cloud.</span>
               </h1>
               <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600">
-                Cloud servers optimised for speed and reliability, with powerful
-                but simple server and site management. Email, SSL, backups,
-                domains, CDN and security are all built in, and migrations are
-                easy, unlimited and free.
+                Deploy business websites and applications on cloud infrastructure with an administration plan. Compare the platform, region, resource allocation, backup requirements and variable usage before choosing.
               </p>
 
               <ul className="mt-8 grid gap-2.5 sm:grid-cols-2">
@@ -345,8 +342,7 @@ export default function ManagedCloudPage() {
                 LoxaMail Cloud
               </p>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Our own cloud platform, with the most disk and bandwidth for the
-                price and eight data centres across the US, Europe and Asia.
+                Review the LoxaMail Cloud locations and compare storage and bandwidth allowances.
               </p>
 
               <div className="mt-6 grid grid-cols-3 gap-3 border-y border-slate-100 py-5 text-center">
@@ -392,7 +388,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="Plans and prices"
               title="Managed cloud servers built to scale"
-              lead="Build, deploy and manage all your sites and apps on fast, multi-platform cloud servers. Perfect for online stores, developers, multi-site hosting and high-traffic sites. Choose a cloud, then a size."
+              lead="Start with what the workload needs: application runtime, visitor traffic, memory, storage and recovery. Select the platform and allocation accordingly."
             />
 
             <ManagedCloudPlans />
@@ -408,8 +404,7 @@ export default function ManagedCloudPage() {
               34 features, on every plan
             </h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-300">
-              Whichever cloud you choose, the whole stack comes switched on. No
-              add-ons, no hidden extras, nothing to configure.
+              Compare the common management features and confirm which resources or additional services vary by cloud plan.
             </p>
 
             <div className="mt-14 grid gap-5 md:grid-cols-2">
@@ -455,7 +450,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="Choose your cloud"
               title="LoxaMail Cloud, AWS or Google Cloud"
-              lead="The same management, control panel and support on all three. What changes is the infrastructure underneath, what is included in the price, and where in the world your server can run."
+              lead="Compare infrastructure location, data transfer costs and included resources alongside the managed service."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-3">
@@ -492,7 +487,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="Built for how you work"
               title="From start-up to enterprise, a server that fits"
-              lead="Online stores, WordPress sites, multi-site set-ups and busy publishers all run on the same managed servers, tuned for the job."
+              lead="Plan each environment around the application and its usage pattern, particularly online stores, multiple sites and content-heavy websites."
             />
 
             <ManagedCloudUseCases />
@@ -504,7 +499,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="What you can expect"
               title="The best cloud platforms, managed and supported around the clock"
-              lead="Managed means we look after the server itself. You look after your websites, and we are here whenever you need a hand."
+              lead="Review what the server management service covers and which application maintenance tasks remain with your team."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -538,7 +533,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="Free website backup and recovery"
               title="Daily backups, with unlimited restore points"
-              lead="Automated snapshots, redundant storage and instant restores for every website on your server, with no backup plugin to install and nothing to configure."
+              lead="Understand backup frequency, retention, restoration process and coverage before running production workloads."
             />
 
             <div>
@@ -564,7 +559,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="Fully loaded"
               title="All the server optimisations you need, already switched on"
-              lead="Everything below is included with every managed cloud server, whichever cloud you choose."
+              lead="Compare the included settings and management features for the platform you select."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -609,8 +604,8 @@ export default function ManagedCloudPage() {
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
             <SectionHeading
               eyebrow="Unlimited one-click migrations"
-              title="Move your websites across with zero downtime"
-              lead="Migrate unlimited websites in minutes, not hours or days. Websites, databases and email move automatically, with every file, script and database kept exactly as it is."
+              title="Plan a controlled website migration"
+              lead="Prepare an inventory of sites, traffic, email and databases, and agree how the destination will be validated before changing DNS."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-3">
@@ -650,7 +645,7 @@ export default function ManagedCloudPage() {
             <SectionHeading
               eyebrow="Green hosting"
               title="Powered by renewable energy"
-              lead="LoxaMail Cloud data centres run on 100% renewable energy and are built for efficiency, without giving anything up in reliability."
+              lead="Ask about data-centre location, energy information and infrastructure requirements when choosing a deployment region."
             />
 
             <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -719,7 +714,7 @@ export default function ManagedCloudPage() {
               <SectionHeading
                 eyebrow="Questions"
                 title="Managed cloud servers, answered"
-                lead="What people ask before they choose a cloud and a server size. If yours is not here, our team is one message away."
+                lead="Use these questions to compare platform billing, server administration, site capacity and migration options."
               />
 
               <div className="relative mt-10 overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-sm">
@@ -791,7 +786,7 @@ export default function ManagedCloudPage() {
         <CtaBanner
           eyebrow="Get started"
           title="Get a managed cloud server that grows with you"
-          body="Choose a cloud and a size, and move your websites across for free, with zero downtime."
+          body="Share your application requirements for a managed cloud sizing and migration discussion."
           ctaLabel="See plans and prices"
           ctaHref="#plans"
           secondaryLabel="Talk to an expert"

@@ -26,37 +26,37 @@ export const services: Service[] = [
     slug: "microsoft-365",
     navLabel: "Microsoft 365",
     eyebrow: "Microsoft 365",
-    title: "Microsoft 365,",
-    highlight: "set up properly.",
+    title: "Microsoft 365 for",
+    highlight: "your business team.",
     description:
-      "LoxaMail helps businesses deploy Microsoft 365 with the configuration, security and technical support needed to use it confidently.",
+      "Plan and configure Microsoft 365 for your organization: licenses, users, domain records, account security and post-launch administration.",
     intro:
-      "Microsoft 365 is powerful, but getting the environment, domains, users, email and security configuration right still takes technical work. That is where LoxaMail fits.",
+      "A successful Microsoft 365 rollout starts with an inventory of employees, mailboxes, shared addresses and existing applications. LoxaMail helps translate those requirements into a deployment plan, with domain verification, account setup and security configuration.",
     features: [
       {
         number: "01",
         title: "Microsoft 365 setup",
-        text: "Get your Microsoft 365 environment configured around your business, domains and users.",
+        text: "Identify the tenant, licensing requirements and administration roles before provisioning accounts.",
       },
       {
         number: "02",
         title: "Domains & DNS",
-        text: "Configure the domain records your Microsoft 365 email environment needs.",
+        text: "Verify ownership of the domain and prepare the mail-related DNS records before changing delivery.",
       },
       {
         number: "03",
         title: "Users & mailboxes",
-        text: "Set up users, business mailboxes and the administration structure your team needs.",
+        text: "Prepare individual user accounts and shared mailbox requirements based on how departments communicate.",
       },
       {
         number: "04",
         title: "Security configuration",
-        text: "Apply essential account and email security settings, including MFA and email authentication.",
+        text: "Review sign-in protection and configure supported MFA and email authentication controls.",
       },
     ],
     process: [
       ["01", "Understand", "Review your current setup, domains, users and requirements."],
-      ["02", "Configure", "Set up Microsoft 365, domains, users and email configuration."],
+      ["02", "Configure", "Configure the tenant, verified domains, user accounts and mail delivery."],
       ["03", "Secure", "Configure essential security and email authentication controls."],
       ["04", "Launch", "Move your team onto the new environment."],
       ["05", "Support", "Continue with administration, changes and technical support."],
@@ -67,40 +67,40 @@ export const services: Service[] = [
       "Businesses moving from hosting email",
       "Companies needing ongoing administration",
     ],
-    ctaTitle: "Ready to get Microsoft 365 properly set up?",
+    ctaTitle: "Plan your Microsoft 365 deployment",
     ctaText:
-      "Tell us about your current email setup, your team and what you need from Microsoft 365.",
+      "Share your employee count, mail provider and required applications so we can discuss the right configuration.",
   },
   {
     slug: "business-email",
     navLabel: "Business Email",
     eyebrow: "Business Email",
-    title: "Professional email,",
-    highlight: "built for business.",
+    title: "Company email,",
+    highlight: "configured for your team.",
     description:
-      "Professional business email on your own domain, configured and supported as part of a managed Microsoft 365 environment.",
+      "Configure professional business email with Microsoft 365, domain authentication and ongoing technical administration.",
     intro:
-      "Your business email is part of how customers, suppliers and your team experience the company. LoxaMail handles the technical setup around it so your team can focus on the business.",
+      "A business email address is connected to your domain, identity and day-to-day customer communication. We help organize mailbox access, domain configuration and authentication settings, then verify the setup before users begin sending mail.",
     features: [
       {
         number: "01",
         title: "Business mailboxes",
-        text: "Set up professional email addresses on your business domain.",
+        text: "Plan named accounts and shared addresses for the roles that need them.",
       },
       {
         number: "02",
         title: "Domain configuration",
-        text: "Configure the DNS records required for reliable business email delivery.",
+        text: "Review MX and other mail-related DNS records before changing where messages are delivered.",
       },
       {
         number: "03",
         title: "Email authentication",
-        text: "Configure SPF, DKIM and DMARC as part of your email environment.",
+        text: "Configure domain authentication around the services that send messages on your behalf.",
       },
       {
         number: "04",
         title: "Ongoing administration",
-        text: "Get technical help when users, mailboxes or configuration need attention.",
+        text: "Discuss account changes, troubleshooting and mailbox administration after launch.",
       },
     ],
     process: [
@@ -116,40 +116,40 @@ export const services: Service[] = [
       "New businesses setting up business domains",
       "Teams needing ongoing email administration",
     ],
-    ctaTitle: "Ready for professional business email?",
+    ctaTitle: "Build a company email plan",
     ctaText:
-      "Tell us what you use today and what you want your business email environment to look like.",
+      "Share the domain, current mail provider and expected mailbox count to start the service discussion.",
   },
   {
     slug: "migration",
     navLabel: "Migration",
     eyebrow: "Email Migration",
-    title: "Move your email,",
-    highlight: "without the mess.",
+    title: "Email migration to",
+    highlight: "Microsoft 365.",
     description:
-      "A structured path from existing hosting or legacy email systems to Microsoft 365.",
+      "Plan a Microsoft 365 email migration from hosted or legacy mail systems with mailbox inventory, validation and cutover coordination.",
     intro:
-      "Email migration affects people, mailboxes, domains and business communication. LoxaMail helps turn the move into a planned technical process instead of a last-minute DNS change.",
+      "Before changing mail delivery, identify active accounts, shared addresses, archives, calendars and devices. LoxaMail helps define the migration scope, prepare the destination and agree a cutover plan that accounts for the source system and business hours.",
     features: [
       {
         number: "01",
         title: "Current setup review",
-        text: "Understand your existing mailboxes, domain and email environment before the move.",
+        text: "Document the source system, mailbox sizes, user access and special data requirements.",
       },
       {
         number: "02",
         title: "Migration planning",
-        text: "Plan the transition around your users, mailboxes and business requirements.",
+        text: "Choose the migration method and agree validation, communication and rollback steps.",
       },
       {
         number: "03",
         title: "Microsoft 365 setup",
-        text: "Prepare the destination environment before moving business email.",
+        text: "Provision the target domain and mailboxes and verify credentials before copying data.",
       },
       {
         number: "04",
         title: "Go-live support",
-        text: "Help with the transition and the configuration required after the move.",
+        text: "Validate mail flow and user access after the switch; reconcile data that needs a follow-up pass.",
       },
     ],
     process: [
@@ -165,40 +165,40 @@ export const services: Service[] = [
       "Teams moving to Microsoft 365",
       "Businesses wanting help with a planned migration",
     ],
-    ctaTitle: "Thinking about moving your business email?",
+    ctaTitle: "Prepare your email move",
     ctaText:
-      "Tell us about your current email system and we can help you understand the migration path.",
+      "Tell us where mail is hosted, how many accounts are involved and what needs to be transferred.",
   },
   {
     slug: "security",
     navLabel: "Security",
     eyebrow: "Email & Microsoft 365 Security",
-    title: "Protect the environment,",
-    highlight: "not just the inbox.",
+    title: "Strengthen your domain",
+    highlight: "and account security.",
     description:
-      "Configure the core account, domain and email security controls around Microsoft 365.",
+      "Review Microsoft 365 sign-in protection and domain email authentication with MFA, SPF, DKIM and DMARC configuration support.",
     intro:
-      "Business email security is more than a password. LoxaMail helps configure the controls around identities, domains and email authentication.",
+      "Email security depends on both who can sign in and which servers are authorized to send mail for the domain. We help review supported Microsoft 365 account controls and public DNS authentication records, including the risk of disrupting legitimate senders during policy changes.",
     features: [
       {
         number: "01",
         title: "Multi-factor authentication",
-        text: "Configure MFA as an important layer of protection for Microsoft 365 accounts.",
+        text: "Review supported multi-factor authentication options and prepare staff for account enrollment.",
       },
       {
         number: "02",
         title: "SPF",
-        text: "Configure the domain's SPF record for email authentication.",
+        text: "Identify legitimate sending services and check that the SPF policy represents them.",
       },
       {
         number: "03",
         title: "DKIM",
-        text: "Configure DKIM for supported business email domains.",
+        text: "Enable supported DKIM signing and verify the corresponding public DNS records.",
       },
       {
         number: "04",
         title: "DMARC",
-        text: "Configure DMARC as part of the domain's email authentication strategy.",
+        text: "Plan DMARC monitoring and policy around the alignment of legitimate email sources.",
       },
     ],
     process: [
@@ -214,40 +214,40 @@ export const services: Service[] = [
       "Businesses configuring a new domain",
       "Teams needing technical security administration",
     ],
-    ctaTitle: "Want to strengthen your business email setup?",
+    ctaTitle: "Review your email security configuration",
     ctaText:
-      "Tell us about your current Microsoft 365 and domain configuration.",
+      "Start with your domain and current mail provider; avoid sharing passwords or recovery codes.",
   },
   {
     slug: "support",
     navLabel: "Support",
     eyebrow: "Managed Support",
-    title: "Your team runs the business.",
-    highlight: "We handle the email.",
+    title: "Microsoft 365 support",
+    highlight: "as your team changes.",
     description:
-      "Ongoing technical support for Microsoft 365, users, mailboxes, domains and email configuration.",
+      "Managed technical assistance for Microsoft 365 accounts, mailbox changes, domain configuration and business email troubleshooting.",
     intro:
-      "People join and leave, domains change, mailboxes need attention and configurations evolve. LoxaMail provides a technical support layer around your business email environment.",
+      "Routine changes to business email should have an owner and a documented process. LoxaMail helps with agreed administration tasks, such as onboarding staff, reviewing mailbox access, troubleshooting mail delivery and preparing configuration changes.",
     features: [
       {
         number: "01",
         title: "User administration",
-        text: "Help with user, mailbox and account administration.",
+        text: "Coordinate approved account creation, access changes and mailbox administration.",
       },
       {
         number: "02",
         title: "Configuration changes",
-        text: "Support changes to domains, DNS and email configuration.",
+        text: "Review planned changes to mail routing and DNS against existing service dependencies.",
       },
       {
         number: "03",
         title: "Troubleshooting",
-        text: "Get technical help when business email needs attention.",
+        text: "Investigate delivery or access issues using symptoms, relevant records and error messages.",
       },
       {
         number: "04",
         title: "Ongoing management",
-        text: "Keep your Microsoft 365 environment maintained as your business grows.",
+        text: "Agree recurring administrative requirements and identify which responsibilities stay with your team.",
       },
     ],
     process: [
@@ -263,9 +263,9 @@ export const services: Service[] = [
       "Teams needing ongoing email administration",
       "Businesses wanting a technical point of contact",
     ],
-    ctaTitle: "Need someone to handle the technical side?",
+    ctaTitle: "Discuss ongoing email administration",
     ctaText:
-      "Tell us what you need help managing and we can discuss the right support approach.",
+      "Share your current environment, user count and recurring support needs to discuss the scope.",
   },
 ];
 

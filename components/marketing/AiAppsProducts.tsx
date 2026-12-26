@@ -29,7 +29,7 @@ const groups: Group[] = [
     eyebrow: "AI on your own server",
     title: "The assistant and the models are yours",
     intro:
-      "You supply the model key, so the running cost is yours and so is the conversation. Nothing is shared with us or with anyone else.",
+      "Use your own model provider credentials when required. Review the provider's processing and usage charges before connecting business data.",
     products: [
       {
         name: "OpenClaw Hosting",
@@ -67,7 +67,7 @@ const groups: Group[] = [
     eyebrow: "Automation and networking",
     title: "The jobs you would rather not do twice",
     intro:
-      "Two pieces of software that quietly remove a recurring chore, running on a machine only you have the keys to.",
+      "Consider automation for repeatable workflows, with approval points for actions that affect business records.",
     tinted: true,
     products: [
       {
@@ -95,7 +95,7 @@ const groups: Group[] = [
     eyebrow: "Storage to go with it",
     title: "Somewhere for what these produce",
     intro:
-      "Between them these applications generate files, backups and archives. Two ways to keep them, depending on how much you want to run yourself.",
+      "Plan the storage and recovery of application data before deploying a workflow or collaboration tool.",
     products: [
       {
         name: "Cloud Share & Backup",

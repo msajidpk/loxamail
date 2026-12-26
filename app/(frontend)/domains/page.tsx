@@ -25,40 +25,40 @@ const heroTlds = [
 ];
 
 const included = [
-  { title: "DNS you actually control", text: "Edit A, AAAA, CNAME, MX, TXT and SRV records yourself, with changes live within minutes." },
-  { title: "Transfer lock, on by default", text: "Nobody moves your domain without the authorisation code, and we confirm with you before releasing one." },
-  { title: "Renewals you cannot miss", text: "Email reminders well before expiry, plus optional auto-renew so a live site never drops over an unpaid invoice." },
-  { title: "Mail records set for you", text: "Point mail at LoxaMail business email, Google Workspace or Microsoft 365 and we configure the records." },
-  { title: "Privacy where the registry allows", text: "WHOIS privacy protection is offered in the cart for extensions that permit it. Some country registries publish details by policy, and those cannot be hidden." },
-  { title: "Engineers on the paperwork", text: "Registry rules differ by extension. When a document check or a transfer stalls, our team chases it rather than sending you a link." },
+  { title: "DNS you actually control", text: "Manage the records that connect your domain to websites, mail servers and other verified services." },
+  { title: "Transfer lock, on by default", text: "Use registrar locking and keep the authorization code private until a transfer is planned." },
+  { title: "Renewals you cannot miss", text: "Keep your registrant email current and review the renewal reminder before the expiry date." },
+  { title: "Mail records set for you", text: "Configure the mail records required by your chosen provider, including Microsoft 365 or Google Workspace." },
+  { title: "Privacy where the registry allows", text: "Check the extension's privacy options before ordering; individual registry rules determine which data is public." },
+  { title: "Engineers on the paperwork", text: "Ask our team about eligibility, documentation and registry-specific procedures when choosing an extension." },
 ];
 
 const parties = [
-  { n: "01", title: "A registry owns the extension", text: "Every extension sits with a registry: Verisign runs .com, PKNIC runs .pk. The registry sets the rules, the wholesale price and how long registrations last." },
-  { n: "02", title: "A registrar registers it for you", text: "That is our side of the job. We hold the accreditation, submit your details to the registry, keep the registration current and handle correspondence when the registry asks questions." },
-  { n: "03", title: "DNS points the name somewhere", text: "A domain on its own does nothing. DNS records connect it to your website, your mail and anything else you run, which is why the records matter as much as the name." },
+  { n: "01", title: "A registry owns the extension", text: "The registry operates the extension and defines its registration requirements. For example, .pk and .com have different policies." },
+  { n: "02", title: "A registrar registers it for you", text: "The registrar or registration provider submits the request and helps administer the registration under the registry's rules." },
+  { n: "03", title: "DNS points the name somewhere", text: "Your DNS configuration directs visitors and email to the appropriate services. Keep a record of your settings before changing providers." },
 ];
 
 const nameChecks = [
-  { title: "Short enough to say out loud", text: "If you have to spell it during a phone call, it is too long. A customer should be able to repeat it from memory after hearing it once." },
-  { title: "Match the trading name", text: "The closer the domain is to the name above your door, the less explaining you do. Abbreviations work when customers already use them." },
-  { title: "Skip hyphens and digits", text: "Both get lost in speech, and a customer typing from memory usually leaves them out and lands on somebody else's site." },
-  { title: "Type it on a phone first", text: "Most visitors arrive from a phone. Awkward letter combinations and doubled letters cause more typos there than on a keyboard." },
-  { title: "Check the name is free elsewhere", text: "Look for an existing trademark and check the handle is available on the networks you use, so the brand stays consistent." },
-  { title: "Hold the obvious variants", text: "Registering the common misspelling, and the local extension beside the global one, costs little and keeps somebody else from trading on your name." },
+  { title: "Short enough to say out loud", text: "Choose a name that customers can recognize, pronounce and enter without assistance." },
+  { title: "Match the trading name", text: "Use a domain that reflects the business name or a recognizable abbreviation." },
+  { title: "Skip hyphens and digits", text: "Consider how the name will sound when shared over the phone; punctuation can introduce ambiguity." },
+  { title: "Type it on a phone first", text: "Test the name on a mobile keyboard and check for easily confused characters." },
+  { title: "Check the name is free elsewhere", text: "Research existing brands and relevant social handles before using a new name." },
+  { title: "Hold the obvious variants", text: "Consider whether protecting a local or commonly mistyped variation is worth its separate renewal cost." },
 ];
 
 const families = [
-  { title: "Global extensions", text: "The names customers assume by default. If you sell beyond one city or expect anyone abroad to find you, this is where to start.", tlds: [".com", ".net", ".org", ".co"], best: "Almost every business, in Pakistan and outside it" },
-  { title: "Country extensions", text: "Tied to a place. They tell a visitor, and a search engine, which market you serve, which helps for local searches and does nothing for international ones.", tlds: [".uk", ".us", ".ca", ".de"], best: "Local trading names and protecting a brand at home" },
-  { title: "Specialist extensions", text: "The word after the dot carries meaning. Useful when the exact global name has gone, or when the extension itself describes what you do.", tlds: [".io", ".shop", ".studio", ".app"], best: "Products, niches and newer brands" },
+  { title: "Global extensions", text: "General-purpose extensions are useful for businesses serving customers across markets.", tlds: [".com", ".net", ".org", ".co"], best: "Almost every business, in Pakistan and outside it" },
+  { title: "Country extensions", text: "Country-code extensions can communicate a connection with a particular market; check local eligibility rules.", tlds: [".uk", ".us", ".ca", ".de"], best: "Local trading names and protecting a brand at home" },
+  { title: "Specialist extensions", text: "Specialized extensions can communicate the purpose of a site; compare their renewal costs before buying.", tlds: [".io", ".shop", ".studio", ".app"], best: "Products, niches and newer brands" },
 ];
 
 const steps = [
-  { number: "01", title: "Search", description: "Type the name once. We check it live and suggest the extensions worth holding beside it, each with its price." },
-  { number: "02", title: "Register", description: "Add the names to the cart and check out. You get an order number and an invoice, and pay by bank transfer or in cash at our office." },
-  { number: "03", title: "Point it", description: "Use our nameservers or your own. Tell us where the site and mail live and we set the records." },
-  { number: "04", title: "Keep it", description: "Transfer lock on, reminders before expiry and every domain you own in one dashboard." },
+  { number: "01", title: "Search", description: "Search the intended name and compare available extensions and pricing." },
+  { number: "02", title: "Register", description: "Review the domain, registrant details, term and available payment methods before submitting the order." },
+  { number: "03", title: "Point it", description: "Determine where your website and business email will be hosted, then configure the corresponding DNS records." },
+  { number: "04", title: "Keep it", description: "Keep the registration locked when appropriate, monitor renewal dates and maintain access to your account." },
 ];
 
 const records = [
@@ -71,22 +71,22 @@ const records = [
 ];
 
 const seo = [
-  { title: "Extensions do not rank", text: "Search engines rank pages, not the letters after the dot. A .com does not outrank a .pk, and stuffing a keyword into the domain stopped being a shortcut years ago." },
-  { title: "Pick one address and redirect the rest", text: "Serve the site from a single canonical hostname, with or without www, and redirect every other version to it." },
-  { title: "Keep the domain through a redesign", text: "Links and history accumulate against the domain, not the design. Rebuild the site on the same address where you can." },
-  { title: "Country extensions signal audience", text: "A .pk tells a search engine your audience is in Pakistan. That helps for local queries and is neutral to unhelpful for international ones." },
-  { title: "Put the domain beside your hosting", text: "Take a hosting plan with your domain and the two sit on one account and one invoice." },
+  { title: "Extensions do not rank", text: "Select a name that helps people recognize your organization; the website's usefulness matters more than inserting keywords into the domain." },
+  { title: "Pick one address and redirect the rest", text: "Use a consistent preferred hostname and redirect duplicate versions of each page." },
+  { title: "Keep the domain through a redesign", text: "If replacing a website, keep useful URLs or redirect them to relevant new pages where possible." },
+  { title: "Country extensions signal audience", text: "Choose a country extension when it matches the intended market and registration requirements." },
+  { title: "Put the domain beside your hosting", text: "Review domain and hosting options together if you are setting up a new website." },
 ];
 
 const faq = [
-  { q: "How long does registration take?", a: "Registration is sent to the registry the moment your checkout is completed. Global extensions such as .com, .net and .org are usually live within minutes of that. Country extensions go through their own registry and can take longer when documents need checking." },
-  { q: "Will the renewal price be higher than the first year?", a: "For established extensions such as .com, .net and .org, no: the renewal matches the registration price. Many newer extensions carry a promotional first year set by the registry, and those do renew higher. Both numbers are printed side by side on the pricing page." },
-  { q: "Who owns the domain I register?", a: "You do. The registrant is you or your company, not LoxaMail. You can transfer the domain away whenever you like, and we release the authorisation code on request." },
-  { q: "Can I move a domain I registered somewhere else?", a: "Yes, for most extensions. A transfer usually adds a year to your registration and keeps any time already on it. Your website and email keep working throughout, and our team handles the registry paperwork." },
-  { q: "Can my details be hidden from WHOIS?", a: "Where the registry allows it, privacy protection is offered in the cart; the search results say for each name whether it is included free or available as an add-on. Some registries publish registrant details as a matter of policy, and those cannot be hidden." },
-  { q: "What happens if I forget to renew?", a: "We send reminders by email before expiry, and most extensions have a grace period during which the domain can still be renewed. Turning on auto-renew removes the risk entirely." },
-  { q: "Can I register several domains at once?", a: "Yes. Tick the names you want in the search results and add them to the cart together: they go on one order and one invoice. For larger batches we will quote and register them for you." },
-  { q: "Do you charge in rupees or dollars?", a: "Both. Prices are shown in either currency and you choose at checkout. The dollar rate we charge at is set slightly above the interbank rate because payment gateways deduct a fee on every transaction." },
+  { q: "How long does registration take?", a: "Timing depends on payment, availability and the extension's requirements. Some country extensions require additional verification." },
+  { q: "Will the renewal price be higher than the first year?", a: "Compare the registration and renewal columns for the extension you are considering. Promotional first-year pricing may differ from the ongoing rate." },
+  { q: "Who owns the domain I register?", a: "Use the appropriate individual or company registrant details when ordering. Check the relevant registry rules and transfer eligibility." },
+  { q: "Can I move a domain I registered somewhere else?", a: "Many extensions can be transferred when eligible. Review authorization requirements, registration term and existing DNS before requesting the move." },
+  { q: "Can my details be hidden from WHOIS?", a: "Privacy depends on the registry and extension. Check the advertised privacy option before registering." },
+  { q: "What happens if I forget to renew?", a: "Monitor the published expiry date and renewal reminders. Auto-renew still depends on successful payment and applicable registry rules." },
+  { q: "Can I register several domains at once?", a: "Check availability for each desired domain and contact us if you need assistance managing a larger portfolio." },
+  { q: "Do you charge in rupees or dollars?", a: "Use the currency selector to compare the quoted price and confirm the actual order total before payment." },
 ];
 
 export default function DomainsPage() {
@@ -103,7 +103,7 @@ export default function DomainsPage() {
               Register the name your <span className="gradient-text">customers will type.</span>
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-              Search once and we check the name, then suggest the extensions worth holding beside it from the 343 we sell. Every domain comes with DNS management, a transfer lock and renewal reminders, priced in rupees or dollars and supported from Lahore.
+              Find an available address for your business, compare 343 extensions and budget for renewal as well as registration. LoxaMail offers domain management and support from Lahore.
             </p>
 
             <DomainSearchForm />
@@ -120,7 +120,7 @@ export default function DomainsPage() {
 
         <RevealSection className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="Included with every domain" title="Registering is the easy part. Keeping it yours is the job." lead="No upsell for the basics. DNS, locking, reminders and the registry paperwork come with the domain." />
+            <SectionHeading eyebrow="Included with every domain" title="Registering is the easy part. Keeping it yours is the job." lead="Manage the registration throughout its lifecycle, including DNS records, locking and renewal reminders." />
             <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {included.map((i) => (
                 <article key={i.title} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-7 transition hover:-translate-y-1 hover:bg-white hover:shadow-lg">
@@ -141,7 +141,7 @@ export default function DomainsPage() {
 
         <RevealSection className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="How domains work" title="Three parties stand between a name and a website" lead="Worth understanding before you buy, because it explains why some extensions cost more and why a few take longer to activate." />
+            <SectionHeading eyebrow="How domains work" title="Three parties stand between a name and a website" lead="Understand the parties that manage your domain and why requirements can differ between extensions." />
             <div className="mt-14 grid gap-4 md:grid-cols-3">
               {parties.map((p) => (
                 <article key={p.n} className="rounded-[1.75rem] border border-slate-200 bg-slate-50 p-8 transition hover:-translate-y-1.5 hover:bg-white hover:shadow-xl">
@@ -157,7 +157,7 @@ export default function DomainsPage() {
         <RevealSection className="bg-[#eef4ff]">
           <div className="mx-auto grid max-w-7xl items-start gap-14 px-6 py-20 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-28">
             <div>
-              <SectionHeading eyebrow="Choosing a name" title="Six things worth checking before you buy" lead="A domain is cheap to register and expensive to change once it is printed on a vehicle, a signboard and every invoice." />
+              <SectionHeading eyebrow="Choosing a name" title="Six things worth checking before you buy" lead="Choose a domain with the future of your brand in mind, including how it appears in email addresses and printed material." />
               <ol className="mt-10 space-y-6">
                 {nameChecks.map((n, i) => (
                   <li key={n.title} className="flex gap-4">
@@ -172,7 +172,7 @@ export default function DomainsPage() {
             </div>
 
             <div>
-              <SectionHeading eyebrow="Types of extension" title="Which extension should you register?" lead="There are three broad families, and most businesses end up holding one of each." />
+              <SectionHeading eyebrow="Types of extension" title="Which extension should you register?" lead="Compare general, country-code and specialized extensions based on audience, eligibility and renewal costs." />
               <div className="mt-10 space-y-4">
                 {families.map((f) => (
                   <article key={f.title} className="rounded-2xl border border-blue-100 bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
@@ -191,14 +191,14 @@ export default function DomainsPage() {
 
         <RevealSection className="bg-white">
           <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-20 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="How it works" title="From search to live in four steps" lead="Most global extensions are registered within minutes of your payment being recorded." />
+            <SectionHeading eyebrow="How it works" title="From search to live in four steps" lead="Activation timing depends on the registry's processing requirements and payment confirmation." />
             <Stepper steps={steps} />
           </div>
         </RevealSection>
 
         <RevealSection className="bg-slate-50">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="After you register" title="The records that make a domain do something" lead="Edit them yourself in the dashboard, or send us the target and we will set them for you." />
+            <SectionHeading eyebrow="After you register" title="The records that make a domain do something" lead="Review the target supplied by your website or email provider before entering DNS records." />
             <div className="mt-12 overflow-hidden rounded-2xl border border-slate-200 bg-white">
               <table className="w-full text-sm">
                 <thead>
@@ -224,7 +224,7 @@ export default function DomainsPage() {
 
         <RevealSection className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="Domains and search" title="What a domain does, and does not do, for SEO" lead="Plainly, because a lot of advice about this is a decade out of date." />
+            <SectionHeading eyebrow="Domains and search" title="What a domain does, and does not do, for SEO" lead="Practical guidance for using a domain consistently when launching or moving a website." />
             <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {seo.map((s) => (
                 <article key={s.title} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-7 transition hover:-translate-y-1 hover:bg-white hover:shadow-lg">
@@ -252,7 +252,7 @@ export default function DomainsPage() {
           </div>
         </RevealSection>
 
-        <CtaBanner eyebrow="Register" title="Find your name and keep it yours" body="343 extensions, DNS included, transfer lock on by default, support 24/7." ctaLabel="Search availability" ctaHref="#top" />
+        <CtaBanner eyebrow="Register" title="Find your name and keep it yours" body="Compare available names, registration terms and ongoing costs before registering." ctaLabel="Search availability" ctaHref="#top" />
       </main>
       <Footer />
     </>

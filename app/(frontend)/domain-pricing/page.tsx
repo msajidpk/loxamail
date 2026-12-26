@@ -34,14 +34,14 @@ export default function DomainPricingPage() {
               Every extension, <span className="gradient-text">priced in rupees or dollars.</span>
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-8 text-slate-600 sm:text-xl">
-              Registration, renewal and transfer prices side by side. Many newer extensions are discounted for the first year, so the renewal column shows exactly what you pay from year two.
+              Budget for the full life of a domain: compare the initial registration price, standard renewal and transfer cost before selecting an extension.
             </p>
           </div>
         </section>
 
         <section className="bg-white">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-            <SectionHeading eyebrow="Price list" title="Register, renew and transfer" lead="Switch currency at the top of the page. Where a first year is discounted, the renewal column holds the real number." />
+            <SectionHeading eyebrow="Price list" title="Register, renew and transfer" lead="Choose your display currency and review the renewal price separately from any initial promotion." />
             <div className="mt-12 overflow-hidden rounded-2xl border border-slate-200">
               <table className="w-full text-sm">
                 <thead>
@@ -67,7 +67,7 @@ export default function DomainPricingPage() {
           </div>
         </section>
 
-        <CtaBanner eyebrow="Your name" title="Find it. Register it. Keep it." body="343 extensions across global, country and new & specialist TLDs." ctaLabel="Search domains" ctaHref="/domains" />
+        <CtaBanner eyebrow="Your name" title="Find it. Register it. Keep it." body="Compare 343 domain extensions across general, country-code and specialist categories." ctaLabel="Search domains" ctaHref="/domains" />
       </main>
       <Footer />
     </>

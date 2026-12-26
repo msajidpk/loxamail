@@ -66,14 +66,14 @@ const routes: {
     title: "A website or email is down right now",
     icon: AlertTriangle,
     tone: "rose",
-    text: "Call the helpline. A phone call is the quickest thing to act on, and the line is answered at any hour. Have the domain name ready.",
+    text: "For an active service issue, provide your domain and the symptoms so the team can identify the affected service.",
     actions: [["Call 03024599997", "tel:+923024599997"]],
   },
   {
     title: "A technical question that can wait a few hours",
     icon: LifeBuoy,
     tone: "blue",
-    text: "Open a support ticket. It keeps the whole conversation, logs and screenshots in one place. If you are already a customer, sign in first so the ticket is attached to your account.",
+    text: "Use the support channel to record the issue, relevant error messages and troubleshooting already attempted.",
     actions: [
       ["Open a ticket", "https://billing.loxamail.com/portal/support"],
       ["Sign in first", "https://billing.loxamail.com/login"],
@@ -83,7 +83,7 @@ const routes: {
     title: "Choosing a plan, or moving your email to us",
     icon: Sparkles,
     tone: "violet",
-    text: "Answer a few plain questions and our team emails you a proposal within one working day, or call the sales line. Tell us what you run today and we will say which plan fits.",
+    text: "Describe your current technology, user count and desired outcome so the team can assess your request.",
     actions: [
       ["Get a quote", "#message"],
       ["Call 03024599997", "tel:+923024599997"],
@@ -93,14 +93,14 @@ const routes: {
     title: "Invoices, payments and renewals",
     icon: Receipt,
     tone: "amber",
-    text: "Your invoices, payment history and renewal dates are all in the client area. Sign in with the email address the account was opened with.",
+    text: "Use the client area for available account and billing information.",
     actions: [["Go to the client area", "https://billing.loxamail.com/login"]],
   },
   {
     title: "Locked out of your client area",
     icon: KeyRound,
     tone: "emerald",
-    text: "Reset the password yourself with the email address on the account. If you no longer have access to that address, call the office line.",
+    text: "If you cannot sign in, use the available account recovery process or contact the team.",
     actions: [
       ["Reset your password", "https://billing.loxamail.com/forgot-password"],
       ["Call 03024599997", "tel:+923024599997"],
@@ -111,19 +111,19 @@ const routes: {
 const prep = [
   {
     title: "The domain or service",
-    text: "The domain name, or the name of the plan or server, so we look at the right account from the first message.",
+    text: "Include the domain name or service identifier so we can locate the relevant account.",
   },
   {
     title: "The email on your account",
-    text: "The address you signed up with, so we can find your account without guessing.",
+    text: "Provide the email address associated with the account, but never send your password.",
   },
   {
     title: "What happened, and when",
-    text: "What you were doing, what you expected, and roughly when it started. Something that began after a change is quicker to trace.",
+    text: "Explain what happened, when it started and whether any recent changes were made.",
   },
   {
     title: "The exact error",
-    text: 'Copy the message word for word, or attach a screenshot. "It is not working" and "Error 500 on the checkout page" lead to very different first steps.',
+    text: "Include the exact error message or a screenshot with passwords and other sensitive information removed.",
   },
 ];
 
@@ -137,23 +137,23 @@ const contactTerms: { icon: typeof Mail; tone: string; term: string; value: stri
 export const faqItems = [
   {
     q: "What is the quickest way to report a service that is down?",
-    a: "Call the 24/7 helpline on 03024599997 and give the domain name. It is answered at any hour, including public holidays, and a call is quicker to act on than an email or a ticket.",
+    a: "Call the listed support number and provide the affected domain or service details.",
   },
   {
     q: "Which number should I call?",
-    a: "Call 03024599997. The line is answered around the clock for problems with a service that is already running, and in office hours for sales, pricing, migrations and general enquiries.",
+    a: "Use the advertised contact number and review office hours for non-urgent sales or project inquiries.",
   },
   {
     q: "Do I need an account to open a support ticket?",
-    a: "No. Anyone can open one with their name and email address. If you are already a customer, sign in to the client area first so the ticket is linked to your account and services.",
+    a: "Use the appropriate support channel and sign in to your client account when needed for account-specific requests.",
   },
   {
     q: "Where do I find my invoices?",
-    a: "In the client area at billing.loxamail.com. Sign in with the email address on your account to see every invoice, what has been paid and when each service renews.",
+    a: "Use the client area's published link to review the billing details available for your account.",
   },
   {
     q: "How can I pay?",
-    a: "We accept Visa, Mastercard, JazzCash and Easypaisa. Your invoices are in the client area at billing.loxamail.com.",
+    a: "Confirm payment options and invoice details through the official service or billing channel.",
   },
 ];
 
@@ -173,12 +173,12 @@ export default function ContactPage() {
             <SectionHeading
               eyebrow="Contact"
               title="Talk to the people who run your email."
-              lead="Call, write or open a ticket. If a service is down, the helpline is answered around the clock, public holidays included. For everything else, pick the route below that fits what you need."
+              lead="Choose the contact route that matches your request: a new service proposal, a migration, account assistance or a technical issue."
             />
 
             <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-600 shadow-sm">
               <MapPin className="h-4 w-4 text-blue-600" />
-              Based in Lahore since 2007
+              Based in Johar Town, Lahore
             </p>
 
             <div className="mt-10 grid gap-4 md:grid-cols-3">
@@ -217,7 +217,7 @@ export default function ContactPage() {
             <SectionHeading
               eyebrow="Which way to reach us"
               title="Start in the right place and skip the hand-offs"
-              lead="Five common reasons people get in touch, and the route that suits each. Customers and newcomers can use all of them."
+              lead="Choose the relevant contact option based on the service you need help with."
             />
 
             <div className="mt-12 grid gap-4 md:grid-cols-2">
@@ -279,7 +279,7 @@ export default function ContactPage() {
               <SectionHeading
                 eyebrow="Before you get in touch"
                 title="Four things that get a problem fixed faster"
-                lead="Most of the back-and-forth on a support request is collecting details. Have these to hand and we can start on the problem sooner."
+                lead="Share these details so we can identify the affected service and understand the issue without exposing confidential information."
               />
 
               <ol className="mt-8 space-y-4">
@@ -313,7 +313,7 @@ export default function ContactPage() {
               <SectionHeading
                 eyebrow="Visit the office"
                 title="Johar Town, Lahore"
-                lead="Our office is in Johar Town, Lahore. If you would like to meet in person about a project or a migration, call first so the right person is there to see you."
+                lead="Arrange a visit to the Johar Town office if you want to discuss a project or migration in person."
               />
 
               <address className="relative mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 p-6 text-sm not-italic leading-6 text-slate-600">
@@ -404,7 +404,7 @@ export default function ContactPage() {
                   How fast we answer
                 </h3>
                 <p className="relative mt-2 text-sm leading-6 text-slate-600">
-                  A rough guide, so you know what to expect before you pick a route.
+                  Check the relevant contact option and office hours before planning a visit or request.
                 </p>
 
                 <ul className="relative mt-6 space-y-3 border-t border-slate-100 pt-6">
@@ -441,7 +441,7 @@ export default function ContactPage() {
         <CtaBanner
           eyebrow="Not a customer yet?"
           title="See what we host and what it costs"
-          body="Pick a mailbox for your team, or check whether the domain you want is still free."
+          body="Explore mailbox options or look up the availability of your preferred business domain."
           ctaLabel="Explore business email"
           ctaHref="/business-email"
           secondaryLabel="Search for a domain"

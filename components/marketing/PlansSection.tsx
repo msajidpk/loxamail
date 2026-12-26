@@ -10,7 +10,7 @@ const plans = [
     name: "Basic",
     tagline: "Personal and small business",
     description:
-      "A private, ad-free mailbox on your domain with webmail, calendar and contacts, for people who mostly send and receive email.",
+      "Company-domain email with webmail, contacts and calendar for users who mainly communicate by email.",
     price: [
       { pkr: 900, usd: 3 },
       { pkr: 750, usd: 2.5 },
@@ -47,7 +47,7 @@ const plans = [
     name: "Enhanced",
     tagline: "Businesses and professionals",
     description:
-      "Everything in Basic, plus calendar and contact sync to every phone, document editing with your team, and a year of deleted-mail recovery.",
+      "For staff who need additional synchronization, browser document editing and the longer mailbox recovery window.",
     popular: true,
     price: [
       { pkr: 1350, usd: 4.5 },

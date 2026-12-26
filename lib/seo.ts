@@ -219,7 +219,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/about",
     title: "About Us",
     description:
-      "Since 2007, LoxaMail has provided domains, hosting, business email and managed cloud from Lahore, with rupee billing and 24/7 support.",
+      "LoxaMail is a brand of ONLYZER in Lahore, providing domains, website hosting, business email, Microsoft 365 and managed cloud services.",
     changeFrequency: "monthly",
     priority: 0.7,
   },
@@ -243,7 +243,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/domain-transfer",
     title: "Transfer Your Domain",
     description:
-      "Transfer your domain to LoxaMail without taking your site offline. The transfer adds a year and keeps every day already on your registration.",
+      "Review domain transfer eligibility, authorization codes, DNS continuity and the applicable transfer cost with LoxaMail.",
     changeFrequency: "monthly",
     priority: 0.8,
   },
@@ -275,7 +275,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/web-hosting",
     title: "Web Hosting",
     description:
-      "Shared, business and cloud hosting on NVMe storage with free SSL, free migration and 24/7 support from Lahore.",
+      "Compare website hosting plans for storage, traffic, mailboxes and migration needs. Review published annual prices and contact LoxaMail in Lahore.",
     changeFrequency: "monthly",
     priority: 0.9,
   },
@@ -283,7 +283,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/shared-hosting",
     title: "Shared Hosting",
     description:
-      "Affordable NVMe shared hosting with free SSL, free migration and cPanel, supported 24/7 from Lahore.",
+      "Choose shared hosting for a small website, portfolio or blog. Compare storage, mailbox limits, SSL and migration options.",
     changeFrequency: "monthly",
     priority: 0.8,
   },
@@ -291,7 +291,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/business-email",
     title: "Business Email",
     description:
-      "Professional business email on your own domain with SPF, DKIM and DMARC configuration and ongoing Microsoft 365 administration.",
+      "Compare professional business email mailbox plans, Microsoft 365, migration and domain authentication options for your organization.",
     changeFrequency: "monthly",
     priority: 0.9,
   },
@@ -299,7 +299,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/managed-cloud",
     title: "Managed Cloud Servers",
     description:
-      "Managed cloud servers on LoxaMail Cloud, AWS and Google Cloud, with SSL, backups, CDN, security and free migration included.",
+      "Compare managed cloud servers on LoxaMail Cloud, AWS and Google Cloud by region, resources, backup requirements and administration.",
     changeFrequency: "monthly",
     priority: 0.8,
   },
@@ -307,7 +307,7 @@ export const publicSeoDefaults: SeoPageDefault[] = [
     path: "/ai-apps-services",
     title: "AI & App Services",
     description:
-      "Free, open software installed on your own server — AI apps, automation and the integrations that keep them running.",
+      "Explore AI application hosting, self-hosted software and automation with deployment and maintenance support from LoxaMail.",
     changeFrequency: "monthly",
     priority: 0.7,
   },

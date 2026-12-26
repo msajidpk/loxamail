@@ -1,8 +1,8 @@
 # About LoxaMail
 
-LoxaMail was established in 2007 and is a brand of ONLYZER. It is based in Johar Town, Lahore, Pakistan, and has not changed hands or been merged into another business since it started.
+LoxaMail is a brand of ONLYZER based in Johar Town, Lahore, Pakistan.
 
-The company was founded to put domain registration, hosting, website work and support with one provider, on one invoice, with one number to call.
+Our approach is to connect domain registration, website infrastructure, business email and Microsoft 365 around the requirements of each organization.
 
 Key facts:
 
