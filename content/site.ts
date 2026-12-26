@@ -8,6 +8,6 @@ export const site = {
   officeAddress: "1st Floor, 122, Block L, Johar Town",
   postalCode: "54000",
   description:
-    "Business email and Microsoft 365 solutions with professional setup, migration, security and ongoing support.",
+    "Domain registration, web hosting, managed cloud, business email and Microsoft 365 services, including email migration, security configuration and ongoing support, plus AI and app services.",
   contactEmail: "hello@loxamail.com",
 };
