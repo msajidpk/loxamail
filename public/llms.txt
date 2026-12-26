@@ -1,53 +1,55 @@
 # LoxaMail
 
-> LoxaMail is a Lahore-based business technology services provider and a brand of ONLYZER. It sells domain registration and transfer, web and shared hosting, business email on your own domain, Microsoft 365 setup, migration, security and support, managed cloud on LoxaMail Cloud, AWS and Google Cloud, WHOIS lookup, and AI/app services. Founded in 2007, it bills in rupees or dollars and provides 24/7 support.
+> LoxaMail is a business technology brand of ONLYZER based in Lahore, Pakistan. Its services include domain registration and transfer, web hosting, managed cloud, business email, Microsoft 365 configuration, email migration, email security and technical support, and AI and app services.
 
-Base URL: https://loxamail.com/
-
-LoxaMail operates from 122L Johar Town, Lahore, Punjab, Pakistan. Phone: +92 302 4599997. Email: hello@loxamail.com. Client area: https://billing.loxamail.com/login.
-
-Important notes:
-
-- LoxaMail is the trading brand; ONLYZER is the parent company.
-- Prices are shown in rupees by default and can also be viewed in dollars.
-- A domain is a separate product and is not automatically included with a hosting plan.
-- Support is answered 24/7 by phone and ticket; email replies are within one working day.
-- Each public page below has a Markdown version at the same path with `/index.md` appended.
+The official website is https://loxamail.com/. The following links point directly to public HTML pages. Check the relevant service page for current plans, pricing, availability and terms. The free email tools are diagnostic or planning resources, not guarantees of email delivery or security.
 
 ## Company
 
-- [Overview](index.md): Who LoxaMail is, what it sells and where it is based.
-- [About LoxaMail](about/index.md): History since 2007, values, office and contact details.
-- [Contact LoxaMail](contact/index.md): Phone, email, office address and the right route for each enquiry.
-- [Privacy policy](privacy/index.md): How account, billing and support information is handled.
-- [Terms of service](terms/index.md): Terms governing use of LoxaMail services.
+- [Overview](https://loxamail.com/): LoxaMail's business technology services and free resources.
+- [About LoxaMail](https://loxamail.com/about): Company and brand information.
+- [Contact LoxaMail](https://loxamail.com/contact): Public contact channels and office information.
 
 ## Domains
 
-- [Domain registration](domains/index.md): Search and register names across 343 extensions with DNS management and renewal reminders.
-- [Domain transfer](domain-transfer/index.md): Move a domain to LoxaMail without taking the live site offline.
-- [Domain pricing](domain-pricing/index.md): Registration, renewal and transfer prices side by side in rupees or dollars.
-- [WHOIS lookup](whois/index.md): Read the public registry record for any domain.
+- [Domain registration](https://loxamail.com/domains): Search available domains and review registration options.
+- [Domain transfer](https://loxamail.com/domain-transfer): Domain transfer information.
+- [Domain pricing](https://loxamail.com/domain-pricing): Registration, renewal and transfer pricing.
+- [WHOIS lookup](https://loxamail.com/whois): Public domain registration data lookup.
 
 ## Hosting and cloud
 
-- [Web hosting](web-hosting/index.md): Shared, business and cloud hosting on NVMe storage with free SSL and free migration.
-- [Shared hosting](shared-hosting/index.md): Entry-level NVMe hosting for first sites, portfolios and small blogs.
-- [Managed cloud](managed-cloud/index.md): Managed servers on LoxaMail Cloud, AWS and Google Cloud.
+- [Web hosting](https://loxamail.com/web-hosting): Shared, business and cloud hosting options.
+- [Shared hosting](https://loxamail.com/shared-hosting): Shared web hosting plans.
+- [Managed cloud servers](https://loxamail.com/managed-cloud): Managed server and cloud options.
 
 ## Email and Microsoft 365
 
-- [Business email](business-email/index.md): Mailboxes on your own domain with authentication and ongoing administration.
-- [Microsoft 365 services](microsoft-365/index.md): Microsoft 365 deployment and configuration.
-- [Email migration](migration/index.md): Planned moves from hosting email or legacy systems to Microsoft 365.
-- [Email security](security/index.md): MFA, SPF, DKIM and DMARC configuration.
-- [Managed support](support/index.md): Ongoing administration for users, mailboxes, domains and email configuration.
-- [Business email service detail](services/business-email/index.md): Managed Microsoft 365 business email service.
+- [Professional business email](https://loxamail.com/business-email): Business mailboxes on a custom domain and email services.
+- [Microsoft 365](https://loxamail.com/microsoft-365): Deployment, domain and user configuration, security and support.
+- [Email migration](https://loxamail.com/migration): Migration planning and transition support.
+- [Email security](https://loxamail.com/security): Microsoft 365 and email authentication configuration.
+- [Managed support](https://loxamail.com/support): Ongoing business email and Microsoft 365 administration.
+- [Managed Microsoft 365 business email](https://loxamail.com/services/business-email): Managed Microsoft 365 email service details.
+
+## Free tools and guides
+
+- [Email security checker](https://loxamail.com/tools/email-security-checker): Inspect MX, SPF, DKIM and DMARC public DNS records.
+- [SPF record generator](https://loxamail.com/tools/spf-record-generator): Draft a DNS TXT policy for authorized sending sources.
+- [DMARC record generator](https://loxamail.com/tools/dmarc-record-generator): Draft a DNS TXT policy with reporting and alignment options.
+- [MX record lookup](https://loxamail.com/tools/mx-record-lookup): Look up incoming mail servers and priorities.
+- [Business email cost calculator](https://loxamail.com/tools/business-email-cost-calculator): Estimate recurring and first-year cost from user-provided quotes.
+- [Microsoft 365 migration guide](https://loxamail.com/guides/microsoft-365-migration): Practical migration checklist.
 
 ## AI and app services
 
-- [AI and app services](ai-apps-services/index.md): Free, open software installed and maintained on your own server.
+- [AI and app services](https://loxamail.com/ai-apps-services): Installation and support for AI applications, automation and integrations.
 
-## Full reference
+## Policies
 
-- [llms-full.txt](llms-full.txt): All verified LoxaMail facts in one concise file.
+- [Privacy policy](https://loxamail.com/privacy): Handling of account, billing and support information.
+- [Terms of service](https://loxamail.com/terms): Terms of LoxaMail services.
+
+## Additional reference
+
+- [Full company and service reference](https://loxamail.com/llms-full.txt): public service descriptions and decision guidance.
