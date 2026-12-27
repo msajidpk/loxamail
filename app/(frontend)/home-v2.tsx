@@ -6,22 +6,22 @@ import FaqAccordion from "@/components/marketing/FaqAccordion";
 import DomainSearchForm from "@/components/marketing/DomainSearchForm";
 import { FreeEmailToolsSection } from "@/components/marketing/EmailResourcePage";
 import {
-  Globe, Server, Mail, Cloud, ShieldCheck, Search, ArrowRight, Check, Lock, RefreshCcw, Headset, Zap, Users, TrendingUp, BadgeCheck,
+  Globe, Server, Mail, Cloud, ShieldCheck, Search, ArrowRight, Check, RefreshCcw, Headset, Zap, Users, TrendingUp, LayoutTemplate, ShoppingCart, Code2, Smartphone, Workflow, BrainCircuit, Megaphone, Database, Gauge, FolderSync, Cpu, HardDrive, CloudCog, Layers, Boxes,
 } from "lucide-react";
 
 const products = [
-  { title: "Domains", href: "/domains", text: "Secure your business name across 343 domain extensions. Search availability and compare registration, renewal and transfer prices in PKR or USD." },
-  { title: "Web Hosting", href: "/web-hosting", text: "Choose hosting around the software, storage and capacity your site needs. Eligible plans include SSL and website migration." },
-  { title: "Business Email", href: "/business-email", text: "Give employees a company email address and select the mailbox and collaboration features that fit their daily work.", popular: true },
-  { title: "VPS Hosting", href: "/web-hosting", text: "Run applications that need root access on SSD or NVMe virtual servers; confirm your resource requirements before ordering." },
-  { title: "Cloud Servers", href: "/managed-cloud", text: "Plan compute, memory and storage for workloads that need room to expand." },
-  { title: "Dedicated Servers", href: "/web-hosting", text: "Assess dedicated hardware when your application needs isolated server resources and network protection." },
-  { title: "Cloud Hosting", href: "/web-hosting", text: "Consider managed cloud hosting for growing websites that require flexible resources." },
-  { title: "WordPress Hosting", href: "/web-hosting", text: "Choose WordPress hosting for site management, caching, staging and available update features." },
-  { title: "Managed Cloud Servers", href: "/managed-cloud", text: "Get assistance with server setup, patching, backup arrangements and monitoring." },
-  { title: "Managed AWS Servers", href: "/managed-cloud", text: "Deploy AWS EC2 infrastructure with VPC networking and managed administration." },
-  { title: "Managed GCP Servers", href: "/managed-cloud", text: "Select a Google Cloud region and review the Premium Tier network and management options." },
-  { title: "Managed Magento Hosting", href: "/managed-cloud", text: "Plan a Magento 2 deployment around dedicated resources, Redis and Elasticsearch." },
+  { title: "Domain Registration & DNS", icon: Globe, href: "/domains", action: "Search your domain", text: "Start with an address customers can remember. Check 343 extensions, compare first-year and renewal costs, and plan the DNS records for your website and email." },
+  { title: "Professional Business Email", icon: Mail, href: "/business-email", action: "Compare mailbox plans", text: "Replace personal email addresses with company-domain accounts. Choose mailbox storage and collaboration features for each employee, with migration assistance." },
+  { title: "Website Hosting", icon: LayoutTemplate, href: "/web-hosting", action: "Compare hosting", text: "Publish a company site, portfolio or business application with a plan that matches your platform, monthly traffic, databases and storage needs." },
+  { title: "WordPress Hosting", icon: Layers, href: "/web-hosting", action: "Review WordPress options", text: "Keep your website manageable as content and plugins grow. Compare WordPress environments for staging, caching and available update features." },
+  { title: "Virtual Private Servers (VPS)", icon: Cpu, href: "/web-hosting", action: "Review VPS options", text: "Need root access or a custom application runtime? Compare SSD and NVMe virtual servers by CPU, memory and storage." },
+  { title: "Cloud Hosting for Websites", icon: Cloud, href: "/web-hosting", action: "Review cloud hosting", text: "Plan for visitor peaks, additional websites and changing resource demand. Review the available cloud hosting allocations and billing terms." },
+  { title: "Dedicated Server Hosting", icon: HardDrive, href: "/web-hosting", action: "Review dedicated options", text: "When a workload requires an isolated physical server, compare processor, RAM, disk and network requirements before choosing hardware." },
+  { title: "Cloud Server Infrastructure", icon: Server, href: "/managed-cloud", action: "Compare cloud platforms", text: "Size a server for your application rather than a generic package. Assess compute, memory, storage and region alongside administration needs." },
+  { title: "Managed Cloud Operations", icon: CloudCog, href: "/managed-cloud", action: "Explore managed cloud", text: "Spend less time coordinating server maintenance. Discuss the setup, updates, monitoring and backup responsibilities covered by the selected plan." },
+  { title: "AWS Server Management", icon: Boxes, href: "/managed-cloud", action: "Explore AWS options", text: "Deploy on Amazon EC2 with a planned VPC, region and resource allocation. Review the management scope and AWS usage charges before launch." },
+  { title: "Google Cloud Management", icon: Cloud, href: "/managed-cloud", action: "Explore Google Cloud", text: "Choose a Google Cloud deployment location and network configuration suited to your users, with help managing the server environment." },
+  { title: "Managed Magento Hosting", icon: ShoppingCart, href: "/managed-cloud", action: "Plan Magento hosting", text: "Size the store around catalogue volume, checkout demand and search indexing. Review Magento 2 infrastructure with Redis and Elasticsearch requirements." },
 ];
 
 const featuredPlans = [
@@ -64,18 +64,18 @@ const journey = [
 ];
 
 const services = [
-  { n: "01", title: "Website Development", stack: "WordPress · Laravel · Next.js · Custom", text: "Match the website architecture to your content, customer journey and maintenance needs." },
-  { n: "02", title: "eCommerce", stack: "WooCommerce · Shopify · Custom", text: "Build an online store around catalogue management, checkout, shipping and payment workflows." },
-  { n: "03", title: "Software Development", stack: "Web Apps · SaaS · Business Systems", text: "Connect business processes that currently rely on disconnected spreadsheets and manual handovers." },
-  { n: "04", title: "Mobile App Development", stack: "iOS · Android · Cross-platform", text: "Design mobile applications that connect to the systems your team already uses." },
-  { n: "05", title: "AI Agents & Automation", stack: "AI Agents · AI Assistants · Business Automation", text: "Connect routine tasks with AI-assisted workflows and review points for your staff." },
-  { n: "06", title: "Custom AI Development", stack: "AI Apps · RAG · AI Integrations", text: "Build applications that help employees find and use approved business information." },
-  { n: "07", title: "SEO, AEO & GEO", stack: "Technical SEO · AI Search · Local Search", text: "Improve discoverability with useful content, accessible pages and accurate business information." },
-  { n: "08", title: "PPC & Digital Marketing", stack: "Google · Meta · Analytics", text: "Plan campaigns around relevant audiences, conversion goals and measurable outcomes." },
-  { n: "09", title: "ERP & CRM Solutions", stack: "Odoo · ERP Implementation · Custom CRM", text: "Connect sales, inventory and operational information through Odoo or a tailored business system." },
-  { n: "10", title: "Website Care & Security", stack: "Maintenance · Monitoring · Security · Backups", text: "Plan ongoing site maintenance, monitoring and recovery arrangements." },
-  { n: "11", title: "Performance Optimisation", stack: "Core Web Vitals · Speed · Technical", text: "Identify slow pages and prioritize performance improvements across assets, caching and code." },
-  { n: "12", title: "Cloud Share & Backup", stack: "Secure Storage · Backup · File Sharing", text: "Give colleagues a shared place to organize files and plan backup protection." },
+  { title: "Business Website Development", icon: LayoutTemplate, text: "Turn your company information into a website customers can navigate, with enquiry forms, useful service pages and a structure you can maintain.", stack: "WordPress, Laravel, Next.js" },
+  { title: "Online Store Development", icon: ShoppingCart, text: "Build the buying experience around your products: catalogue, checkout, payment and delivery workflows that suit your operation.", stack: "Shopify, WooCommerce, custom stores" },
+  { title: "Custom Business Software", icon: Code2, text: "Replace repeated manual tasks with purpose-built portals, dashboards and business applications that follow your existing workflow.", stack: "Web applications, SaaS, business systems" },
+  { title: "Mobile App Engineering", icon: Smartphone, text: "Give customers or field staff a mobile interface for the tasks they need to perform away from their desks.", stack: "iOS, Android, cross-platform" },
+  { title: "AI Workflow Automation", icon: Workflow, text: "Identify repetitive business tasks and design AI-assisted workflows with human approval where decisions or records are affected.", stack: "AI agents, assistants, automation" },
+  { title: "Knowledge & AI Applications", icon: BrainCircuit, text: "Help staff retrieve information from approved documents and internal systems, with access and data-handling requirements defined before deployment.", stack: "Custom AI apps, RAG, integrations" },
+  { title: "Search & AI Discoverability", icon: Search, text: "Improve the pages customers use to find you. Align search intent, technical SEO, local business information and answer-ready content.", stack: "SEO, AEO, GEO, local search" },
+  { title: "Performance Marketing", icon: Megaphone, text: "Plan paid campaigns around what an enquiry or sale is worth, with relevant landing pages and measurement of actual conversions.", stack: "Google, Meta, campaign analytics" },
+  { title: "Connected ERP & CRM Systems", icon: Database, text: "Link incoming leads, customer records, inventory and operational handovers so teams can work from consistent business information.", stack: "Odoo, ERP implementation, custom CRM" },
+  { title: "Website Maintenance & Protection", icon: ShieldCheck, text: "Make a maintenance plan for software updates, monitoring and backups so the team knows what to check and how to respond to issues.", stack: "Updates, monitoring, security, recovery" },
+  { title: "Website Speed Engineering", icon: Gauge, text: "Find what slows visitors down and prioritize fixes to loading, images, caching and page responsiveness using measured results.", stack: "Core Web Vitals, technical performance" },
+  { title: "Business File Sharing & Recovery", icon: FolderSync, text: "Organize team documents, sharing permissions and backup arrangements around the people who need access and the files that matter.", stack: "Cloud storage, file sharing, backup" },
 ];
 
 const tech = [
@@ -153,19 +153,24 @@ export default function HomeV2() {
       {/* Platform grid */}
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
-            <SectionHeading eyebrow="One platform" title="Connect the technology behind your business" />
-            <p className="max-w-2xl text-lg leading-8 text-slate-600">Start with the business outcome you need, then compare the services and billing terms that support it.</p>
-          </div>
-
-          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <SectionHeading
+            eyebrow="Infrastructure & communication"
+            title="Choose the technology your business needs"
+            lead="Establish your digital identity, host your workload and equip your team to communicate. Compare each service by its practical purpose."
+          />
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-label="Hosting and communication services">
             {products.map((p) => (
-              <article key={p.title} className={`group rounded-[1.75rem] border p-7 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-slate-900/5 ${p.popular ? "border-slate-950 bg-slate-950 text-white" : "border-slate-200 bg-slate-50"}`}>
-                {p.popular ? <span className="rounded-full bg-blue-600 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-white">Popular</span> : null}
-                <h3 className={`font-display mt-4 text-xl font-semibold ${p.popular ? "text-white" : "text-slate-950"}`}>{p.title}</h3>
-                <p className={`mt-2 text-sm leading-6 ${p.popular ? "text-slate-400" : "text-slate-600"}`}>{p.text}</p>
-                <Link href={p.href} className="mt-6 inline-block text-sm font-semibold text-blue-600 transition group-hover:translate-x-1">Explore {p.title.toLowerCase()} →</Link>
-              </article>
+              <Link key={p.title} href={p.href} className="group flex min-w-0 flex-col rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-blue-300 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-700">
+                  <p.icon className="h-6 w-6" aria-hidden="true" />
+                </div>
+                <h3 className="font-display mt-5 text-xl font-semibold text-slate-950">{p.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-6 text-slate-600">{p.text}</p>
+                <span className="mt-5 flex items-center justify-between gap-3 border-t border-slate-100 pt-4 text-sm font-semibold text-blue-700">
+                  {p.action}
+                  <ArrowRight className="h-4 w-4 shrink-0 transition group-hover:translate-x-1" aria-hidden="true" />
+                </span>
+              </Link>
             ))}
           </div>
         </div>
@@ -284,19 +289,25 @@ export default function HomeV2() {
       {/* Digital services */}
       <section className="bg-slate-50">
         <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10 lg:py-28">
-          <SectionHeading eyebrow="Digital services" title="Build it. Grow it. Scale it." lead="Connect your infrastructure with digital products, operational software and practical automation for the people who use them." />
-          <div className="mt-14 grid gap-4 sm:grid-cols-2">
-            {services.map((s) => (
-              <article key={s.n} className="group rounded-[1.5rem] border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
-                <div className="flex items-center justify-between">
-                  <span className="font-display text-2xl font-semibold text-slate-200 transition group-hover:text-blue-200">{s.n}</span>
-                  <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-1 group-hover:text-blue-600" />
-                </div>
-                <h3 className="font-display mt-4 text-xl font-semibold text-slate-950">{s.title}</h3>
-                <p className="mt-1 text-xs font-semibold text-blue-600">{s.stack}</p>
-                <p className="mt-3 text-sm leading-6 text-slate-600">{s.text}</p>
+          <SectionHeading
+            eyebrow="Digital project services"
+            title="Solve your next business challenge"
+            lead="From customer-facing websites to internal processes, choose the capability that addresses a real need in your organization."
+          />
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-label="Digital project services">
+            {services.map((service) => (
+              <article key={service.title} className="flex min-w-0 flex-col rounded-2xl border border-slate-200 bg-white p-6">
+                <service.icon className="h-8 w-8 text-blue-700" aria-hidden="true" />
+                <h3 className="font-display mt-5 text-xl font-semibold text-slate-950">{service.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-6 text-slate-600">{service.text}</p>
+                <p className="mt-5 border-t border-slate-100 pt-4 text-xs leading-5 font-medium text-slate-500">{service.stack}</p>
               </article>
             ))}
+          </div>
+          <div className="mt-8">
+            <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+              Discuss your project <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
